@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-30 09:05",
+  "updated_at": "2026-11-30 09:11",
   "school": {
-    "rate": 64.1,
-    "present": 41,
-    "total": 64,
+    "rate": 74.3,
+    "present": 75,
+    "total": 101,
     "late": 0,
-    "absent": 23,
-    "leave": 19
+    "absent": 26,
+    "leave": 20
   },
   "summary": {
     "pending_yesterday": 0,
@@ -18,17 +18,18 @@
     {
       "name": "数学A0(F26)",
       "teacher": "张小翼",
-      "rate": 86.7,
-      "present_text": "13/15人次",
-      "present": 13,
-      "total": 15,
-      "absent": 2,
+      "rate": 83.3,
+      "present_text": "25/30人次",
+      "present": 25,
+      "total": 30,
+      "absent": 5,
       "late": 0,
       "early": 0,
-      "leave": 1,
+      "leave": 2,
       "status": "异常",
       "time_spans": [
-        "08:20-09:00"
+        "08:20-09:00",
+        "09:10-09:50"
       ]
     },
     {
@@ -45,6 +46,23 @@
       "status": "异常",
       "time_spans": [
         "08:20-09:00"
+      ]
+    },
+    {
+      "name": "经济AX(F26)",
+      "teacher": "王肇君",
+      "rate": 100.0,
+      "present_text": "22/22人次",
+      "present": 22,
+      "total": 22,
+      "absent": 0,
+      "late": 0,
+      "early": 0,
+      "leave": 0,
+      "status": "正常",
+      "time_spans": [
+        "08:20-09:00",
+        "09:10-09:50"
       ]
     },
     {
@@ -81,6 +99,53 @@
     }
   ],
   "absent_students": [
+    {
+      "name": "胡鑫玥",
+      "class": "G23",
+      "reason": "病假_【已通过】 2026/11/30 8:00:00 至 2026/11/30 17:00:00  身体不适 ",
+      "type": "病假",
+      "courses": [
+        {
+          "course": "数学A0(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "数学A0(F26)",
+          "time": "09:10-09:50"
+        }
+      ],
+      "updated_at": "2026-11-30T09:11:43"
+    },
+    {
+      "name": "耿子涵",
+      "class": "G23",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "数学A0(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "数学A0(F26)",
+          "time": "09:10-09:50"
+        }
+      ],
+      "updated_at": "2026-11-30T09:11:43"
+    },
+    {
+      "name": "张彧州",
+      "class": "G23",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "数学A0(F26)",
+          "time": "08:20-09:00"
+        }
+      ],
+      "updated_at": "2026-11-30T09:11:43"
+    },
     {
       "name": "余天泽",
       "class": "G12",
@@ -353,32 +418,6 @@
         }
       ],
       "updated_at": "2026-11-30T08:45:30"
-    },
-    {
-      "name": "胡鑫玥",
-      "class": "G23",
-      "reason": "病假_【已通过】 2026/11/30 8:00:00 至 2026/11/30 17:00:00  身体不适 ",
-      "type": "病假",
-      "courses": [
-        {
-          "course": "数学A0(F26)",
-          "time": "08:20-09:00"
-        }
-      ],
-      "updated_at": "2026-11-30T08:31:48"
-    },
-    {
-      "name": "耿子涵",
-      "class": "G23",
-      "reason": "当日缺课且无请假单",
-      "type": "旷课",
-      "courses": [
-        {
-          "course": "数学A0(F26)",
-          "time": "08:20-09:00"
-        }
-      ],
-      "updated_at": "2026-11-30T08:31:48"
     }
   ],
   "pending_roll_call": [
@@ -413,14 +452,6 @@
       "teacher": "孙鹏",
       "time": "08:20-09:00",
       "location": "LT3-111"
-    },
-    {
-      "class": "十年级 G22",
-      "class_id": 521637,
-      "subject": "经济学",
-      "teacher": "王肇君",
-      "time": "08:20-09:00",
-      "location": "LT3-109"
     }
   ],
   "called_roll_call": [
@@ -431,8 +462,8 @@
       "teacher": "张小翼",
       "time": "08:20-09:00",
       "location": "LT3-107",
-      "called_at": "2026-11-30T08:31:48",
-      "delay_min": 12
+      "called_at": "2026-11-30T09:11:43",
+      "delay_min": 52
     },
     {
       "class": "十二年级 A21",
@@ -453,6 +484,16 @@
       "location": "LT3-206",
       "called_at": "2026-11-30T08:45:30",
       "delay_min": 26
+    },
+    {
+      "class": "十年级 G22",
+      "class_id": 521637,
+      "subject": "经济学",
+      "teacher": "王肇君",
+      "time": "08:20-09:00",
+      "location": "LT3-109",
+      "called_at": "2026-11-30T09:09:02",
+      "delay_min": 49
     },
     {
       "class": "九年级 G11",
@@ -496,60 +537,60 @@
     }
   ],
   "teacher_last_call": {
+    "张小翼": "2026-11-30T09:11:43",
+    "王肇君": "2026-11-30T09:09:25",
     "职梦凡": "2026-11-30T08:57:23",
     "贺珍谊": "2026-11-30T08:50:08",
-    "王偲儿": "2026-11-30T08:45:30",
-    "张小翼": "2026-11-30T08:31:48"
+    "王偲儿": "2026-11-30T08:45:30"
   },
   "trend": [
     {
       "date": "11-24",
-      "attendance": 68.6,
+      "attendance": 78.8,
       "submit": 90.0
     },
     {
       "date": "11-25",
-      "attendance": 67.1,
+      "attendance": 77.3,
       "submit": 90.5
     },
     {
       "date": "11-26",
-      "attendance": 65.6,
+      "attendance": 75.8,
       "submit": 91.0
     },
     {
       "date": "11-27",
-      "attendance": 64.1,
+      "attendance": 74.3,
       "submit": 91.5
     },
     {
       "date": "11-28",
-      "attendance": 62.6,
+      "attendance": 72.8,
       "submit": 92.0
     },
     {
       "date": "11-29",
-      "attendance": 61.1,
+      "attendance": 71.3,
       "submit": 92.5
     },
     {
       "date": "11-30",
-      "attendance": 64.1,
-      "submit": 77.0
+      "attendance": 74.3,
+      "submit": 82.2
     }
   ],
   "lesson": {
-    "completion_rate": 58.3,
-    "called": 7,
+    "completion_rate": 66.7,
+    "called": 8,
     "total": 12,
-    "class_coverage": "4/4",
+    "class_coverage": "5/5",
     "teacher_count": 8,
     "uncovered_classes": [
-      "十年级 G22",
-      "十一年级 AS2",
       "十一年级 AS1",
       "十年级 G21",
-      "十一年级 AS3"
+      "十一年级 AS3",
+      "十一年级 AS2"
     ],
     "uncovered_teachers": [
       {
@@ -583,14 +624,6 @@
         "teacher": "孙鹏",
         "time": "08:20-09:00",
         "location": "LT3-111"
-      },
-      {
-        "class": "十年级 G22",
-        "class_id": 521637,
-        "subject": "经济学",
-        "teacher": "王肇君",
-        "time": "08:20-09:00",
-        "location": "LT3-109"
       }
     ]
   }
