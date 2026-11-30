@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-30 10:51",
+  "updated_at": "2026-11-30 10:55",
   "school": {
-    "rate": 75.6,
-    "present": 192,
-    "total": 254,
+    "rate": 76.5,
+    "present": 202,
+    "total": 264,
     "late": 7,
     "absent": 62,
     "leave": 53
@@ -119,16 +119,17 @@
       "name": "英语写作AQ2(F26)",
       "teacher": "贺珍谊",
       "rate": 100.0,
-      "present_text": "10/10人次",
-      "present": 10,
-      "total": 10,
+      "present_text": "20/20人次",
+      "present": 20,
+      "total": 20,
       "absent": 0,
       "late": 2,
       "early": 0,
       "leave": 0,
       "status": "正常",
       "time_spans": [
-        "10:00-10:40"
+        "10:00-10:40",
+        "10:50-11:30"
       ]
     },
     {
@@ -1220,7 +1221,7 @@
     }
   ],
   "teacher_last_call": {
-    "贺珍谊": "2026-11-30T10:11:00",
+    "贺珍谊": "2026-11-30T10:51:52",
     "杨燕霖": "2026-11-30T10:03:40",
     "郝畅": "2026-11-30T10:37:22",
     "刘知言": "2026-11-30T10:06:48",
@@ -1234,38 +1235,38 @@
   "trend": [
     {
       "date": "11-24",
-      "attendance": 80.1,
+      "attendance": 81.0,
       "submit": 90.0
     },
     {
       "date": "11-25",
-      "attendance": 78.6,
+      "attendance": 79.5,
       "submit": 90.5
     },
     {
       "date": "11-26",
-      "attendance": 77.1,
+      "attendance": 78.0,
       "submit": 91.0
     },
     {
       "date": "11-27",
-      "attendance": 75.6,
+      "attendance": 76.5,
       "submit": 91.5
     },
     {
       "date": "11-28",
-      "attendance": 74.1,
+      "attendance": 75.0,
       "submit": 92.0
     },
     {
       "date": "11-29",
-      "attendance": 72.6,
+      "attendance": 73.5,
       "submit": 92.5
     },
     {
       "date": "11-30",
-      "attendance": 75.6,
-      "submit": 82.8
+      "attendance": 76.5,
+      "submit": 83.2
     }
   ],
   "lesson": {
@@ -1275,15 +1276,15 @@
     "class_coverage": "11/11",
     "teacher_count": 17,
     "uncovered_classes": [
-      "十年级 G23",
-      "十年级 G21",
-      "十一年级 AS2",
-      "十二年级 A21",
-      "十年级 G22",
       "十一年级 AS3",
       "十二年级 A22",
+      "十年级 G21",
       "十一年级 AS1",
-      "高数CR2(F26)"
+      "十二年级 A21",
+      "十年级 G23",
+      "十一年级 AS2",
+      "高数CR2(F26)",
+      "十年级 G22"
     ],
     "uncovered_teachers": [
       {
