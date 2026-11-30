@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-30 18:06",
+  "updated_at": "2026-11-30 18:11",
   "school": {
-    "rate": 82.5,
-    "present": 712,
-    "total": 863,
+    "rate": 82.7,
+    "present": 734,
+    "total": 888,
     "late": 13,
-    "absent": 151,
-    "leave": 107
+    "absent": 154,
+    "leave": 110
   },
   "summary": {
     "pending_yesterday": 0,
@@ -502,6 +502,22 @@
       ]
     },
     {
+      "name": "英语听读写9A(F26)",
+      "teacher": "瞿芬",
+      "rate": 82.4,
+      "present_text": "14/17人次",
+      "present": 14,
+      "total": 17,
+      "absent": 3,
+      "late": 0,
+      "early": 0,
+      "leave": 3,
+      "status": "异常",
+      "time_spans": [
+        "15:30-16:10"
+      ]
+    },
+    {
       "name": "英语阅读A0(F26)",
       "teacher": "曹德娟",
       "rate": 86.7,
@@ -633,6 +649,22 @@
       ]
     },
     {
+      "name": "雅思听力阅读C0(F26)",
+      "teacher": "瞿芬",
+      "rate": 100.0,
+      "present_text": "8/8人次",
+      "present": 8,
+      "total": 8,
+      "absent": 0,
+      "late": 0,
+      "early": 0,
+      "leave": 0,
+      "status": "正常",
+      "time_spans": [
+        "10:50-11:30"
+      ]
+    },
+    {
       "name": "音乐9A(F26)",
       "teacher": "刘知言",
       "rate": 86.7,
@@ -666,6 +698,113 @@
     }
   ],
   "absent_students": [
+    {
+      "name": "余天泽",
+      "class": "G12",
+      "reason": "病假_【已通过】 2026/11/30 0:00:00 至 2026/12/5 7:00:00  请假 ",
+      "type": "病假",
+      "courses": [
+        {
+          "course": "物理9A(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "物理9A(F26)",
+          "time": "09:10-09:50"
+        },
+        {
+          "course": "音乐9A(F26)",
+          "time": "10:00-10:40"
+        },
+        {
+          "course": "经济9A(F26)",
+          "time": "10:50-11:30"
+        },
+        {
+          "course": "艺术9A(F26)",
+          "time": "13:00-13:40"
+        },
+        {
+          "course": "艺术9A(F26)",
+          "time": "13:50-14:30"
+        },
+        {
+          "course": "化学9A(F26)",
+          "time": "14:40-15:20"
+        },
+        {
+          "course": "英语听读写9A(F26)",
+          "time": "15:30-16:10"
+        }
+      ],
+      "updated_at": "2026-11-30T18:08:36"
+    },
+    {
+      "name": "翁瑾萱",
+      "class": "G12",
+      "reason": "事假_【已通过】 2026/11/30 8:00:00 至 2026/11/30 16:30:00  身体不适，请假1日，恳请批准 ",
+      "type": "事假",
+      "courses": [
+        {
+          "course": "物理9A(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "物理9A(F26)",
+          "time": "09:10-09:50"
+        },
+        {
+          "course": "音乐9A(F26)",
+          "time": "10:00-10:40"
+        },
+        {
+          "course": "经济9A(F26)",
+          "time": "10:50-11:30"
+        },
+        {
+          "course": "艺术9A(F26)",
+          "time": "13:00-13:40"
+        },
+        {
+          "course": "艺术9A(F26)",
+          "time": "13:50-14:30"
+        },
+        {
+          "course": "化学9A(F26)",
+          "time": "14:40-15:20"
+        },
+        {
+          "course": "英语听读写9A(F26)",
+          "time": "15:30-16:10"
+        }
+      ],
+      "updated_at": "2026-11-30T18:08:36"
+    },
+    {
+      "name": "刘钰航",
+      "class": "G12",
+      "reason": "事假_【已通过】 2026/11/30 13:00:00 至 2026/11/30 17:00:00  看牙医 ",
+      "type": "事假",
+      "courses": [
+        {
+          "course": "艺术9A(F26)",
+          "time": "13:00-13:40"
+        },
+        {
+          "course": "艺术9A(F26)",
+          "time": "13:50-14:30"
+        },
+        {
+          "course": "化学9A(F26)",
+          "time": "14:40-15:20"
+        },
+        {
+          "course": "英语听读写9A(F26)",
+          "time": "15:30-16:10"
+        }
+      ],
+      "updated_at": "2026-11-30T18:08:36"
+    },
     {
       "name": "金懿帆",
       "class": "G21",
@@ -707,101 +846,6 @@
         }
       ],
       "updated_at": "2026-11-30T16:32:27"
-    },
-    {
-      "name": "余天泽",
-      "class": "G12",
-      "reason": "病假_【已通过】 2026/11/30 0:00:00 至 2026/12/5 7:00:00  请假 ",
-      "type": "病假",
-      "courses": [
-        {
-          "course": "物理9A(F26)",
-          "time": "08:20-09:00"
-        },
-        {
-          "course": "物理9A(F26)",
-          "time": "09:10-09:50"
-        },
-        {
-          "course": "音乐9A(F26)",
-          "time": "10:00-10:40"
-        },
-        {
-          "course": "经济9A(F26)",
-          "time": "10:50-11:30"
-        },
-        {
-          "course": "艺术9A(F26)",
-          "time": "13:00-13:40"
-        },
-        {
-          "course": "艺术9A(F26)",
-          "time": "13:50-14:30"
-        },
-        {
-          "course": "化学9A(F26)",
-          "time": "14:40-15:20"
-        }
-      ],
-      "updated_at": "2026-11-30T16:32:07"
-    },
-    {
-      "name": "翁瑾萱",
-      "class": "G12",
-      "reason": "事假_【已通过】 2026/11/30 8:00:00 至 2026/11/30 16:30:00  身体不适，请假1日，恳请批准 ",
-      "type": "事假",
-      "courses": [
-        {
-          "course": "物理9A(F26)",
-          "time": "08:20-09:00"
-        },
-        {
-          "course": "物理9A(F26)",
-          "time": "09:10-09:50"
-        },
-        {
-          "course": "音乐9A(F26)",
-          "time": "10:00-10:40"
-        },
-        {
-          "course": "经济9A(F26)",
-          "time": "10:50-11:30"
-        },
-        {
-          "course": "艺术9A(F26)",
-          "time": "13:00-13:40"
-        },
-        {
-          "course": "艺术9A(F26)",
-          "time": "13:50-14:30"
-        },
-        {
-          "course": "化学9A(F26)",
-          "time": "14:40-15:20"
-        }
-      ],
-      "updated_at": "2026-11-30T16:32:07"
-    },
-    {
-      "name": "刘钰航",
-      "class": "G12",
-      "reason": "事假_【已通过】 2026/11/30 13:00:00 至 2026/11/30 17:00:00  看牙医 ",
-      "type": "事假",
-      "courses": [
-        {
-          "course": "艺术9A(F26)",
-          "time": "13:00-13:40"
-        },
-        {
-          "course": "艺术9A(F26)",
-          "time": "13:50-14:30"
-        },
-        {
-          "course": "化学9A(F26)",
-          "time": "14:40-15:20"
-        }
-      ],
-      "updated_at": "2026-11-30T16:32:07"
     },
     {
       "name": "吴昊",
@@ -1779,26 +1823,10 @@
     {
       "class": "十二年级 A21",
       "class_id": 366030,
-      "subject": "雅思听力阅读",
-      "teacher": "瞿芬",
-      "time": "10:50-11:30",
-      "location": "LT3-209"
-    },
-    {
-      "class": "十二年级 A21",
-      "class_id": 366030,
       "subject": "高等数学",
       "teacher": "李俊",
       "time": "10:50-11:30",
       "location": "LT3-208"
-    },
-    {
-      "class": "十二年级 A22",
-      "class_id": 366031,
-      "subject": "雅思听力阅读",
-      "teacher": "瞿芬",
-      "time": "10:50-11:30",
-      "location": "LT3-209"
     },
     {
       "class": "十二年级 A22",
@@ -1967,22 +1995,6 @@
       "teacher": "赵亮",
       "time": "14:40-15:20",
       "location": "LT3-122"
-    },
-    {
-      "class": "九年级 G11",
-      "class_id": 487607,
-      "subject": "英语第二语言",
-      "teacher": "瞿芬",
-      "time": "15:30-16:10",
-      "location": "LT3-108"
-    },
-    {
-      "class": "九年级 G12",
-      "class_id": 521410,
-      "subject": "英语第二语言",
-      "teacher": "瞿芬",
-      "time": "15:30-16:10",
-      "location": "LT3-108"
     },
     {
       "class": "十一年级 AS1",
@@ -2605,6 +2617,26 @@
       "location": "LT3-107",
       "called_at": "2026-11-30T12:32:56",
       "delay_min": 103
+    },
+    {
+      "class": "十二年级 A21",
+      "class_id": 366030,
+      "subject": "雅思听力阅读",
+      "teacher": "瞿芬",
+      "time": "10:50-11:30",
+      "location": "LT3-209",
+      "called_at": "2026-11-30T18:08:11",
+      "delay_min": 438
+    },
+    {
+      "class": "十二年级 A22",
+      "class_id": 366031,
+      "subject": "雅思听力阅读",
+      "teacher": "瞿芬",
+      "time": "10:50-11:30",
+      "location": "LT3-209",
+      "called_at": "2026-11-30T18:08:11",
+      "delay_min": 438
     },
     {
       "class": "十年级 G21",
@@ -3287,6 +3319,26 @@
       "delay_min": 4
     },
     {
+      "class": "九年级 G11",
+      "class_id": 487607,
+      "subject": "英语第二语言",
+      "teacher": "瞿芬",
+      "time": "15:30-16:10",
+      "location": "LT3-108",
+      "called_at": "2026-11-30T18:08:36",
+      "delay_min": 159
+    },
+    {
+      "class": "九年级 G12",
+      "class_id": 521410,
+      "subject": "英语第二语言",
+      "teacher": "瞿芬",
+      "time": "15:30-16:10",
+      "location": "LT3-108",
+      "called_at": "2026-11-30T18:08:36",
+      "delay_min": 159
+    },
+    {
       "class": "十一年级 AS2",
       "class_id": 442960,
       "subject": "经济学",
@@ -3348,6 +3400,7 @@
     }
   ],
   "teacher_last_call": {
+    "瞿芬": "2026-11-30T18:08:36",
     "王伊": "2026-11-30T16:32:32",
     "张璐菲": "2026-11-30T16:32:11",
     "郝畅": "2026-11-30T16:30:22",
@@ -3375,58 +3428,58 @@
   "trend": [
     {
       "date": "11-24",
-      "attendance": 87.0,
+      "attendance": 87.2,
       "submit": 90.0
     },
     {
       "date": "11-25",
-      "attendance": 85.5,
+      "attendance": 85.7,
       "submit": 90.5
     },
     {
       "date": "11-26",
-      "attendance": 84.0,
+      "attendance": 84.2,
       "submit": 91.0
     },
     {
       "date": "11-27",
-      "attendance": 82.5,
+      "attendance": 82.7,
       "submit": 91.5
     },
     {
       "date": "11-28",
-      "attendance": 81.0,
+      "attendance": 81.2,
       "submit": 92.0
     },
     {
       "date": "11-29",
-      "attendance": 79.5,
+      "attendance": 79.7,
       "submit": 92.5
     },
     {
       "date": "11-30",
-      "attendance": 82.5,
-      "submit": 86.2
+      "attendance": 82.7,
+      "submit": 86.3
     }
   ],
   "lesson": {
-    "completion_rate": 72.4,
-    "called": 118,
+    "completion_rate": 74.8,
+    "called": 122,
     "total": 163,
-    "class_coverage": "39/39",
+    "class_coverage": "41/41",
     "teacher_count": 28,
     "uncovered_classes": [
-      "十年级 G21",
       "九年级 G11",
-      "十一年级 AS3",
-      "化学BZ(F26)",
-      "高数CR2(F26)",
-      "十一年级 AS2",
       "九年级 G12",
+      "高数CR2(F26)",
       "十年级 G22",
-      "十二年级 A22",
+      "化学BZ(F26)",
+      "十年级 G21",
+      "十二年级 A21",
+      "十一年级 AS3",
+      "十一年级 AS2",
       "十一年级 AS1",
-      "十二年级 A21"
+      "十二年级 A22"
     ],
     "uncovered_teachers": [
       {
@@ -3504,26 +3557,10 @@
       {
         "class": "十二年级 A21",
         "class_id": 366030,
-        "subject": "雅思听力阅读",
-        "teacher": "瞿芬",
-        "time": "10:50-11:30",
-        "location": "LT3-209"
-      },
-      {
-        "class": "十二年级 A21",
-        "class_id": 366030,
         "subject": "高等数学",
         "teacher": "李俊",
         "time": "10:50-11:30",
         "location": "LT3-208"
-      },
-      {
-        "class": "十二年级 A22",
-        "class_id": 366031,
-        "subject": "雅思听力阅读",
-        "teacher": "瞿芬",
-        "time": "10:50-11:30",
-        "location": "LT3-209"
       },
       {
         "class": "十二年级 A22",
@@ -3692,22 +3729,6 @@
         "teacher": "赵亮",
         "time": "14:40-15:20",
         "location": "LT3-122"
-      },
-      {
-        "class": "九年级 G11",
-        "class_id": 487607,
-        "subject": "英语第二语言",
-        "teacher": "瞿芬",
-        "time": "15:30-16:10",
-        "location": "LT3-108"
-      },
-      {
-        "class": "九年级 G12",
-        "class_id": 521410,
-        "subject": "英语第二语言",
-        "teacher": "瞿芬",
-        "time": "15:30-16:10",
-        "location": "LT3-108"
       },
       {
         "class": "十一年级 AS1",
