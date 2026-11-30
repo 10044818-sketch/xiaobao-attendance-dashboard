@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-30 15:31",
+  "updated_at": "2026-11-30 15:35",
   "school": {
-    "rate": 83.6,
-    "present": 549,
-    "total": 657,
+    "rate": 84.0,
+    "present": 565,
+    "total": 673,
     "late": 13,
     "absent": 108,
     "leave": 89
@@ -280,6 +280,23 @@
       "time_spans": [
         "13:00-13:40",
         "13:50-14:30"
+      ]
+    },
+    {
+      "name": "艺术BX(F26)",
+      "teacher": "朱嘉怡",
+      "rate": 100.0,
+      "present_text": "16/16人次",
+      "present": 16,
+      "total": 16,
+      "absent": 0,
+      "late": 0,
+      "early": 0,
+      "leave": 0,
+      "status": "正常",
+      "time_spans": [
+        "14:40-15:20",
+        "15:30-16:10"
       ]
     },
     {
@@ -2517,6 +2534,36 @@
     {
       "class": "十一年级 AS1",
       "class_id": 442959,
+      "subject": "艺术与设计",
+      "teacher": "王丽媛、朱嘉怡",
+      "time": "14:40-15:20",
+      "location": "LT3-212",
+      "called_at": "2026-11-30T15:33:06",
+      "delay_min": 53
+    },
+    {
+      "class": "十一年级 AS2",
+      "class_id": 442960,
+      "subject": "艺术与设计",
+      "teacher": "王丽媛、朱嘉怡",
+      "time": "14:40-15:20",
+      "location": "LT3-212",
+      "called_at": "2026-11-30T15:33:06",
+      "delay_min": 53
+    },
+    {
+      "class": "十一年级 AS3",
+      "class_id": 442961,
+      "subject": "艺术与设计",
+      "teacher": "王丽媛、朱嘉怡",
+      "time": "14:40-15:20",
+      "location": "LT3-212",
+      "called_at": "2026-11-30T15:33:06",
+      "delay_min": 53
+    },
+    {
+      "class": "十一年级 AS1",
+      "class_id": 442959,
       "subject": "物理",
       "teacher": "魏刘伟",
       "time": "14:40-15:20",
@@ -2546,6 +2593,7 @@
     }
   ],
   "teacher_last_call": {
+    "朱嘉怡": "2026-11-30T15:34:25",
     "李昊骏": "2026-11-30T15:30:36",
     "魏刘伟": "2026-11-30T15:30:21",
     "杨燕霖": "2026-11-30T15:28:31",
@@ -2553,7 +2601,6 @@
     "曹德娟": "2026-11-30T15:01:14",
     "熊辉": "2026-11-30T14:41:06",
     "潘丽": "2026-11-30T14:40:48",
-    "朱嘉怡": "2026-11-30T14:24:44",
     "Johannes van Baardewijk": "2026-11-30T13:52:09",
     "王肇君": "2026-11-30T13:48:29",
     "张小翼": "2026-11-30T13:34:15",
@@ -2568,59 +2615,59 @@
   "trend": [
     {
       "date": "11-24",
-      "attendance": 88.1,
+      "attendance": 88.5,
       "submit": 90.0
     },
     {
       "date": "11-25",
-      "attendance": 86.6,
+      "attendance": 87.0,
       "submit": 90.5
     },
     {
       "date": "11-26",
-      "attendance": 85.1,
+      "attendance": 85.5,
       "submit": 91.0
     },
     {
       "date": "11-27",
-      "attendance": 83.6,
+      "attendance": 84.0,
       "submit": 91.5
     },
     {
       "date": "11-28",
-      "attendance": 82.1,
+      "attendance": 82.5,
       "submit": 92.0
     },
     {
       "date": "11-29",
-      "attendance": 80.6,
+      "attendance": 81.0,
       "submit": 92.5
     },
     {
       "date": "11-30",
-      "attendance": 83.6,
-      "submit": 86.8
+      "attendance": 84.0,
+      "submit": 87.0
     }
   ],
   "lesson": {
     "completion_rate": 54.9,
     "called": 73,
     "total": 133,
-    "class_coverage": "29/29",
+    "class_coverage": "30/30",
     "teacher_count": 27,
     "uncovered_classes": [
+      "高数CR2(F26)",
+      "十年级 G22",
+      "十年级 G21",
       "化学BY(F26)",
+      "十一年级 AS3",
       "九年级 G12",
       "十一年级 AS1",
+      "十二年级 A21",
       "十一年级 AS2",
-      "十二年级 A22",
-      "十年级 G22",
       "化学9A(F26)",
-      "十一年级 AS3",
-      "十年级 G21",
-      "九年级 G11",
-      "高数CR2(F26)",
-      "十二年级 A21"
+      "十二年级 A22",
+      "九年级 G11"
     ],
     "uncovered_teachers": [
       {
