@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 10:15",
+  "updated_at": "2026-11-30 10:20",
   "school": {
     "rate": 75.2,
     "present": 191,
@@ -1078,8 +1078,8 @@
     "teacher_count": 10,
     "uncovered_classes": [
       "十一年级 AS2",
-      "十一年级 AS1",
-      "十年级 G21"
+      "十年级 G21",
+      "十一年级 AS1"
     ],
     "uncovered_teachers": [
       {
