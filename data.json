@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-30 10:10",
+  "updated_at": "2026-11-30 10:15",
   "school": {
-    "rate": 74.4,
-    "present": 189,
+    "rate": 75.2,
+    "present": 191,
     "total": 254,
-    "late": 4,
-    "absent": 65,
+    "late": 6,
+    "absent": 63,
     "leave": 53
   },
   "summary": {
@@ -118,15 +118,15 @@
     {
       "name": "英语写作AQ2(F26)",
       "teacher": "贺珍谊",
-      "rate": 80.0,
-      "present_text": "8/10人次",
-      "present": 8,
+      "rate": 100.0,
+      "present_text": "10/10人次",
+      "present": 10,
       "total": 10,
-      "absent": 2,
-      "late": 0,
+      "absent": 0,
+      "late": 2,
       "early": 0,
       "leave": 0,
-      "status": "异常",
+      "status": "正常",
       "time_spans": [
         "10:00-10:40"
       ]
@@ -199,32 +199,6 @@
     }
   ],
   "absent_students": [
-    {
-      "name": "杜易宸",
-      "class": "G22",
-      "reason": "当日缺课且无请假单",
-      "type": "旷课",
-      "courses": [
-        {
-          "course": "英语写作AQ2(F26)",
-          "time": "10:00-10:40"
-        }
-      ],
-      "updated_at": "2026-11-30T10:09:53"
-    },
-    {
-      "name": "陈睿煊",
-      "class": "G22",
-      "reason": "当日缺课且无请假单",
-      "type": "旷课",
-      "courses": [
-        {
-          "course": "英语写作AQ2(F26)",
-          "time": "10:00-10:40"
-        }
-      ],
-      "updated_at": "2026-11-30T10:09:53"
-    },
     {
       "name": "翁瑾萱",
       "class": "G12",
@@ -1048,7 +1022,7 @@
     }
   ],
   "teacher_last_call": {
-    "贺珍谊": "2026-11-30T10:09:53",
+    "贺珍谊": "2026-11-30T10:11:00",
     "杨燕霖": "2026-11-30T10:03:40",
     "郝畅": "2026-11-30T09:59:52",
     "刘知言": "2026-11-30T10:06:48",
@@ -1062,38 +1036,38 @@
   "trend": [
     {
       "date": "11-24",
-      "attendance": 78.9,
+      "attendance": 79.7,
       "submit": 90.0
     },
     {
       "date": "11-25",
-      "attendance": 77.4,
+      "attendance": 78.2,
       "submit": 90.5
     },
     {
       "date": "11-26",
-      "attendance": 75.9,
+      "attendance": 76.7,
       "submit": 91.0
     },
     {
       "date": "11-27",
-      "attendance": 74.4,
+      "attendance": 75.2,
       "submit": 91.5
     },
     {
       "date": "11-28",
-      "attendance": 72.9,
+      "attendance": 73.7,
       "submit": 92.0
     },
     {
       "date": "11-29",
-      "attendance": 71.4,
+      "attendance": 72.2,
       "submit": 92.5
     },
     {
       "date": "11-30",
-      "attendance": 74.4,
-      "submit": 82.2
+      "attendance": 75.2,
+      "submit": 82.6
     }
   ],
   "lesson": {
@@ -1103,9 +1077,9 @@
     "class_coverage": "11/11",
     "teacher_count": 10,
     "uncovered_classes": [
-      "十年级 G21",
       "十一年级 AS2",
-      "十一年级 AS1"
+      "十一年级 AS1",
+      "十年级 G21"
     ],
     "uncovered_teachers": [
       {
