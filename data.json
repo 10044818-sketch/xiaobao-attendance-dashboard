@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-30 08:55",
+  "updated_at": "2026-11-30 09:01",
   "school": {
-    "rate": 59.2,
-    "present": 29,
-    "total": 49,
+    "rate": 64.1,
+    "present": 41,
+    "total": 64,
     "late": 0,
-    "absent": 20,
-    "leave": 18
+    "absent": 23,
+    "leave": 19
   },
   "summary": {
     "pending_yesterday": 0,
@@ -23,6 +23,22 @@
       "present": 13,
       "total": 15,
       "absent": 2,
+      "late": 0,
+      "early": 0,
+      "leave": 1,
+      "status": "异常",
+      "time_spans": [
+        "08:20-09:00"
+      ]
+    },
+    {
+      "name": "物理9A(F26)",
+      "teacher": "职梦凡",
+      "rate": 80.0,
+      "present_text": "12/15人次",
+      "present": 12,
+      "total": 15,
+      "absent": 3,
       "late": 0,
       "early": 0,
       "leave": 1,
@@ -65,6 +81,45 @@
     }
   ],
   "absent_students": [
+    {
+      "name": "余天泽",
+      "class": "G12",
+      "reason": "病假_【已通过】 2026/11/30 0:00:00 至 2026/12/5 7:00:00  请假 ",
+      "type": "病假",
+      "courses": [
+        {
+          "course": "物理9A(F26)",
+          "time": "08:20-09:00"
+        }
+      ],
+      "updated_at": "2026-11-30T08:57:23"
+    },
+    {
+      "name": "翁瑾萱",
+      "class": "G12",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "物理9A(F26)",
+          "time": "08:20-09:00"
+        }
+      ],
+      "updated_at": "2026-11-30T08:57:23"
+    },
+    {
+      "name": "李知颖",
+      "class": "G11",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "物理9A(F26)",
+          "time": "08:20-09:00"
+        }
+      ],
+      "updated_at": "2026-11-30T08:57:23"
+    },
     {
       "name": "周原",
       "class": "AS1",
@@ -326,9 +381,122 @@
       "updated_at": "2026-11-30T08:31:48"
     }
   ],
-  "pending_roll_call": [],
-  "called_roll_call": [],
+  "pending_roll_call": [
+    {
+      "class": "十一年级 AS1",
+      "class_id": 442959,
+      "subject": "雅思英语",
+      "teacher": "钱嘉音",
+      "time": "08:20-09:00",
+      "location": "LT3-114"
+    },
+    {
+      "class": "十一年级 AS2",
+      "class_id": 442960,
+      "subject": "雅思英语",
+      "teacher": "曹德娟",
+      "time": "08:20-09:00",
+      "location": "LT3-121"
+    },
+    {
+      "class": "十一年级 AS3",
+      "class_id": 442961,
+      "subject": "雅思英语",
+      "teacher": "钱嘉音",
+      "time": "08:20-09:00",
+      "location": "LT3-114"
+    },
+    {
+      "class": "十年级 G21",
+      "class_id": 517698,
+      "subject": "经济学",
+      "teacher": "孙鹏",
+      "time": "08:20-09:00",
+      "location": "LT3-111"
+    },
+    {
+      "class": "十年级 G22",
+      "class_id": 521637,
+      "subject": "经济学",
+      "teacher": "王肇君",
+      "time": "08:20-09:00",
+      "location": "LT3-109"
+    }
+  ],
+  "called_roll_call": [
+    {
+      "class": "十年级 G23",
+      "class_id": 521638,
+      "subject": "数学",
+      "teacher": "张小翼",
+      "time": "08:20-09:00",
+      "location": "LT3-107",
+      "called_at": "2026-11-30T08:31:48",
+      "delay_min": 12
+    },
+    {
+      "class": "十二年级 A21",
+      "class_id": 366030,
+      "subject": "雅思英语",
+      "teacher": "王偲儿",
+      "time": "08:20-09:00",
+      "location": "LT3-206",
+      "called_at": "2026-11-30T08:45:30",
+      "delay_min": 26
+    },
+    {
+      "class": "十二年级 A22",
+      "class_id": 366031,
+      "subject": "雅思英语",
+      "teacher": "王偲儿",
+      "time": "08:20-09:00",
+      "location": "LT3-206",
+      "called_at": "2026-11-30T08:45:30",
+      "delay_min": 26
+    },
+    {
+      "class": "九年级 G11",
+      "class_id": 487607,
+      "subject": "物理",
+      "teacher": "职梦凡",
+      "time": "08:20-09:00",
+      "location": "LT3-108",
+      "called_at": "2026-11-30T08:57:23",
+      "delay_min": 37
+    },
+    {
+      "class": "九年级 G12",
+      "class_id": 521410,
+      "subject": "物理",
+      "teacher": "职梦凡",
+      "time": "08:20-09:00",
+      "location": "LT3-108",
+      "called_at": "2026-11-30T08:57:23",
+      "delay_min": 37
+    },
+    {
+      "class": "十一年级 AS1",
+      "class_id": 442959,
+      "subject": "雅思英语",
+      "teacher": "贺珍谊",
+      "time": "08:20-09:00",
+      "location": "LT3-123",
+      "called_at": "2026-11-30T08:50:08",
+      "delay_min": 30
+    },
+    {
+      "class": "十一年级 AS2",
+      "class_id": 442960,
+      "subject": "雅思英语",
+      "teacher": "贺珍谊",
+      "time": "08:20-09:00",
+      "location": "LT3-123",
+      "called_at": "2026-11-30T08:50:08",
+      "delay_min": 30
+    }
+  ],
   "teacher_last_call": {
+    "职梦凡": "2026-11-30T08:57:23",
     "贺珍谊": "2026-11-30T08:50:08",
     "王偲儿": "2026-11-30T08:45:30",
     "张小翼": "2026-11-30T08:31:48"
@@ -336,47 +504,94 @@
   "trend": [
     {
       "date": "11-24",
-      "attendance": 63.7,
+      "attendance": 68.6,
       "submit": 90.0
     },
     {
       "date": "11-25",
-      "attendance": 62.2,
+      "attendance": 67.1,
       "submit": 90.5
     },
     {
       "date": "11-26",
-      "attendance": 60.7,
+      "attendance": 65.6,
       "submit": 91.0
     },
     {
       "date": "11-27",
-      "attendance": 59.2,
+      "attendance": 64.1,
       "submit": 91.5
     },
     {
       "date": "11-28",
-      "attendance": 57.7,
+      "attendance": 62.6,
       "submit": 92.0
     },
     {
       "date": "11-29",
-      "attendance": 56.2,
+      "attendance": 61.1,
       "submit": 92.5
     },
     {
       "date": "11-30",
-      "attendance": 59.2,
-      "submit": 74.6
+      "attendance": 64.1,
+      "submit": 77.0
     }
   ],
   "lesson": {
-    "completion_rate": 0,
-    "called": 0,
-    "total": 0,
-    "class_coverage": "3/3",
-    "teacher_count": 0,
-    "uncovered_classes": [],
-    "uncovered_teachers": []
+    "completion_rate": 58.3,
+    "called": 7,
+    "total": 12,
+    "class_coverage": "4/4",
+    "teacher_count": 8,
+    "uncovered_classes": [
+      "十一年级 AS2",
+      "十年级 G21",
+      "十一年级 AS3",
+      "十年级 G22",
+      "十一年级 AS1"
+    ],
+    "uncovered_teachers": [
+      {
+        "class": "十一年级 AS1",
+        "class_id": 442959,
+        "subject": "雅思英语",
+        "teacher": "钱嘉音",
+        "time": "08:20-09:00",
+        "location": "LT3-114"
+      },
+      {
+        "class": "十一年级 AS2",
+        "class_id": 442960,
+        "subject": "雅思英语",
+        "teacher": "曹德娟",
+        "time": "08:20-09:00",
+        "location": "LT3-121"
+      },
+      {
+        "class": "十一年级 AS3",
+        "class_id": 442961,
+        "subject": "雅思英语",
+        "teacher": "钱嘉音",
+        "time": "08:20-09:00",
+        "location": "LT3-114"
+      },
+      {
+        "class": "十年级 G21",
+        "class_id": 517698,
+        "subject": "经济学",
+        "teacher": "孙鹏",
+        "time": "08:20-09:00",
+        "location": "LT3-111"
+      },
+      {
+        "class": "十年级 G22",
+        "class_id": 521637,
+        "subject": "经济学",
+        "teacher": "王肇君",
+        "time": "08:20-09:00",
+        "location": "LT3-109"
+      }
+    ]
   }
 }
