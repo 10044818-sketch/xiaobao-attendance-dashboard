@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-30 13:50",
+  "updated_at": "2026-11-30 13:55",
   "school": {
-    "rate": 79.7,
-    "present": 334,
-    "total": 419,
+    "rate": 80.6,
+    "present": 354,
+    "total": 439,
     "late": 9,
     "absent": 85,
     "leave": 72
@@ -261,6 +261,23 @@
       "status": "异常",
       "time_spans": [
         "13:00-13:40"
+      ]
+    },
+    {
+      "name": "英语口语AQ3(F26)",
+      "teacher": "Johannes van Baardewijk",
+      "rate": 100.0,
+      "present_text": "20/20人次",
+      "present": 20,
+      "total": 20,
+      "absent": 0,
+      "late": 0,
+      "early": 0,
+      "leave": 0,
+      "status": "正常",
+      "time_spans": [
+        "10:00-10:40",
+        "10:50-11:30"
       ]
     },
     {
@@ -1110,28 +1127,12 @@
       "location": "LT3-109"
     },
     {
-      "class": "十年级 G21",
-      "class_id": 517698,
-      "subject": "英语第二语言口语",
-      "teacher": "Johannes van Baardewijk",
-      "time": "10:00-10:40",
-      "location": "LT3-122"
-    },
-    {
       "class": "十年级 G22",
       "class_id": 521637,
       "subject": "英语第二语言",
       "teacher": "王伊",
       "time": "10:00-10:40",
       "location": "LT3-109"
-    },
-    {
-      "class": "十年级 G22",
-      "class_id": 521637,
-      "subject": "英语第二语言口语",
-      "teacher": "Johannes van Baardewijk",
-      "time": "10:00-10:40",
-      "location": "LT3-122"
     },
     {
       "class": "高数CR2(F26)",
@@ -1230,28 +1231,12 @@
       "location": "LT3-109"
     },
     {
-      "class": "十年级 G21",
-      "class_id": 517698,
-      "subject": "英语第二语言口语",
-      "teacher": "Johannes van Baardewijk",
-      "time": "10:50-11:30",
-      "location": "LT3-122"
-    },
-    {
       "class": "十年级 G22",
       "class_id": 521637,
       "subject": "英语第二语言",
       "teacher": "王伊",
       "time": "10:50-11:30",
       "location": "LT3-109"
-    },
-    {
-      "class": "十年级 G22",
-      "class_id": 521637,
-      "subject": "英语第二语言口语",
-      "teacher": "Johannes van Baardewijk",
-      "time": "10:50-11:30",
-      "location": "LT3-122"
     },
     {
       "class": "高数CR2(F26)",
@@ -1538,6 +1523,26 @@
       "delay_min": 27
     },
     {
+      "class": "十年级 G21",
+      "class_id": 517698,
+      "subject": "英语第二语言口语",
+      "teacher": "Johannes van Baardewijk",
+      "time": "10:00-10:40",
+      "location": "LT3-122",
+      "called_at": "2026-11-30T13:52:05",
+      "delay_min": 232
+    },
+    {
+      "class": "十年级 G22",
+      "class_id": 521637,
+      "subject": "英语第二语言口语",
+      "teacher": "Johannes van Baardewijk",
+      "time": "10:00-10:40",
+      "location": "LT3-122",
+      "called_at": "2026-11-30T13:52:05",
+      "delay_min": 232
+    },
+    {
       "class": "九年级 G11",
       "class_id": 487607,
       "subject": "音乐",
@@ -1636,6 +1641,26 @@
       "location": "LT3-209",
       "called_at": "2026-11-30T10:37:22",
       "delay_min": 37
+    },
+    {
+      "class": "十年级 G21",
+      "class_id": 517698,
+      "subject": "英语第二语言口语",
+      "teacher": "Johannes van Baardewijk",
+      "time": "10:50-11:30",
+      "location": "LT3-122",
+      "called_at": "2026-11-30T13:52:09",
+      "delay_min": 182
+    },
+    {
+      "class": "十年级 G22",
+      "class_id": 521637,
+      "subject": "英语第二语言口语",
+      "teacher": "Johannes van Baardewijk",
+      "time": "10:50-11:30",
+      "location": "LT3-122",
+      "called_at": "2026-11-30T13:52:09",
+      "delay_min": 182
     },
     {
       "class": "十一年级 AS1",
@@ -1859,6 +1884,7 @@
     }
   ],
   "teacher_last_call": {
+    "Johannes van Baardewijk": "2026-11-30T13:52:09",
     "魏刘伟": "2026-11-30T13:49:12",
     "王肇君": "2026-11-30T13:48:29",
     "张小翼": "2026-11-30T13:34:15",
@@ -1877,57 +1903,57 @@
   "trend": [
     {
       "date": "11-24",
-      "attendance": 84.2,
+      "attendance": 85.1,
       "submit": 90.0
     },
     {
       "date": "11-25",
-      "attendance": 82.7,
+      "attendance": 83.6,
       "submit": 90.5
     },
     {
       "date": "11-26",
-      "attendance": 81.2,
+      "attendance": 82.1,
       "submit": 91.0
     },
     {
       "date": "11-27",
-      "attendance": 79.7,
+      "attendance": 80.6,
       "submit": 91.5
     },
     {
       "date": "11-28",
-      "attendance": 78.2,
+      "attendance": 79.1,
       "submit": 92.0
     },
     {
       "date": "11-29",
-      "attendance": 76.7,
+      "attendance": 77.6,
       "submit": 92.5
     },
     {
       "date": "11-30",
-      "attendance": 79.7,
-      "submit": 84.8
+      "attendance": 80.6,
+      "submit": 85.3
     }
   ],
   "lesson": {
-    "completion_rate": 55.4,
-    "called": 51,
+    "completion_rate": 59.8,
+    "called": 55,
     "total": 92,
-    "class_coverage": "19/19",
+    "class_coverage": "20/20",
     "teacher_count": 24,
     "uncovered_classes": [
-      "十年级 G22",
-      "九年级 G12",
-      "十二年级 A22",
-      "高数CR2(F26)",
       "九年级 G11",
-      "十年级 G21",
+      "高数CR2(F26)",
+      "九年级 G12",
       "十一年级 AS1",
       "十二年级 A21",
+      "十年级 G21",
+      "十一年级 AS3",
+      "十年级 G22",
       "十一年级 AS2",
-      "十一年级 AS3"
+      "十二年级 A22"
     ],
     "uncovered_teachers": [
       {
@@ -2043,28 +2069,12 @@
         "location": "LT3-109"
       },
       {
-        "class": "十年级 G21",
-        "class_id": 517698,
-        "subject": "英语第二语言口语",
-        "teacher": "Johannes van Baardewijk",
-        "time": "10:00-10:40",
-        "location": "LT3-122"
-      },
-      {
         "class": "十年级 G22",
         "class_id": 521637,
         "subject": "英语第二语言",
         "teacher": "王伊",
         "time": "10:00-10:40",
         "location": "LT3-109"
-      },
-      {
-        "class": "十年级 G22",
-        "class_id": 521637,
-        "subject": "英语第二语言口语",
-        "teacher": "Johannes van Baardewijk",
-        "time": "10:00-10:40",
-        "location": "LT3-122"
       },
       {
         "class": "高数CR2(F26)",
@@ -2163,28 +2173,12 @@
         "location": "LT3-109"
       },
       {
-        "class": "十年级 G21",
-        "class_id": 517698,
-        "subject": "英语第二语言口语",
-        "teacher": "Johannes van Baardewijk",
-        "time": "10:50-11:30",
-        "location": "LT3-122"
-      },
-      {
         "class": "十年级 G22",
         "class_id": 521637,
         "subject": "英语第二语言",
         "teacher": "王伊",
         "time": "10:50-11:30",
         "location": "LT3-109"
-      },
-      {
-        "class": "十年级 G22",
-        "class_id": 521637,
-        "subject": "英语第二语言口语",
-        "teacher": "Johannes van Baardewijk",
-        "time": "10:50-11:30",
-        "location": "LT3-122"
       },
       {
         "class": "高数CR2(F26)",
