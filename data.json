@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-30 12:27",
+  "updated_at": "2026-11-30 12:33",
   "school": {
-    "rate": 76.7,
-    "present": 227,
-    "total": 296,
+    "rate": 77.6,
+    "present": 253,
+    "total": 326,
     "late": 8,
-    "absent": 69,
-    "leave": 58
+    "absent": 73,
+    "leave": 62
   },
   "summary": {
     "pending_yesterday": 0,
@@ -133,6 +133,23 @@
       ]
     },
     {
+      "name": "英语写作A0(F26)",
+      "teacher": "王偲儿",
+      "rate": 86.7,
+      "present_text": "26/30人次",
+      "present": 26,
+      "total": 30,
+      "absent": 4,
+      "late": 0,
+      "early": 0,
+      "leave": 4,
+      "status": "异常",
+      "time_spans": [
+        "10:00-10:40",
+        "10:50-11:30"
+      ]
+    },
+    {
       "name": "英语写作AQ2(F26)",
       "teacher": "贺珍谊",
       "rate": 100.0,
@@ -217,6 +234,56 @@
     }
   ],
   "absent_students": [
+    {
+      "name": "胡鑫玥",
+      "class": "G23",
+      "reason": "病假_【已通过】 2026/11/30 8:00:00 至 2026/11/30 17:00:00  身体不适 ",
+      "type": "病假",
+      "courses": [
+        {
+          "course": "数学A0(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "数学A0(F26)",
+          "time": "09:10-09:50"
+        },
+        {
+          "course": "英语写作A0(F26)",
+          "time": "10:00-10:40"
+        },
+        {
+          "course": "英语写作A0(F26)",
+          "time": "10:50-11:30"
+        }
+      ],
+      "updated_at": "2026-11-30T12:32:56"
+    },
+    {
+      "name": "耿子涵",
+      "class": "G23",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "数学A0(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "数学A0(F26)",
+          "time": "09:10-09:50"
+        },
+        {
+          "course": "英语写作A0(F26)",
+          "time": "10:00-10:40"
+        },
+        {
+          "course": "英语写作A0(F26)",
+          "time": "10:50-11:30"
+        }
+      ],
+      "updated_at": "2026-11-30T12:32:56"
+    },
     {
       "name": "周原",
       "class": "AS1",
@@ -671,40 +738,6 @@
       "updated_at": "2026-11-30T09:17:05"
     },
     {
-      "name": "胡鑫玥",
-      "class": "G23",
-      "reason": "病假_【已通过】 2026/11/30 8:00:00 至 2026/11/30 17:00:00  身体不适 ",
-      "type": "病假",
-      "courses": [
-        {
-          "course": "数学A0(F26)",
-          "time": "08:20-09:00"
-        },
-        {
-          "course": "数学A0(F26)",
-          "time": "09:10-09:50"
-        }
-      ],
-      "updated_at": "2026-11-30T09:11:43"
-    },
-    {
-      "name": "耿子涵",
-      "class": "G23",
-      "reason": "当日缺课且无请假单",
-      "type": "旷课",
-      "courses": [
-        {
-          "course": "数学A0(F26)",
-          "time": "08:20-09:00"
-        },
-        {
-          "course": "数学A0(F26)",
-          "time": "09:10-09:50"
-        }
-      ],
-      "updated_at": "2026-11-30T09:11:43"
-    },
-    {
       "name": "张彧州",
       "class": "G23",
       "reason": "当日缺课且无请假单",
@@ -947,14 +980,6 @@
       "location": "LT3-122"
     },
     {
-      "class": "十年级 G23",
-      "class_id": 521638,
-      "subject": "英语第二语言写作",
-      "teacher": "王偲儿",
-      "time": "10:00-10:40",
-      "location": "LT3-107"
-    },
-    {
       "class": "高数CR2(F26)",
       "class_id": 521015,
       "subject": "高等数学",
@@ -1073,14 +1098,6 @@
       "teacher": "Johannes van Baardewijk",
       "time": "10:50-11:30",
       "location": "LT3-122"
-    },
-    {
-      "class": "十年级 G23",
-      "class_id": 521638,
-      "subject": "英语第二语言写作",
-      "teacher": "王偲儿",
-      "time": "10:50-11:30",
-      "location": "LT3-107"
     },
     {
       "class": "高数CR2(F26)",
@@ -1353,6 +1370,16 @@
       "delay_min": 4
     },
     {
+      "class": "十年级 G23",
+      "class_id": 521638,
+      "subject": "英语第二语言写作",
+      "teacher": "王偲儿",
+      "time": "10:00-10:40",
+      "location": "LT3-107",
+      "called_at": "2026-11-30T12:32:43",
+      "delay_min": 153
+    },
+    {
       "class": "十年级 G21",
       "class_id": 517698,
       "subject": "英语第二语言写作",
@@ -1423,6 +1450,16 @@
       "delay_min": 41
     },
     {
+      "class": "十年级 G23",
+      "class_id": 521638,
+      "subject": "英语第二语言写作",
+      "teacher": "王偲儿",
+      "time": "10:50-11:30",
+      "location": "LT3-107",
+      "called_at": "2026-11-30T12:32:56",
+      "delay_min": 103
+    },
+    {
       "class": "十年级 G21",
       "class_id": 517698,
       "subject": "英语第二语言写作",
@@ -1464,11 +1501,11 @@
     }
   ],
   "teacher_last_call": {
+    "王偲儿": "2026-11-30T12:32:56",
     "杨燕霖": "2026-11-30T11:31:07",
     "郝畅": "2026-11-30T11:12:28",
     "贺珍谊": "2026-11-30T10:51:52",
     "刘知言": "2026-11-30T10:06:48",
-    "王偲儿": "2026-11-30T09:50:18",
     "职梦凡": "2026-11-30T10:06:48",
     "钱嘉音": "2026-11-30T09:36:35",
     "沈译宇": "2026-11-30T09:17:05",
@@ -1478,55 +1515,54 @@
   "trend": [
     {
       "date": "11-24",
-      "attendance": 81.2,
+      "attendance": 82.1,
       "submit": 90.0
     },
     {
       "date": "11-25",
-      "attendance": 79.7,
+      "attendance": 80.6,
       "submit": 90.5
     },
     {
       "date": "11-26",
-      "attendance": 78.2,
+      "attendance": 79.1,
       "submit": 91.0
     },
     {
       "date": "11-27",
-      "attendance": 76.7,
+      "attendance": 77.6,
       "submit": 91.5
     },
     {
       "date": "11-28",
-      "attendance": 75.2,
+      "attendance": 76.1,
       "submit": 92.0
     },
     {
       "date": "11-29",
-      "attendance": 73.7,
+      "attendance": 74.6,
       "submit": 92.5
     },
     {
       "date": "11-30",
-      "attendance": 76.7,
-      "submit": 83.3
+      "attendance": 77.6,
+      "submit": 83.8
     }
   ],
   "lesson": {
-    "completion_rate": 51.4,
-    "called": 37,
+    "completion_rate": 54.2,
+    "called": 39,
     "total": 72,
-    "class_coverage": "12/12",
+    "class_coverage": "13/13",
     "teacher_count": 18,
     "uncovered_classes": [
       "十一年级 AS2",
-      "十年级 G21",
-      "十二年级 A21",
       "十二年级 A22",
-      "高数CR2(F26)",
-      "十一年级 AS3",
-      "十年级 G23",
+      "十二年级 A21",
+      "十年级 G21",
       "十一年级 AS1",
+      "十一年级 AS3",
+      "高数CR2(F26)",
       "十年级 G22"
     ],
     "uncovered_teachers": [
@@ -1667,14 +1703,6 @@
         "location": "LT3-122"
       },
       {
-        "class": "十年级 G23",
-        "class_id": 521638,
-        "subject": "英语第二语言写作",
-        "teacher": "王偲儿",
-        "time": "10:00-10:40",
-        "location": "LT3-107"
-      },
-      {
         "class": "高数CR2(F26)",
         "class_id": 521015,
         "subject": "高等数学",
@@ -1793,14 +1821,6 @@
         "teacher": "Johannes van Baardewijk",
         "time": "10:50-11:30",
         "location": "LT3-122"
-      },
-      {
-        "class": "十年级 G23",
-        "class_id": 521638,
-        "subject": "英语第二语言写作",
-        "teacher": "王偲儿",
-        "time": "10:50-11:30",
-        "location": "LT3-107"
       },
       {
         "class": "高数CR2(F26)",
