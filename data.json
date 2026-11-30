@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-30 13:20",
+  "updated_at": "2026-11-30 13:25",
   "school": {
-    "rate": 78.4,
-    "present": 309,
+    "rate": 78.7,
+    "present": 310,
     "total": 394,
     "late": 9,
-    "absent": 85,
+    "absent": 84,
     "leave": 69
   },
   "summary": {
@@ -18,11 +18,11 @@
     {
       "name": "代数C0(F26)",
       "teacher": "张小翼",
-      "rate": 62.5,
-      "present_text": "5/8人次",
-      "present": 5,
+      "rate": 75.0,
+      "present_text": "6/8人次",
+      "present": 6,
       "total": 8,
-      "absent": 3,
+      "absent": 2,
       "late": 0,
       "early": 0,
       "leave": 0,
@@ -325,7 +325,7 @@
           "time": "13:00-13:40"
         }
       ],
-      "updated_at": "2026-11-30T13:18:29"
+      "updated_at": "2026-11-30T13:21:15"
     },
     {
       "name": "马镕锴",
@@ -338,28 +338,7 @@
           "time": "13:00-13:40"
         }
       ],
-      "updated_at": "2026-11-30T13:18:29"
-    },
-    {
-      "name": "段锦沐",
-      "class": "A21",
-      "reason": "当日缺课且无请假单",
-      "type": "旷课",
-      "courses": [
-        {
-          "course": "经济C0(F26)",
-          "time": "09:10-09:50"
-        },
-        {
-          "course": "经济C0(F26)",
-          "time": "10:00-10:40"
-        },
-        {
-          "course": "代数C0(F26)",
-          "time": "13:00-13:40"
-        }
-      ],
-      "updated_at": "2026-11-30T13:18:29"
+      "updated_at": "2026-11-30T13:21:15"
     },
     {
       "name": "李潇行",
@@ -648,6 +627,23 @@
         }
       ],
       "updated_at": "2026-11-30T11:31:07"
+    },
+    {
+      "name": "段锦沐",
+      "class": "A21",
+      "reason": "事假_【已通过】 2026/11/30 8:00:00 至 2026/11/30 10:00:00  请假 ",
+      "type": "事假",
+      "courses": [
+        {
+          "course": "经济C0(F26)",
+          "time": "09:10-09:50"
+        },
+        {
+          "course": "经济C0(F26)",
+          "time": "10:00-10:40"
+        }
+      ],
+      "updated_at": "2026-11-30T10:37:22"
     },
     {
       "name": "朱景璇",
@@ -1656,7 +1652,7 @@
     }
   ],
   "teacher_last_call": {
-    "张小翼": "2026-11-30T13:18:29",
+    "张小翼": "2026-11-30T13:21:15",
     "米万宝": "2026-11-30T13:01:44",
     "朱嘉怡": "2026-11-30T13:01:11",
     "李昊骏": "2026-11-30T13:00:39",
@@ -1674,38 +1670,38 @@
   "trend": [
     {
       "date": "11-24",
-      "attendance": 82.9,
+      "attendance": 83.2,
       "submit": 90.0
     },
     {
       "date": "11-25",
-      "attendance": 81.4,
+      "attendance": 81.7,
       "submit": 90.5
     },
     {
       "date": "11-26",
-      "attendance": 79.9,
+      "attendance": 80.2,
       "submit": 91.0
     },
     {
       "date": "11-27",
-      "attendance": 78.4,
+      "attendance": 78.7,
       "submit": 91.5
     },
     {
       "date": "11-28",
-      "attendance": 76.9,
+      "attendance": 77.2,
       "submit": 92.0
     },
     {
       "date": "11-29",
-      "attendance": 75.4,
+      "attendance": 75.7,
       "submit": 92.5
     },
     {
       "date": "11-30",
-      "attendance": 78.4,
-      "submit": 84.2
+      "attendance": 78.7,
+      "submit": 84.3
     }
   ],
   "lesson": {
@@ -1715,14 +1711,14 @@
     "class_coverage": "18/18",
     "teacher_count": 18,
     "uncovered_classes": [
+      "高数CR2(F26)",
       "十一年级 AS1",
-      "十一年级 AS3",
+      "十二年级 A21",
+      "十年级 G21",
+      "十年级 G22",
       "十二年级 A22",
       "十一年级 AS2",
-      "十年级 G21",
-      "十二年级 A21",
-      "高数CR2(F26)",
-      "十年级 G22"
+      "十一年级 AS3"
     ],
     "uncovered_teachers": [
       {
