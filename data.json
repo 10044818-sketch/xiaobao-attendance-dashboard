@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-30 10:35",
+  "updated_at": "2026-11-30 10:41",
   "school": {
-    "rate": 75.2,
-    "present": 191,
+    "rate": 75.6,
+    "present": 192,
     "total": 254,
-    "late": 6,
-    "absent": 63,
+    "late": 7,
+    "absent": 62,
     "leave": 53
   },
   "summary": {
@@ -101,12 +101,12 @@
     {
       "name": "经济C0(F26)",
       "teacher": "郝畅",
-      "rate": 75.0,
-      "present_text": "12/16人次",
-      "present": 12,
+      "rate": 81.2,
+      "present_text": "13/16人次",
+      "present": 13,
       "total": 16,
-      "absent": 4,
-      "late": 2,
+      "absent": 3,
+      "late": 3,
       "early": 0,
       "leave": 2,
       "status": "异常",
@@ -199,6 +199,23 @@
     }
   ],
   "absent_students": [
+    {
+      "name": "段锦沐",
+      "class": "A21",
+      "reason": "事假_【已通过】 2026/11/30 8:00:00 至 2026/11/30 10:00:00  请假 ",
+      "type": "事假",
+      "courses": [
+        {
+          "course": "经济C0(F26)",
+          "time": "09:10-09:50"
+        },
+        {
+          "course": "经济C0(F26)",
+          "time": "10:00-10:40"
+        }
+      ],
+      "updated_at": "2026-11-30T10:37:22"
+    },
     {
       "name": "翁瑾萱",
       "class": "G12",
@@ -348,40 +365,6 @@
       "updated_at": "2026-11-30T10:00:23"
     },
     {
-      "name": "茆睿恺",
-      "class": "A22",
-      "reason": "当日缺课且无请假单",
-      "type": "旷课",
-      "courses": [
-        {
-          "course": "经济C0(F26)",
-          "time": "09:10-09:50"
-        },
-        {
-          "course": "经济C0(F26)",
-          "time": "10:00-10:40"
-        }
-      ],
-      "updated_at": "2026-11-30T09:59:52"
-    },
-    {
-      "name": "段锦沐",
-      "class": "A21",
-      "reason": "事假_【已通过】 2026/11/30 8:00:00 至 2026/11/30 10:00:00  请假 ",
-      "type": "事假",
-      "courses": [
-        {
-          "course": "经济C0(F26)",
-          "time": "09:10-09:50"
-        },
-        {
-          "course": "经济C0(F26)",
-          "time": "10:00-10:40"
-        }
-      ],
-      "updated_at": "2026-11-30T09:59:52"
-    },
-    {
       "name": "余天泽",
       "class": "G12",
       "reason": "病假_【已通过】 2026/11/30 0:00:00 至 2026/12/5 7:00:00  请假 ",
@@ -401,6 +384,19 @@
         }
       ],
       "updated_at": "2026-11-30T09:59:26"
+    },
+    {
+      "name": "茆睿恺",
+      "class": "A22",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "经济C0(F26)",
+          "time": "09:10-09:50"
+        }
+      ],
+      "updated_at": "2026-11-30T09:59:25"
     },
     {
       "name": "栾雨乔",
@@ -807,6 +803,118 @@
       "teacher": "孙鹏",
       "time": "09:10-09:50",
       "location": "LT3-111"
+    },
+    {
+      "class": "十一年级 AS1",
+      "class_id": 442959,
+      "subject": "数学",
+      "teacher": "潘子清",
+      "time": "10:00-10:40",
+      "location": "LT3-121"
+    },
+    {
+      "class": "十一年级 AS1",
+      "class_id": 442959,
+      "subject": "数学",
+      "teacher": "刘晨璐",
+      "time": "10:00-10:40",
+      "location": "LT3-114"
+    },
+    {
+      "class": "十一年级 AS2",
+      "class_id": 442960,
+      "subject": "数学",
+      "teacher": "潘子清",
+      "time": "10:00-10:40",
+      "location": "LT3-121"
+    },
+    {
+      "class": "十一年级 AS2",
+      "class_id": 442960,
+      "subject": "数学",
+      "teacher": "刘晨璐",
+      "time": "10:00-10:40",
+      "location": "LT3-114"
+    },
+    {
+      "class": "十一年级 AS3",
+      "class_id": 442961,
+      "subject": "数学",
+      "teacher": "刘晨璐",
+      "time": "10:00-10:40",
+      "location": "LT3-114"
+    },
+    {
+      "class": "十二年级 A21",
+      "class_id": 366030,
+      "subject": "高等数学",
+      "teacher": "李俊",
+      "time": "10:00-10:40",
+      "location": "LT3-208"
+    },
+    {
+      "class": "十二年级 A22",
+      "class_id": 366031,
+      "subject": "数学",
+      "teacher": "刘晨璐",
+      "time": "10:00-10:40",
+      "location": "LT3-114"
+    },
+    {
+      "class": "十二年级 A22",
+      "class_id": 366031,
+      "subject": "高等数学",
+      "teacher": "李俊",
+      "time": "10:00-10:40",
+      "location": "LT3-208"
+    },
+    {
+      "class": "十年级 G21",
+      "class_id": 517698,
+      "subject": "英语第二语言",
+      "teacher": "王伊",
+      "time": "10:00-10:40",
+      "location": "LT3-109"
+    },
+    {
+      "class": "十年级 G21",
+      "class_id": 517698,
+      "subject": "英语第二语言口语",
+      "teacher": "Johannes van Baardewijk",
+      "time": "10:00-10:40",
+      "location": "LT3-122"
+    },
+    {
+      "class": "十年级 G22",
+      "class_id": 521637,
+      "subject": "英语第二语言",
+      "teacher": "王伊",
+      "time": "10:00-10:40",
+      "location": "LT3-109"
+    },
+    {
+      "class": "十年级 G22",
+      "class_id": 521637,
+      "subject": "英语第二语言口语",
+      "teacher": "Johannes van Baardewijk",
+      "time": "10:00-10:40",
+      "location": "LT3-122"
+    },
+    {
+      "class": "十年级 G23",
+      "class_id": 521638,
+      "subject": "英语第二语言写作",
+      "teacher": "王偲儿",
+      "time": "10:00-10:40",
+      "location": "LT3-107"
+    },
+    {
+      "class": "高数CR2(F26)",
+      "class_id": 521015,
+      "subject": "高等数学",
+      "teacher": "李俊",
+      "time": "10:00-10:40",
+      "location": "LT3-208"
     }
   ],
   "called_roll_call": [
@@ -1019,12 +1127,102 @@
       "location": "LT3-114",
       "called_at": "2026-11-30T09:36:35",
       "delay_min": 27
+    },
+    {
+      "class": "九年级 G11",
+      "class_id": 487607,
+      "subject": "音乐",
+      "teacher": "刘知言",
+      "time": "10:00-10:40",
+      "location": "LT3-108",
+      "called_at": "2026-11-30T10:06:48",
+      "delay_min": 7
+    },
+    {
+      "class": "九年级 G12",
+      "class_id": 521410,
+      "subject": "音乐",
+      "teacher": "刘知言",
+      "time": "10:00-10:40",
+      "location": "LT3-108",
+      "called_at": "2026-11-30T10:06:48",
+      "delay_min": 7
+    },
+    {
+      "class": "十一年级 AS1",
+      "class_id": 442959,
+      "subject": "数学",
+      "teacher": "杨燕霖",
+      "time": "10:00-10:40",
+      "location": "LT3-221",
+      "called_at": "2026-11-30T10:03:40",
+      "delay_min": 4
+    },
+    {
+      "class": "十一年级 AS2",
+      "class_id": 442960,
+      "subject": "数学",
+      "teacher": "杨燕霖",
+      "time": "10:00-10:40",
+      "location": "LT3-221",
+      "called_at": "2026-11-30T10:03:40",
+      "delay_min": 4
+    },
+    {
+      "class": "十一年级 AS3",
+      "class_id": 442961,
+      "subject": "数学",
+      "teacher": "杨燕霖",
+      "time": "10:00-10:40",
+      "location": "LT3-221",
+      "called_at": "2026-11-30T10:03:40",
+      "delay_min": 4
+    },
+    {
+      "class": "十年级 G21",
+      "class_id": 517698,
+      "subject": "英语第二语言写作",
+      "teacher": "贺珍谊",
+      "time": "10:00-10:40",
+      "location": "LT3-111",
+      "called_at": "2026-11-30T10:11:00",
+      "delay_min": 11
+    },
+    {
+      "class": "十年级 G22",
+      "class_id": 521637,
+      "subject": "英语第二语言写作",
+      "teacher": "贺珍谊",
+      "time": "10:00-10:40",
+      "location": "LT3-111",
+      "called_at": "2026-11-30T10:11:00",
+      "delay_min": 11
+    },
+    {
+      "class": "十二年级 A21",
+      "class_id": 366030,
+      "subject": "经济学",
+      "teacher": "郝畅",
+      "time": "10:00-10:40",
+      "location": "LT3-209",
+      "called_at": "2026-11-30T10:37:22",
+      "delay_min": 37
+    },
+    {
+      "class": "十二年级 A22",
+      "class_id": 366031,
+      "subject": "经济学",
+      "teacher": "郝畅",
+      "time": "10:00-10:40",
+      "location": "LT3-209",
+      "called_at": "2026-11-30T10:37:22",
+      "delay_min": 37
     }
   ],
   "teacher_last_call": {
     "贺珍谊": "2026-11-30T10:11:00",
     "杨燕霖": "2026-11-30T10:03:40",
-    "郝畅": "2026-11-30T09:59:52",
+    "郝畅": "2026-11-30T10:37:22",
     "刘知言": "2026-11-30T10:06:48",
     "王偲儿": "2026-11-30T09:50:18",
     "职梦凡": "2026-11-30T10:06:48",
@@ -1036,50 +1234,56 @@
   "trend": [
     {
       "date": "11-24",
-      "attendance": 79.7,
+      "attendance": 80.1,
       "submit": 90.0
     },
     {
       "date": "11-25",
-      "attendance": 78.2,
+      "attendance": 78.6,
       "submit": 90.5
     },
     {
       "date": "11-26",
-      "attendance": 76.7,
+      "attendance": 77.1,
       "submit": 91.0
     },
     {
       "date": "11-27",
-      "attendance": 75.2,
+      "attendance": 75.6,
       "submit": 91.5
     },
     {
       "date": "11-28",
-      "attendance": 73.7,
+      "attendance": 74.1,
       "submit": 92.0
     },
     {
       "date": "11-29",
-      "attendance": 72.2,
+      "attendance": 72.6,
       "submit": 92.5
     },
     {
       "date": "11-30",
-      "attendance": 75.2,
-      "submit": 82.6
+      "attendance": 75.6,
+      "submit": 82.8
     }
   ],
   "lesson": {
-    "completion_rate": 80.8,
-    "called": 21,
-    "total": 26,
+    "completion_rate": 61.2,
+    "called": 30,
+    "total": 49,
     "class_coverage": "11/11",
-    "teacher_count": 10,
+    "teacher_count": 17,
     "uncovered_classes": [
+      "十年级 G21",
+      "十二年级 A21",
+      "十一年级 AS3",
+      "高数CR2(F26)",
       "十一年级 AS1",
-      "十一年级 AS2",
-      "十年级 G21"
+      "十年级 G22",
+      "十年级 G23",
+      "十二年级 A22",
+      "十一年级 AS2"
     ],
     "uncovered_teachers": [
       {
@@ -1121,6 +1325,118 @@
         "teacher": "孙鹏",
         "time": "09:10-09:50",
         "location": "LT3-111"
+      },
+      {
+        "class": "十一年级 AS1",
+        "class_id": 442959,
+        "subject": "数学",
+        "teacher": "潘子清",
+        "time": "10:00-10:40",
+        "location": "LT3-121"
+      },
+      {
+        "class": "十一年级 AS1",
+        "class_id": 442959,
+        "subject": "数学",
+        "teacher": "刘晨璐",
+        "time": "10:00-10:40",
+        "location": "LT3-114"
+      },
+      {
+        "class": "十一年级 AS2",
+        "class_id": 442960,
+        "subject": "数学",
+        "teacher": "潘子清",
+        "time": "10:00-10:40",
+        "location": "LT3-121"
+      },
+      {
+        "class": "十一年级 AS2",
+        "class_id": 442960,
+        "subject": "数学",
+        "teacher": "刘晨璐",
+        "time": "10:00-10:40",
+        "location": "LT3-114"
+      },
+      {
+        "class": "十一年级 AS3",
+        "class_id": 442961,
+        "subject": "数学",
+        "teacher": "刘晨璐",
+        "time": "10:00-10:40",
+        "location": "LT3-114"
+      },
+      {
+        "class": "十二年级 A21",
+        "class_id": 366030,
+        "subject": "高等数学",
+        "teacher": "李俊",
+        "time": "10:00-10:40",
+        "location": "LT3-208"
+      },
+      {
+        "class": "十二年级 A22",
+        "class_id": 366031,
+        "subject": "数学",
+        "teacher": "刘晨璐",
+        "time": "10:00-10:40",
+        "location": "LT3-114"
+      },
+      {
+        "class": "十二年级 A22",
+        "class_id": 366031,
+        "subject": "高等数学",
+        "teacher": "李俊",
+        "time": "10:00-10:40",
+        "location": "LT3-208"
+      },
+      {
+        "class": "十年级 G21",
+        "class_id": 517698,
+        "subject": "英语第二语言",
+        "teacher": "王伊",
+        "time": "10:00-10:40",
+        "location": "LT3-109"
+      },
+      {
+        "class": "十年级 G21",
+        "class_id": 517698,
+        "subject": "英语第二语言口语",
+        "teacher": "Johannes van Baardewijk",
+        "time": "10:00-10:40",
+        "location": "LT3-122"
+      },
+      {
+        "class": "十年级 G22",
+        "class_id": 521637,
+        "subject": "英语第二语言",
+        "teacher": "王伊",
+        "time": "10:00-10:40",
+        "location": "LT3-109"
+      },
+      {
+        "class": "十年级 G22",
+        "class_id": 521637,
+        "subject": "英语第二语言口语",
+        "teacher": "Johannes van Baardewijk",
+        "time": "10:00-10:40",
+        "location": "LT3-122"
+      },
+      {
+        "class": "十年级 G23",
+        "class_id": 521638,
+        "subject": "英语第二语言写作",
+        "teacher": "王偲儿",
+        "time": "10:00-10:40",
+        "location": "LT3-107"
+      },
+      {
+        "class": "高数CR2(F26)",
+        "class_id": 521015,
+        "subject": "高等数学",
+        "teacher": "李俊",
+        "time": "10:00-10:40",
+        "location": "LT3-208"
       }
     ]
   }
