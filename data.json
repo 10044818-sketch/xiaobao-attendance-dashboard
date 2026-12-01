@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-01 09:15",
+  "updated_at": "2026-12-01 09:18",
   "school": {
-    "rate": 68.8,
-    "present": 22,
-    "total": 32,
+    "rate": 65.7,
+    "present": 23,
+    "total": 35,
     "late": 1,
-    "absent": 10,
+    "absent": 12,
     "leave": 6
   },
   "summary": {
@@ -63,9 +63,51 @@
       "time_spans": [
         "08:20-09:00"
       ]
+    },
+    {
+      "name": "艺术CB(F26)",
+      "teacher": "朱嘉怡",
+      "rate": 33.3,
+      "present_text": "1/3人次",
+      "present": 1,
+      "total": 3,
+      "absent": 2,
+      "late": 0,
+      "early": 0,
+      "leave": 0,
+      "status": "异常",
+      "time_spans": [
+        "09:10-09:50"
+      ]
     }
   ],
   "absent_students": [
+    {
+      "name": "洪若玲",
+      "class": "A22",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "艺术CB(F26)",
+          "time": "09:10-09:50"
+        }
+      ],
+      "updated_at": "2026-12-01T09:16:29"
+    },
+    {
+      "name": "高子涵",
+      "class": "A22",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "艺术CB(F26)",
+          "time": "09:10-09:50"
+        }
+      ],
+      "updated_at": "2026-12-01T09:16:29"
+    },
     {
       "name": "周原",
       "class": "AS1",
@@ -413,66 +455,66 @@
     }
   ],
   "teacher_last_call": {
+    "朱嘉怡": "2026-12-01T09:16:29",
     "余震": "2026-12-01T09:12:33",
-    "袁西援": "2026-12-01T09:00:50",
-    "朱嘉怡": "2026-12-01T08:20:45"
+    "袁西援": "2026-12-01T09:00:50"
   },
   "trend": [
     {
       "date": "11-25",
-      "attendance": 73.3,
+      "attendance": 70.2,
       "submit": 90.0
     },
     {
       "date": "11-26",
-      "attendance": 71.8,
+      "attendance": 68.7,
       "submit": 90.5
     },
     {
       "date": "11-27",
-      "attendance": 70.3,
+      "attendance": 67.2,
       "submit": 91.0
     },
     {
       "date": "11-28",
-      "attendance": 68.8,
+      "attendance": 65.7,
       "submit": 91.5
     },
     {
       "date": "11-29",
-      "attendance": 67.3,
+      "attendance": 64.2,
       "submit": 92.0
     },
     {
       "date": "11-30",
-      "attendance": 65.8,
+      "attendance": 62.7,
       "submit": 92.5
     },
     {
       "date": "12-01",
-      "attendance": 68.8,
-      "submit": 79.4
+      "attendance": 65.7,
+      "submit": 77.8
     }
   ],
   "lesson": {
     "completion_rate": 22.2,
     "called": 6,
     "total": 27,
-    "class_coverage": "3/3",
+    "class_coverage": "4/4",
     "teacher_count": 11,
     "uncovered_classes": [
-      "十年级 G22",
-      "十年级 G23",
-      "十一年级 AS1",
-      "十一年级 AS3",
-      "化学CB(F26)",
-      "九年级 G12",
-      "十年级 G21",
+      "九年级 G11",
       "十二年级 A21",
-      "十一年级 AS2",
       "化学BZ(F26)",
       "十二年级 A22",
-      "九年级 G11"
+      "十一年级 AS3",
+      "十年级 G23",
+      "十一年级 AS1",
+      "十一年级 AS2",
+      "十年级 G22",
+      "九年级 G12",
+      "化学CB(F26)",
+      "十年级 G21"
     ],
     "uncovered_teachers": [
       {
