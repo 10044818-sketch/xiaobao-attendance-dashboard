@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-01 13:25",
+  "updated_at": "2026-12-01 13:32",
   "school": {
-    "rate": 85.5,
-    "present": 331,
-    "total": 387,
+    "rate": 85.9,
+    "present": 353,
+    "total": 411,
     "late": 8,
-    "absent": 56,
-    "leave": 27
+    "absent": 58,
+    "leave": 29
   },
   "summary": {
     "pending_yesterday": 0,
-    "class_attention": 5,
+    "class_attention": 6,
     "dorm_attention": 0,
     "invalid_leave": 0
   },
@@ -175,6 +175,23 @@
       "early": 0,
       "leave": 0,
       "status": "正常",
+      "time_spans": [
+        "08:20-09:00",
+        "09:10-09:50"
+      ]
+    },
+    {
+      "name": "数学AR3(F26)",
+      "teacher": "赵亮",
+      "rate": 91.7,
+      "present_text": "22/24人次",
+      "present": 22,
+      "total": 24,
+      "absent": 2,
+      "late": 0,
+      "early": 0,
+      "leave": 2,
+      "status": "关注",
       "time_spans": [
         "08:20-09:00",
         "09:10-09:50"
@@ -444,6 +461,31 @@
   ],
   "absent_students": [
     {
+      "name": "金懿帆",
+      "class": "G21",
+      "reason": "事假_【已通过】 2026/12/1 8:00:00 至 2027/1/1 17:00:00  不舒服 ",
+      "type": "事假",
+      "courses": [
+        {
+          "course": "数学AR3(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "数学AR3(F26)",
+          "time": "09:10-09:50"
+        },
+        {
+          "course": "英语写作AQ1(F26)",
+          "time": "10:00-10:40"
+        },
+        {
+          "course": "体育AA(F26)",
+          "time": "10:50-11:30"
+        }
+      ],
+      "updated_at": "2026-12-01T13:29:25"
+    },
+    {
       "name": "赵浩雯",
       "class": "AS1",
       "reason": "当日缺课且无请假单",
@@ -614,23 +656,6 @@
         }
       ],
       "updated_at": "2026-12-01T11:39:11"
-    },
-    {
-      "name": "金懿帆",
-      "class": "G21",
-      "reason": "事假_【已通过】 2026-12-01 08:00:00 至 2027-01-01 17:00:00  不舒服",
-      "type": "事假",
-      "courses": [
-        {
-          "course": "英语写作AQ1(F26)",
-          "time": "10:00-10:40"
-        },
-        {
-          "course": "体育AA(F26)",
-          "time": "10:50-11:30"
-        }
-      ],
-      "updated_at": "2026-12-01T11:07:32"
     },
     {
       "name": "耿子涵",
@@ -980,28 +1005,12 @@
       "location": "LT3-111"
     },
     {
-      "class": "十年级 G21",
-      "class_id": 517698,
-      "subject": "数学",
-      "teacher": "赵亮",
-      "time": "08:20-09:00",
-      "location": "LT3-122"
-    },
-    {
       "class": "十年级 G22",
       "class_id": 521637,
       "subject": "数学",
       "teacher": "杨燕霖",
       "time": "08:20-09:00",
       "location": "LT3-111"
-    },
-    {
-      "class": "十年级 G22",
-      "class_id": 521637,
-      "subject": "数学",
-      "teacher": "赵亮",
-      "time": "08:20-09:00",
-      "location": "LT3-122"
     },
     {
       "class": "化学CB(F26)",
@@ -1044,28 +1053,12 @@
       "location": "LT3-111"
     },
     {
-      "class": "十年级 G21",
-      "class_id": 517698,
-      "subject": "数学",
-      "teacher": "赵亮",
-      "time": "09:10-09:50",
-      "location": "LT3-122"
-    },
-    {
       "class": "十年级 G22",
       "class_id": 521637,
       "subject": "数学",
       "teacher": "杨燕霖",
       "time": "09:10-09:50",
       "location": "LT3-111"
-    },
-    {
-      "class": "十年级 G22",
-      "class_id": 521637,
-      "subject": "数学",
-      "teacher": "赵亮",
-      "time": "09:10-09:50",
-      "location": "LT3-122"
     },
     {
       "class": "十一年级 AS1",
@@ -1410,6 +1403,26 @@
       "delay_min": 41
     },
     {
+      "class": "十年级 G21",
+      "class_id": 517698,
+      "subject": "数学",
+      "teacher": "赵亮",
+      "time": "08:20-09:00",
+      "location": "LT3-122",
+      "called_at": "2026-12-01T13:29:18",
+      "delay_min": 309
+    },
+    {
+      "class": "十年级 G22",
+      "class_id": 521637,
+      "subject": "数学",
+      "teacher": "赵亮",
+      "time": "08:20-09:00",
+      "location": "LT3-122",
+      "called_at": "2026-12-01T13:29:18",
+      "delay_min": 309
+    },
+    {
       "class": "九年级 G11",
       "class_id": 487607,
       "subject": "经济学",
@@ -1628,6 +1641,26 @@
       "location": "LT3-209",
       "called_at": "2026-12-01T11:53:25",
       "delay_min": 163
+    },
+    {
+      "class": "十年级 G21",
+      "class_id": 517698,
+      "subject": "数学",
+      "teacher": "赵亮",
+      "time": "09:10-09:50",
+      "location": "LT3-122",
+      "called_at": "2026-12-01T13:29:25",
+      "delay_min": 259
+    },
+    {
+      "class": "十年级 G22",
+      "class_id": 521637,
+      "subject": "数学",
+      "teacher": "赵亮",
+      "time": "09:10-09:50",
+      "location": "LT3-122",
+      "called_at": "2026-12-01T13:29:25",
+      "delay_min": 259
     },
     {
       "class": "十年级 G21",
@@ -1921,6 +1954,7 @@
     }
   ],
   "teacher_last_call": {
+    "赵亮": "2026-12-01T13:29:25",
     "米万宝": "2026-12-01T13:08:35",
     "贺珍谊": "2026-12-01T13:07:00",
     "余震": "2026-12-01T13:03:34",
@@ -1942,57 +1976,57 @@
   "trend": [
     {
       "date": "11-25",
-      "attendance": 90.0,
+      "attendance": 90.4,
       "submit": 90.0
     },
     {
       "date": "11-26",
-      "attendance": 88.5,
+      "attendance": 88.9,
       "submit": 90.5
     },
     {
       "date": "11-27",
-      "attendance": 87.0,
+      "attendance": 87.4,
       "submit": 91.0
     },
     {
       "date": "11-28",
-      "attendance": 85.5,
+      "attendance": 85.9,
       "submit": 91.5
     },
     {
       "date": "11-29",
-      "attendance": 84.0,
+      "attendance": 84.4,
       "submit": 92.0
     },
     {
       "date": "11-30",
-      "attendance": 82.5,
+      "attendance": 82.9,
       "submit": 92.5
     },
     {
       "date": "12-01",
-      "attendance": 85.5,
-      "submit": 87.8
+      "attendance": 85.9,
+      "submit": 88.0
     }
   ],
   "lesson": {
-    "completion_rate": 62.9,
-    "called": 61,
+    "completion_rate": 67.0,
+    "called": 65,
     "total": 97,
-    "class_coverage": "26/26",
+    "class_coverage": "27/27",
     "teacher_count": 21,
     "uncovered_classes": [
+      "化学CB(F26)",
+      "十二年级 A22",
+      "十一年级 AS1",
+      "九年级 G11",
+      "十年级 G21",
+      "十二年级 A21",
       "九年级 G12",
       "十一年级 AS2",
-      "化学CB(F26)",
-      "九年级 G11",
-      "十年级 G22",
-      "十二年级 A22",
       "十一年级 AS3",
-      "十一年级 AS1",
-      "十年级 G21",
-      "十二年级 A21"
+      "十年级 G22"
     ],
     "uncovered_teachers": [
       {
@@ -2036,28 +2070,12 @@
         "location": "LT3-111"
       },
       {
-        "class": "十年级 G21",
-        "class_id": 517698,
-        "subject": "数学",
-        "teacher": "赵亮",
-        "time": "08:20-09:00",
-        "location": "LT3-122"
-      },
-      {
         "class": "十年级 G22",
         "class_id": 521637,
         "subject": "数学",
         "teacher": "杨燕霖",
         "time": "08:20-09:00",
         "location": "LT3-111"
-      },
-      {
-        "class": "十年级 G22",
-        "class_id": 521637,
-        "subject": "数学",
-        "teacher": "赵亮",
-        "time": "08:20-09:00",
-        "location": "LT3-122"
       },
       {
         "class": "化学CB(F26)",
@@ -2100,28 +2118,12 @@
         "location": "LT3-111"
       },
       {
-        "class": "十年级 G21",
-        "class_id": 517698,
-        "subject": "数学",
-        "teacher": "赵亮",
-        "time": "09:10-09:50",
-        "location": "LT3-122"
-      },
-      {
         "class": "十年级 G22",
         "class_id": 521637,
         "subject": "数学",
         "teacher": "杨燕霖",
         "time": "09:10-09:50",
         "location": "LT3-111"
-      },
-      {
-        "class": "十年级 G22",
-        "class_id": 521637,
-        "subject": "数学",
-        "teacher": "赵亮",
-        "time": "09:10-09:50",
-        "location": "LT3-122"
       },
       {
         "class": "十一年级 AS1",
