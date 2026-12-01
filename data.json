@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-01 10:50",
+  "updated_at": "2026-12-01 10:55",
   "school": {
-    "rate": 83.1,
-    "present": 187,
-    "total": 225,
+    "rate": 84.7,
+    "present": 232,
+    "total": 274,
     "late": 4,
-    "absent": 38,
-    "leave": 16
+    "absent": 42,
+    "leave": 17
   },
   "summary": {
     "pending_yesterday": 0,
-    "class_attention": 1,
+    "class_attention": 2,
     "dorm_attention": 0,
     "invalid_leave": 0
   },
@@ -18,10 +18,10 @@
     {
       "name": "体育9A(F26)",
       "teacher": "沈译宇",
-      "rate": 88.2,
-      "present_text": "15/17人次",
-      "present": 15,
-      "total": 17,
+      "rate": 89.5,
+      "present_text": "17/19人次",
+      "present": 17,
+      "total": 19,
       "absent": 2,
       "late": 1,
       "early": 0,
@@ -29,6 +29,38 @@
       "status": "异常",
       "time_spans": [
         "10:00-10:40"
+      ]
+    },
+    {
+      "name": "体育AA(F26)",
+      "teacher": "沈译宇",
+      "rate": 82.4,
+      "present_text": "14/17人次",
+      "present": 14,
+      "total": 17,
+      "absent": 3,
+      "late": 0,
+      "early": 0,
+      "leave": 1,
+      "status": "异常",
+      "time_spans": [
+        "10:50-11:30"
+      ]
+    },
+    {
+      "name": "体育AB(F26)",
+      "teacher": "沈译宇",
+      "rate": 94.1,
+      "present_text": "16/17人次",
+      "present": 16,
+      "total": 17,
+      "absent": 1,
+      "late": 0,
+      "early": 0,
+      "leave": 0,
+      "status": "关注",
+      "time_spans": [
+        "10:50-11:30"
       ]
     },
     {
@@ -85,9 +117,9 @@
       "name": "数学AR1(F26)",
       "teacher": "潘丽",
       "rate": 100.0,
-      "present_text": "20/20人次",
-      "present": 20,
-      "total": 20,
+      "present_text": "33/33人次",
+      "present": 33,
+      "total": 33,
       "absent": 0,
       "late": 0,
       "early": 0,
@@ -261,6 +293,66 @@
     }
   ],
   "absent_students": [
+    {
+      "name": "陈睿煊",
+      "class": "G22",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "体育AB(F26)",
+          "time": "10:50-11:30"
+        }
+      ],
+      "updated_at": "2026-12-01T10:53:15"
+    },
+    {
+      "name": "宋玟萱",
+      "class": "G21",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "体育AA(F26)",
+          "time": "10:50-11:30"
+        }
+      ],
+      "updated_at": "2026-12-01T10:53:15"
+    },
+    {
+      "name": "金懿帆",
+      "class": "G21",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "英语写作AQ1(F26)",
+          "time": "10:00-10:40"
+        },
+        {
+          "course": "体育AA(F26)",
+          "time": "10:50-11:30"
+        }
+      ],
+      "updated_at": "2026-12-01T10:53:15"
+    },
+    {
+      "name": "郭淑君",
+      "class": "G21",
+      "reason": "事假_【已通过】 2026/11/30 7:00:00 至 2026/12/4 15:00:00  不舒服 ",
+      "type": "事假",
+      "courses": [
+        {
+          "course": "英语写作AQ1(F26)",
+          "time": "10:00-10:40"
+        },
+        {
+          "course": "体育AA(F26)",
+          "time": "10:50-11:30"
+        }
+      ],
+      "updated_at": "2026-12-01T10:53:15"
+    },
     {
       "name": "赵浩雯",
       "class": "AS1",
@@ -470,32 +562,6 @@
         }
       ],
       "updated_at": "2026-12-01T10:07:32"
-    },
-    {
-      "name": "金懿帆",
-      "class": "G21",
-      "reason": "当日缺课且无请假单",
-      "type": "旷课",
-      "courses": [
-        {
-          "course": "英语写作AQ1(F26)",
-          "time": "10:00-10:40"
-        }
-      ],
-      "updated_at": "2026-12-01T10:02:35"
-    },
-    {
-      "name": "郭淑君",
-      "class": "G21",
-      "reason": "事假_【已通过】 2026/11/30 7:00:00 至 2026/12/4 15:00:00  不舒服 ",
-      "type": "事假",
-      "courses": [
-        {
-          "course": "英语写作AQ1(F26)",
-          "time": "10:00-10:40"
-        }
-      ],
-      "updated_at": "2026-12-01T10:02:35"
     },
     {
       "name": "翁瑾萱",
@@ -1392,6 +1458,7 @@
     }
   ],
   "teacher_last_call": {
+    "沈译宇": "2026-12-01T10:53:15",
     "魏刘伟": "2026-12-01T10:46:44",
     "Johannes van Baardewijk": "2026-12-01T10:46:29",
     "张小翼": "2026-12-01T10:46:22",
@@ -1400,7 +1467,6 @@
     "曾靓": "2026-12-01T10:09:17",
     "瞿芬": "2026-12-01T10:07:32",
     "贺珍谊": "2026-12-01T10:02:35",
-    "沈译宇": "2026-12-01T10:01:26",
     "潘丽": "2026-12-01T09:54:59",
     "郝畅": "2026-12-01T09:44:47",
     "余震": "2026-12-01T09:12:33",
@@ -1409,58 +1475,58 @@
   "trend": [
     {
       "date": "11-25",
-      "attendance": 87.6,
+      "attendance": 89.2,
       "submit": 90.0
     },
     {
       "date": "11-26",
-      "attendance": 86.1,
+      "attendance": 87.7,
       "submit": 90.5
     },
     {
       "date": "11-27",
-      "attendance": 84.6,
+      "attendance": 86.2,
       "submit": 91.0
     },
     {
       "date": "11-28",
-      "attendance": 83.1,
+      "attendance": 84.7,
       "submit": 91.5
     },
     {
       "date": "11-29",
-      "attendance": 81.6,
+      "attendance": 83.2,
       "submit": 92.0
     },
     {
       "date": "11-30",
-      "attendance": 80.1,
+      "attendance": 81.7,
       "submit": 92.5
     },
     {
       "date": "12-01",
-      "attendance": 83.1,
-      "submit": 86.5
+      "attendance": 84.7,
+      "submit": 87.3
     }
   ],
   "lesson": {
     "completion_rate": 41.6,
     "called": 32,
     "total": 77,
-    "class_coverage": "15/15",
+    "class_coverage": "17/17",
     "teacher_count": 20,
     "uncovered_classes": [
-      "十一年级 AS2",
-      "化学BZ(F26)",
-      "化学C0(F26)",
-      "十二年级 A21",
-      "十二年级 A22",
-      "十一年级 AS3",
-      "十一年级 AS1",
-      "十年级 G23",
       "十年级 G21",
+      "十一年级 AS1",
+      "化学BZ(F26)",
+      "十二年级 A21",
+      "十年级 G23",
+      "化学C0(F26)",
+      "化学CB(F26)",
       "十年级 G22",
-      "化学CB(F26)"
+      "十二年级 A22",
+      "十一年级 AS2",
+      "十一年级 AS3"
     ],
     "uncovered_teachers": [
       {
