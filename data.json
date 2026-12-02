@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-02 10:36",
+  "updated_at": "2026-12-02 10:40",
   "school": {
     "rate": 88.5,
-    "present": 170,
-    "total": 192,
+    "present": 177,
+    "total": 200,
     "late": 1,
-    "absent": 22,
+    "absent": 23,
     "leave": 16
   },
   "summary": {
@@ -179,6 +179,22 @@
       ]
     },
     {
+      "name": "雅思写作口语C0(F26)",
+      "teacher": "曹德娟",
+      "rate": 87.5,
+      "present_text": "7/8人次",
+      "present": 7,
+      "total": 8,
+      "absent": 1,
+      "late": 0,
+      "early": 0,
+      "leave": 0,
+      "status": "异常",
+      "time_spans": [
+        "10:00-10:40"
+      ]
+    },
+    {
       "name": "雅思词汇C0(F26)",
       "teacher": "贺珍谊",
       "rate": 87.5,
@@ -212,6 +228,19 @@
     }
   ],
   "absent_students": [
+    {
+      "name": "刘宇茗",
+      "class": "A22",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "雅思写作口语C0(F26)",
+          "time": "10:00-10:40"
+        }
+      ],
+      "updated_at": "2026-12-02T10:39:48"
+    },
     {
       "name": "胡鑫玥",
       "class": "G23",
@@ -644,6 +673,54 @@
       "teacher": "李俊",
       "time": "09:10-09:50",
       "location": "LT3-208"
+    },
+    {
+      "class": "九年级 G11",
+      "class_id": 487607,
+      "subject": "物理",
+      "teacher": "职梦凡",
+      "time": "10:00-10:40",
+      "location": "LT3-108"
+    },
+    {
+      "class": "九年级 G12",
+      "class_id": 521410,
+      "subject": "物理",
+      "teacher": "职梦凡",
+      "time": "10:00-10:40",
+      "location": "LT3-108"
+    },
+    {
+      "class": "十二年级 A21",
+      "class_id": 366030,
+      "subject": "物理",
+      "teacher": "曾靓",
+      "time": "10:00-10:40",
+      "location": "LT3-206"
+    },
+    {
+      "class": "十二年级 A21",
+      "class_id": 366030,
+      "subject": "生物",
+      "teacher": "张璐菲",
+      "time": "10:00-10:40",
+      "location": "LT3-208"
+    },
+    {
+      "class": "十二年级 A22",
+      "class_id": 366031,
+      "subject": "物理",
+      "teacher": "曾靓",
+      "time": "10:00-10:40",
+      "location": "LT3-206"
+    },
+    {
+      "class": "十二年级 A22",
+      "class_id": 366031,
+      "subject": "生物",
+      "teacher": "张璐菲",
+      "time": "10:00-10:40",
+      "location": "LT3-208"
     }
   ],
   "called_roll_call": [
@@ -776,9 +853,150 @@
       "location": "LT3-209",
       "called_at": "2026-12-02T09:40:38",
       "delay_min": 31
+    },
+    {
+      "class": "十二年级 A21",
+      "class_id": 366030,
+      "subject": "商科",
+      "teacher": "余震",
+      "time": "10:00-10:40",
+      "location": "LT3-219",
+      "called_at": "2026-12-02T09:59:27",
+      "delay_min": -1
+    },
+    {
+      "class": "十年级 G21",
+      "class_id": 517698,
+      "subject": "音乐",
+      "teacher": "刘知言",
+      "time": "10:00-10:40",
+      "location": "LT3-111",
+      "called_at": "2026-12-02T10:27:34",
+      "delay_min": 28
+    },
+    {
+      "class": "十二年级 A21",
+      "class_id": 366030,
+      "subject": "雅思写作口语",
+      "teacher": "曹德娟",
+      "time": "10:00-10:40",
+      "location": "LT3-209",
+      "called_at": "2026-12-02T10:39:48",
+      "delay_min": 40
+    },
+    {
+      "class": "十二年级 A22",
+      "class_id": 366031,
+      "subject": "雅思写作口语",
+      "teacher": "曹德娟",
+      "time": "10:00-10:40",
+      "location": "LT3-209",
+      "called_at": "2026-12-02T10:39:48",
+      "delay_min": 40
+    },
+    {
+      "class": "十年级 G22",
+      "class_id": 521637,
+      "subject": "体育",
+      "teacher": "沈译宇",
+      "time": "10:00-10:40",
+      "location": "",
+      "called_at": "2026-12-02T10:03:13",
+      "delay_min": 3
+    },
+    {
+      "class": "十一年级 AS1",
+      "class_id": 442959,
+      "subject": "经济学",
+      "teacher": "王肇君",
+      "time": "10:00-10:40",
+      "location": "LT3-121",
+      "called_at": "2026-12-02T10:00:15",
+      "delay_min": 0
+    },
+    {
+      "class": "十一年级 AS3",
+      "class_id": 442961,
+      "subject": "经济学",
+      "teacher": "王肇君",
+      "time": "10:00-10:40",
+      "location": "LT3-121",
+      "called_at": "2026-12-02T10:00:15",
+      "delay_min": 0
+    },
+    {
+      "class": "十一年级 AS1",
+      "class_id": 442959,
+      "subject": "化学",
+      "teacher": "米万宝",
+      "time": "10:00-10:40",
+      "location": "LT3-221",
+      "called_at": "2026-12-02T10:23:59",
+      "delay_min": 24
+    },
+    {
+      "class": "十一年级 AS2",
+      "class_id": 442960,
+      "subject": "化学",
+      "teacher": "米万宝",
+      "time": "10:00-10:40",
+      "location": "LT3-221",
+      "called_at": "2026-12-02T10:23:59",
+      "delay_min": 24
+    },
+    {
+      "class": "十一年级 AS3",
+      "class_id": 442961,
+      "subject": "化学",
+      "teacher": "米万宝",
+      "time": "10:00-10:40",
+      "location": "LT3-221",
+      "called_at": "2026-12-02T10:23:59",
+      "delay_min": 24
+    },
+    {
+      "class": "化学BY(F26)",
+      "class_id": 520900,
+      "subject": "化学",
+      "teacher": "米万宝",
+      "time": "10:00-10:40",
+      "location": "LT3-221",
+      "called_at": "2026-12-02T10:23:59",
+      "delay_min": 24
+    },
+    {
+      "class": "十年级 G23",
+      "class_id": 521638,
+      "subject": "经济学",
+      "teacher": "郝畅",
+      "time": "10:00-10:40",
+      "location": "LT3-107",
+      "called_at": "2026-12-02T10:31:35",
+      "delay_min": 32
+    },
+    {
+      "class": "十一年级 AS2",
+      "class_id": 442960,
+      "subject": "物理",
+      "teacher": "魏刘伟",
+      "time": "10:00-10:40",
+      "location": "LT3-114",
+      "called_at": "2026-12-02T10:02:18",
+      "delay_min": 2
+    },
+    {
+      "class": "十一年级 AS3",
+      "class_id": 442961,
+      "subject": "物理",
+      "teacher": "魏刘伟",
+      "time": "10:00-10:40",
+      "location": "LT3-114",
+      "called_at": "2026-12-02T10:02:18",
+      "delay_min": 2
     }
   ],
   "teacher_last_call": {
+    "曹德娟": "2026-12-02T10:39:48",
     "郝畅": "2026-12-02T10:31:35",
     "刘知言": "2026-12-02T10:27:34",
     "米万宝": "2026-12-02T10:23:59",
@@ -829,23 +1047,23 @@
     }
   ],
   "lesson": {
-    "completion_rate": 33.3,
-    "called": 13,
-    "total": 39,
-    "class_coverage": "12/12",
-    "teacher_count": 11,
+    "completion_rate": 45.8,
+    "called": 27,
+    "total": 59,
+    "class_coverage": "13/13",
+    "teacher_count": 19,
     "uncovered_classes": [
-      "十二年级 A21",
-      "十一年级 AS3",
-      "十年级 G22",
-      "九年级 G11",
-      "化学9A(F26)",
-      "十一年级 AS1",
-      "十年级 G21",
-      "九年级 G12",
       "高数CR2(F26)",
+      "十一年级 AS1",
+      "九年级 G11",
+      "十年级 G22",
+      "化学9A(F26)",
+      "十一年级 AS3",
+      "九年级 G12",
+      "十二年级 A22",
+      "十二年级 A21",
       "十一年级 AS2",
-      "十二年级 A22"
+      "十年级 G21"
     ],
     "uncovered_teachers": [
       {
@@ -1054,6 +1272,54 @@
         "subject": "高等数学",
         "teacher": "李俊",
         "time": "09:10-09:50",
+        "location": "LT3-208"
+      },
+      {
+        "class": "九年级 G11",
+        "class_id": 487607,
+        "subject": "物理",
+        "teacher": "职梦凡",
+        "time": "10:00-10:40",
+        "location": "LT3-108"
+      },
+      {
+        "class": "九年级 G12",
+        "class_id": 521410,
+        "subject": "物理",
+        "teacher": "职梦凡",
+        "time": "10:00-10:40",
+        "location": "LT3-108"
+      },
+      {
+        "class": "十二年级 A21",
+        "class_id": 366030,
+        "subject": "物理",
+        "teacher": "曾靓",
+        "time": "10:00-10:40",
+        "location": "LT3-206"
+      },
+      {
+        "class": "十二年级 A21",
+        "class_id": 366030,
+        "subject": "生物",
+        "teacher": "张璐菲",
+        "time": "10:00-10:40",
+        "location": "LT3-208"
+      },
+      {
+        "class": "十二年级 A22",
+        "class_id": 366031,
+        "subject": "物理",
+        "teacher": "曾靓",
+        "time": "10:00-10:40",
+        "location": "LT3-206"
+      },
+      {
+        "class": "十二年级 A22",
+        "class_id": 366031,
+        "subject": "生物",
+        "teacher": "张璐菲",
+        "time": "10:00-10:40",
         "location": "LT3-208"
       }
     ]
