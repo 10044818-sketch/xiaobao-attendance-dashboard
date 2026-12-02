@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-02 16:26",
+  "updated_at": "2026-12-02 16:31",
   "school": {
-    "rate": 83.1,
-    "present": 560,
-    "total": 674,
+    "rate": 83.6,
+    "present": 580,
+    "total": 694,
     "late": 4,
     "absent": 114,
     "leave": 98
@@ -144,6 +144,23 @@
       "time_spans": [
         "08:20-09:00",
         "09:10-09:50"
+      ]
+    },
+    {
+      "name": "数学AR1(F26)",
+      "teacher": "潘丽",
+      "rate": 100.0,
+      "present_text": "20/20人次",
+      "present": 20,
+      "total": 20,
+      "absent": 0,
+      "late": 0,
+      "early": 0,
+      "leave": 0,
+      "status": "正常",
+      "time_spans": [
+        "13:00-13:40",
+        "13:50-14:30"
       ]
     },
     {
@@ -1610,22 +1627,6 @@
       "location": "LT3-209"
     },
     {
-      "class": "十年级 G21",
-      "class_id": 517698,
-      "subject": "数学",
-      "teacher": "潘丽",
-      "time": "13:00-13:40",
-      "location": "LT3-109"
-    },
-    {
-      "class": "十年级 G22",
-      "class_id": 521637,
-      "subject": "数学",
-      "teacher": "潘丽",
-      "time": "13:00-13:40",
-      "location": "LT3-109"
-    },
-    {
       "class": "九年级 G11",
       "class_id": 487607,
       "subject": "艺术与设计",
@@ -1685,25 +1686,9 @@
       "class": "十年级 G21",
       "class_id": 517698,
       "subject": "数学",
-      "teacher": "潘丽",
-      "time": "13:50-14:30",
-      "location": "LT3-109"
-    },
-    {
-      "class": "十年级 G21",
-      "class_id": 517698,
-      "subject": "数学",
       "teacher": "杨燕霖",
       "time": "13:50-14:30",
       "location": "LT3-111"
-    },
-    {
-      "class": "十年级 G22",
-      "class_id": 521637,
-      "subject": "数学",
-      "teacher": "潘丽",
-      "time": "13:50-14:30",
-      "location": "LT3-109"
     },
     {
       "class": "十年级 G22",
@@ -2640,6 +2625,26 @@
       "delay_min": 8
     },
     {
+      "class": "十年级 G21",
+      "class_id": 517698,
+      "subject": "数学",
+      "teacher": "潘丽",
+      "time": "13:00-13:40",
+      "location": "LT3-109",
+      "called_at": "2026-12-02T16:29:39",
+      "delay_min": 210
+    },
+    {
+      "class": "十年级 G22",
+      "class_id": 521637,
+      "subject": "数学",
+      "teacher": "潘丽",
+      "time": "13:00-13:40",
+      "location": "LT3-109",
+      "called_at": "2026-12-02T16:29:39",
+      "delay_min": 210
+    },
+    {
       "class": "九年级 G11",
       "class_id": 487607,
       "subject": "艺术与设计",
@@ -2698,6 +2703,26 @@
       "location": "LT3-122",
       "called_at": "2026-12-02T14:35:37",
       "delay_min": 96
+    },
+    {
+      "class": "十年级 G21",
+      "class_id": 517698,
+      "subject": "数学",
+      "teacher": "潘丽",
+      "time": "13:50-14:30",
+      "location": "LT3-109",
+      "called_at": "2026-12-02T16:29:34",
+      "delay_min": 160
+    },
+    {
+      "class": "十年级 G22",
+      "class_id": 521637,
+      "subject": "数学",
+      "teacher": "潘丽",
+      "time": "13:50-14:30",
+      "location": "LT3-109",
+      "called_at": "2026-12-02T16:29:34",
+      "delay_min": 160
     },
     {
       "class": "九年级 G11",
@@ -2871,6 +2896,7 @@
     }
   ],
   "teacher_last_call": {
+    "潘丽": "2026-12-02T16:29:39",
     "Johannes van Baardewijk": "2026-12-02T15:27:02",
     "朱嘉怡": "2026-12-02T15:11:25",
     "王偲儿": "2026-12-02T14:57:21",
@@ -2897,60 +2923,60 @@
   "trend": [
     {
       "date": "11-26",
-      "attendance": 87.6,
+      "attendance": 88.1,
       "submit": 90.0
     },
     {
       "date": "11-27",
-      "attendance": 86.1,
+      "attendance": 86.6,
       "submit": 90.5
     },
     {
       "date": "11-28",
-      "attendance": 84.6,
+      "attendance": 85.1,
       "submit": 91.0
     },
     {
       "date": "11-29",
-      "attendance": 83.1,
+      "attendance": 83.6,
       "submit": 91.5
     },
     {
       "date": "11-30",
-      "attendance": 81.6,
+      "attendance": 82.1,
       "submit": 92.0
     },
     {
       "date": "12-01",
-      "attendance": 80.1,
+      "attendance": 80.6,
       "submit": 92.5
     },
     {
       "date": "12-02",
-      "attendance": 83.1,
-      "submit": 86.5
+      "attendance": 83.6,
+      "submit": 86.8
     }
   ],
   "lesson": {
-    "completion_rate": 56.9,
-    "called": 87,
+    "completion_rate": 59.5,
+    "called": 91,
     "total": 153,
-    "class_coverage": "36/36",
+    "class_coverage": "37/37",
     "teacher_count": 29,
     "uncovered_classes": [
+      "九年级 G11",
+      "十一年级 AS1",
+      "高数CR2(F26)",
+      "十二年级 A22",
+      "九年级 G12",
+      "十年级 G22",
+      "十一年级 AS3",
+      "化学AA(F26)",
       "十年级 G23",
       "化学CB(F26)",
-      "十一年级 AS1",
-      "十二年级 A22",
-      "高数CR2(F26)",
-      "九年级 G12",
       "十一年级 AS2",
-      "十一年级 AS3",
-      "十年级 G22",
-      "十二年级 A21",
-      "九年级 G11",
-      "化学AA(F26)",
-      "十年级 G21"
+      "十年级 G21",
+      "十二年级 A21"
     ],
     "uncovered_teachers": [
       {
@@ -3154,22 +3180,6 @@
         "location": "LT3-209"
       },
       {
-        "class": "十年级 G21",
-        "class_id": 517698,
-        "subject": "数学",
-        "teacher": "潘丽",
-        "time": "13:00-13:40",
-        "location": "LT3-109"
-      },
-      {
-        "class": "十年级 G22",
-        "class_id": 521637,
-        "subject": "数学",
-        "teacher": "潘丽",
-        "time": "13:00-13:40",
-        "location": "LT3-109"
-      },
-      {
         "class": "九年级 G11",
         "class_id": 487607,
         "subject": "艺术与设计",
@@ -3229,25 +3239,9 @@
         "class": "十年级 G21",
         "class_id": 517698,
         "subject": "数学",
-        "teacher": "潘丽",
-        "time": "13:50-14:30",
-        "location": "LT3-109"
-      },
-      {
-        "class": "十年级 G21",
-        "class_id": 517698,
-        "subject": "数学",
         "teacher": "杨燕霖",
         "time": "13:50-14:30",
         "location": "LT3-111"
-      },
-      {
-        "class": "十年级 G22",
-        "class_id": 521637,
-        "subject": "数学",
-        "teacher": "潘丽",
-        "time": "13:50-14:30",
-        "location": "LT3-109"
       },
       {
         "class": "十年级 G22",
