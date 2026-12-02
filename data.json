@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-02 11:20",
+  "updated_at": "2026-12-02 11:25",
   "school": {
-    "rate": 87.3,
-    "present": 275,
-    "total": 315,
+    "rate": 87.4,
+    "present": 284,
+    "total": 325,
     "late": 1,
-    "absent": 40,
-    "leave": 35
+    "absent": 41,
+    "leave": 36
   },
   "summary": {
     "pending_yesterday": 0,
@@ -202,16 +202,17 @@
       "name": "经济BY(F26)",
       "teacher": "王肇君",
       "rate": 90.0,
-      "present_text": "9/10人次",
-      "present": 9,
-      "total": 10,
-      "absent": 1,
+      "present_text": "18/20人次",
+      "present": 18,
+      "total": 20,
+      "absent": 2,
       "late": 0,
       "early": 0,
-      "leave": 1,
+      "leave": 2,
       "status": "关注",
       "time_spans": [
-        "10:00-10:40"
+        "10:00-10:40",
+        "10:50-11:30"
       ]
     },
     {
@@ -298,9 +299,13 @@
         {
           "course": "经济BY(F26)",
           "time": "10:00-10:40"
+        },
+        {
+          "course": "经济BY(F26)",
+          "time": "10:50-11:30"
         }
       ],
-      "updated_at": "2026-12-02T11:12:23"
+      "updated_at": "2026-12-02T11:21:58"
     },
     {
       "name": "赵浩雯",
@@ -1131,6 +1136,7 @@
     }
   ],
   "teacher_last_call": {
+    "王肇君": "2026-12-02T11:21:58",
     "杨燕霖": "2026-12-02T11:12:23",
     "郝畅": "2026-12-02T11:11:03",
     "贺珍谊": "2026-12-02T11:01:03",
@@ -1140,7 +1146,6 @@
     "刘知言": "2026-12-02T10:27:34",
     "沈译宇": "2026-12-02T10:03:13",
     "张小翼": "2026-12-02T11:11:03",
-    "王肇君": "2026-12-02T10:00:15",
     "魏刘伟": "2026-12-02T10:02:18",
     "余震": "2026-12-02T09:59:30",
     "潘子清": "2026-12-02T08:21:04"
@@ -1148,37 +1153,37 @@
   "trend": [
     {
       "date": "11-26",
-      "attendance": 91.8,
+      "attendance": 91.9,
       "submit": 90.0
     },
     {
       "date": "11-27",
-      "attendance": 90.3,
+      "attendance": 90.4,
       "submit": 90.5
     },
     {
       "date": "11-28",
-      "attendance": 88.8,
+      "attendance": 88.9,
       "submit": 91.0
     },
     {
       "date": "11-29",
-      "attendance": 87.3,
+      "attendance": 87.4,
       "submit": 91.5
     },
     {
       "date": "11-30",
-      "attendance": 85.8,
+      "attendance": 85.9,
       "submit": 92.0
     },
     {
       "date": "12-01",
-      "attendance": 84.3,
+      "attendance": 84.4,
       "submit": 92.5
     },
     {
       "date": "12-02",
-      "attendance": 87.3,
+      "attendance": 87.4,
       "submit": 88.7
     }
   ],
@@ -1189,16 +1194,16 @@
     "class_coverage": "16/16",
     "teacher_count": 19,
     "uncovered_classes": [
-      "十二年级 A22",
-      "十一年级 AS2",
-      "十一年级 AS1",
       "高数CR2(F26)",
-      "九年级 G11",
+      "十年级 G22",
       "九年级 G12",
       "十一年级 AS3",
+      "十一年级 AS2",
+      "化学9A(F26)",
+      "十一年级 AS1",
+      "十二年级 A22",
       "十二年级 A21",
-      "十年级 G22",
-      "化学9A(F26)"
+      "九年级 G11"
     ],
     "uncovered_teachers": [
       {
