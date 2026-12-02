@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-02 14:55",
+  "updated_at": "2026-12-02 15:01",
   "school": {
-    "rate": 86.3,
-    "present": 531,
-    "total": 615,
-    "late": 3,
-    "absent": 84,
-    "leave": 68
+    "rate": 83.1,
+    "present": 544,
+    "total": 655,
+    "late": 4,
+    "absent": 111,
+    "leave": 95
   },
   "summary": {
     "pending_yesterday": 0,
@@ -494,6 +494,23 @@
       ]
     },
     {
+      "name": "雅思CR2(F26)",
+      "teacher": "王偲儿",
+      "rate": 32.5,
+      "present_text": "13/40人次",
+      "present": 13,
+      "total": 40,
+      "absent": 27,
+      "late": 1,
+      "early": 0,
+      "leave": 27,
+      "status": "异常",
+      "time_spans": [
+        "13:00-13:40",
+        "13:50-14:30"
+      ]
+    },
+    {
       "name": "雅思写作口语C0(F26)",
       "teacher": "曹德娟",
       "rate": 93.8,
@@ -560,6 +577,273 @@
     }
   ],
   "absent_students": [
+    {
+      "name": "栾雨乔",
+      "class": "A21",
+      "reason": "已请假",
+      "type": "请假",
+      "courses": [
+        {
+          "course": "雅思CR2(F26)",
+          "time": "13:00-13:40"
+        },
+        {
+          "course": "雅思CR2(F26)",
+          "time": "13:50-14:30"
+        }
+      ],
+      "updated_at": "2026-12-02T14:57:21"
+    },
+    {
+      "name": "张翰霆",
+      "class": "A22",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "物理CA(F26)",
+          "time": "10:00-10:40"
+        },
+        {
+          "course": "物理CA(F26)",
+          "time": "10:50-11:30"
+        },
+        {
+          "course": "雅思CR2(F26)",
+          "time": "13:00-13:40"
+        },
+        {
+          "course": "雅思CR2(F26)",
+          "time": "13:50-14:30"
+        }
+      ],
+      "updated_at": "2026-12-02T14:57:21"
+    },
+    {
+      "name": "俞玥",
+      "class": "A22",
+      "reason": "已请假",
+      "type": "请假",
+      "courses": [
+        {
+          "course": "雅思CR2(F26)",
+          "time": "13:00-13:40"
+        },
+        {
+          "course": "雅思CR2(F26)",
+          "time": "13:50-14:30"
+        }
+      ],
+      "updated_at": "2026-12-02T14:57:21"
+    },
+    {
+      "name": "徐悦栋",
+      "class": "A22",
+      "reason": "已请假",
+      "type": "请假",
+      "courses": [
+        {
+          "course": "雅思CR2(F26)",
+          "time": "13:00-13:40"
+        },
+        {
+          "course": "雅思CR2(F26)",
+          "time": "13:50-14:30"
+        }
+      ],
+      "updated_at": "2026-12-02T14:57:21"
+    },
+    {
+      "name": "闻誉婷",
+      "class": "A21",
+      "reason": "已请假",
+      "type": "请假",
+      "courses": [
+        {
+          "course": "雅思CR2(F26)",
+          "time": "13:00-13:40"
+        },
+        {
+          "course": "雅思CR2(F26)",
+          "time": "13:50-14:30"
+        }
+      ],
+      "updated_at": "2026-12-02T14:57:21"
+    },
+    {
+      "name": "王麒鸣",
+      "class": "A21",
+      "reason": "事假_【已通过】 2026/12/2 13:00:00 至 2026/12/2 14:30:00  复习 ",
+      "type": "事假",
+      "courses": [
+        {
+          "course": "雅思CR2(F26)",
+          "time": "13:00-13:40"
+        },
+        {
+          "course": "雅思CR2(F26)",
+          "time": "13:50-14:30"
+        }
+      ],
+      "updated_at": "2026-12-02T14:57:21"
+    },
+    {
+      "name": "王子天",
+      "class": "A22",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "物理CA(F26)",
+          "time": "10:00-10:40"
+        },
+        {
+          "course": "物理CA(F26)",
+          "time": "10:50-11:30"
+        },
+        {
+          "course": "雅思CR2(F26)",
+          "time": "13:00-13:40"
+        },
+        {
+          "course": "雅思CR2(F26)",
+          "time": "13:50-14:30"
+        }
+      ],
+      "updated_at": "2026-12-02T14:57:21"
+    },
+    {
+      "name": "汤二璨",
+      "class": "A22",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "物理CA(F26)",
+          "time": "10:00-10:40"
+        },
+        {
+          "course": "物理CA(F26)",
+          "time": "10:50-11:30"
+        },
+        {
+          "course": "雅思CR2(F26)",
+          "time": "13:00-13:40"
+        },
+        {
+          "course": "雅思CR2(F26)",
+          "time": "13:50-14:30"
+        }
+      ],
+      "updated_at": "2026-12-02T14:57:21"
+    },
+    {
+      "name": "毛汝鑫",
+      "class": "A22",
+      "reason": "已请假",
+      "type": "请假",
+      "courses": [
+        {
+          "course": "雅思CR2(F26)",
+          "time": "13:00-13:40"
+        },
+        {
+          "course": "雅思CR2(F26)",
+          "time": "13:50-14:30"
+        }
+      ],
+      "updated_at": "2026-12-02T14:57:21"
+    },
+    {
+      "name": "姜懿",
+      "class": "A22",
+      "reason": "已请假",
+      "type": "请假",
+      "courses": [
+        {
+          "course": "雅思CR2(F26)",
+          "time": "13:00-13:40"
+        },
+        {
+          "course": "雅思CR2(F26)",
+          "time": "13:50-14:30"
+        }
+      ],
+      "updated_at": "2026-12-02T14:57:21"
+    },
+    {
+      "name": "姜亦程",
+      "class": "A22",
+      "reason": "已请假",
+      "type": "请假",
+      "courses": [
+        {
+          "course": "雅思CR2(F26)",
+          "time": "13:00-13:40"
+        },
+        {
+          "course": "雅思CR2(F26)",
+          "time": "13:50-14:30"
+        }
+      ],
+      "updated_at": "2026-12-02T14:57:21"
+    },
+    {
+      "name": "董轶尘",
+      "class": "A22",
+      "reason": "已请假",
+      "type": "请假",
+      "courses": [
+        {
+          "course": "雅思CR2(F26)",
+          "time": "13:00-13:40"
+        },
+        {
+          "course": "雅思CR2(F26)",
+          "time": "13:50-14:30"
+        }
+      ],
+      "updated_at": "2026-12-02T14:57:21"
+    },
+    {
+      "name": "徐铭哲",
+      "class": "A21",
+      "reason": "已请假",
+      "type": "请假",
+      "courses": [
+        {
+          "course": "雅思CR2(F26)",
+          "time": "13:00-13:40"
+        }
+      ],
+      "updated_at": "2026-12-02T14:56:20"
+    },
+    {
+      "name": "吴迪",
+      "class": "A21",
+      "reason": "已请假",
+      "type": "请假",
+      "courses": [
+        {
+          "course": "雅思CR2(F26)",
+          "time": "13:00-13:40"
+        }
+      ],
+      "updated_at": "2026-12-02T14:56:20"
+    },
+    {
+      "name": "华晟皓",
+      "class": "A21",
+      "reason": "已请假",
+      "type": "请假",
+      "courses": [
+        {
+          "course": "雅思CR2(F26)",
+          "time": "13:00-13:40"
+        }
+      ],
+      "updated_at": "2026-12-02T14:56:20"
+    },
     {
       "name": "曾禹德",
       "class": "A22",
@@ -822,57 +1106,6 @@
         }
       ],
       "updated_at": "2026-12-02T14:05:04"
-    },
-    {
-      "name": "张翰霆",
-      "class": "A22",
-      "reason": "当日缺课且无请假单",
-      "type": "旷课",
-      "courses": [
-        {
-          "course": "物理CA(F26)",
-          "time": "10:00-10:40"
-        },
-        {
-          "course": "物理CA(F26)",
-          "time": "10:50-11:30"
-        }
-      ],
-      "updated_at": "2026-12-02T14:03:24"
-    },
-    {
-      "name": "王子天",
-      "class": "A22",
-      "reason": "当日缺课且无请假单",
-      "type": "旷课",
-      "courses": [
-        {
-          "course": "物理CA(F26)",
-          "time": "10:00-10:40"
-        },
-        {
-          "course": "物理CA(F26)",
-          "time": "10:50-11:30"
-        }
-      ],
-      "updated_at": "2026-12-02T14:03:24"
-    },
-    {
-      "name": "汤二璨",
-      "class": "A22",
-      "reason": "当日缺课且无请假单",
-      "type": "旷课",
-      "courses": [
-        {
-          "course": "物理CA(F26)",
-          "time": "10:00-10:40"
-        },
-        {
-          "course": "物理CA(F26)",
-          "time": "10:50-11:30"
-        }
-      ],
-      "updated_at": "2026-12-02T14:03:24"
     },
     {
       "name": "赵浩雯",
@@ -1325,28 +1558,12 @@
       "location": "LT3-209"
     },
     {
-      "class": "十二年级 A21",
-      "class_id": 366030,
-      "subject": "雅思英语",
-      "teacher": "王偲儿",
-      "time": "13:00-13:40",
-      "location": "LT3-206"
-    },
-    {
       "class": "十二年级 A22",
       "class_id": 366031,
       "subject": "物理",
       "teacher": "职梦凡",
       "time": "13:00-13:40",
       "location": "LT3-209"
-    },
-    {
-      "class": "十二年级 A22",
-      "class_id": 366031,
-      "subject": "雅思英语",
-      "teacher": "王偲儿",
-      "time": "13:00-13:40",
-      "location": "LT3-206"
     },
     {
       "class": "十年级 G21",
@@ -1413,28 +1630,12 @@
       "location": "LT3-209"
     },
     {
-      "class": "十二年级 A21",
-      "class_id": 366030,
-      "subject": "雅思英语",
-      "teacher": "王偲儿",
-      "time": "13:50-14:30",
-      "location": "LT3-206"
-    },
-    {
       "class": "十二年级 A22",
       "class_id": 366031,
       "subject": "音乐",
       "teacher": "刘知言",
       "time": "13:50-14:30",
       "location": "LT3-209"
-    },
-    {
-      "class": "十二年级 A22",
-      "class_id": 366031,
-      "subject": "雅思英语",
-      "teacher": "王偲儿",
-      "time": "13:50-14:30",
-      "location": "LT3-206"
     },
     {
       "class": "十年级 G21",
@@ -2199,6 +2400,26 @@
       "delay_min": 14
     },
     {
+      "class": "十二年级 A21",
+      "class_id": 366030,
+      "subject": "雅思英语",
+      "teacher": "王偲儿",
+      "time": "13:00-13:40",
+      "location": "LT3-206",
+      "called_at": "2026-12-02T14:56:20",
+      "delay_min": 116
+    },
+    {
+      "class": "十二年级 A22",
+      "class_id": 366031,
+      "subject": "雅思英语",
+      "teacher": "王偲儿",
+      "time": "13:00-13:40",
+      "location": "LT3-206",
+      "called_at": "2026-12-02T14:56:20",
+      "delay_min": 116
+    },
+    {
       "class": "十年级 G21",
       "class_id": 517698,
       "subject": "数学",
@@ -2237,6 +2458,26 @@
       "location": "LT3-104",
       "called_at": "2026-12-02T13:50:34",
       "delay_min": 1
+    },
+    {
+      "class": "十二年级 A21",
+      "class_id": 366030,
+      "subject": "雅思英语",
+      "teacher": "王偲儿",
+      "time": "13:50-14:30",
+      "location": "LT3-206",
+      "called_at": "2026-12-02T14:57:21",
+      "delay_min": 67
+    },
+    {
+      "class": "十二年级 A22",
+      "class_id": 366031,
+      "subject": "雅思英语",
+      "teacher": "王偲儿",
+      "time": "13:50-14:30",
+      "location": "LT3-206",
+      "called_at": "2026-12-02T14:57:21",
+      "delay_min": 67
     },
     {
       "class": "十一年级 AS1",
@@ -2280,6 +2521,7 @@
     }
   ],
   "teacher_last_call": {
+    "王偲儿": "2026-12-02T14:57:21",
     "张小翼": "2026-12-02T14:41:41",
     "余震": "2026-12-02T14:41:23",
     "李昊骏": "2026-12-02T14:40:38",
@@ -2305,58 +2547,58 @@
   "trend": [
     {
       "date": "11-26",
-      "attendance": 90.8,
+      "attendance": 87.6,
       "submit": 90.0
     },
     {
       "date": "11-27",
-      "attendance": 89.3,
+      "attendance": 86.1,
       "submit": 90.5
     },
     {
       "date": "11-28",
-      "attendance": 87.8,
+      "attendance": 84.6,
       "submit": 91.0
     },
     {
       "date": "11-29",
-      "attendance": 86.3,
+      "attendance": 83.1,
       "submit": 91.5
     },
     {
       "date": "11-30",
-      "attendance": 84.8,
+      "attendance": 81.6,
       "submit": 92.0
     },
     {
       "date": "12-01",
-      "attendance": 83.3,
+      "attendance": 80.1,
       "submit": 92.5
     },
     {
       "date": "12-02",
-      "attendance": 86.3,
-      "submit": 88.2
+      "attendance": 83.1,
+      "submit": 86.5
     }
   ],
   "lesson": {
-    "completion_rate": 63.9,
-    "called": 76,
+    "completion_rate": 67.2,
+    "called": 80,
     "total": 119,
-    "class_coverage": "33/33",
+    "class_coverage": "34/34",
     "teacher_count": 26,
     "uncovered_classes": [
-      "十二年级 A21",
-      "十年级 G21",
-      "十一年级 AS1",
-      "九年级 G12",
-      "十二年级 A22",
       "十年级 G22",
-      "十一年级 AS3",
+      "十二年级 A22",
+      "九年级 G12",
+      "高数CR2(F26)",
       "十年级 G23",
-      "十一年级 AS2",
+      "十一年级 AS3",
+      "十二年级 A21",
       "九年级 G11",
-      "高数CR2(F26)"
+      "十一年级 AS2",
+      "十一年级 AS1",
+      "十年级 G21"
     ],
     "uncovered_teachers": [
       {
@@ -2552,28 +2794,12 @@
         "location": "LT3-209"
       },
       {
-        "class": "十二年级 A21",
-        "class_id": 366030,
-        "subject": "雅思英语",
-        "teacher": "王偲儿",
-        "time": "13:00-13:40",
-        "location": "LT3-206"
-      },
-      {
         "class": "十二年级 A22",
         "class_id": 366031,
         "subject": "物理",
         "teacher": "职梦凡",
         "time": "13:00-13:40",
         "location": "LT3-209"
-      },
-      {
-        "class": "十二年级 A22",
-        "class_id": 366031,
-        "subject": "雅思英语",
-        "teacher": "王偲儿",
-        "time": "13:00-13:40",
-        "location": "LT3-206"
       },
       {
         "class": "十年级 G21",
@@ -2640,28 +2866,12 @@
         "location": "LT3-209"
       },
       {
-        "class": "十二年级 A21",
-        "class_id": 366030,
-        "subject": "雅思英语",
-        "teacher": "王偲儿",
-        "time": "13:50-14:30",
-        "location": "LT3-206"
-      },
-      {
         "class": "十二年级 A22",
         "class_id": 366031,
         "subject": "音乐",
         "teacher": "刘知言",
         "time": "13:50-14:30",
         "location": "LT3-209"
-      },
-      {
-        "class": "十二年级 A22",
-        "class_id": 366031,
-        "subject": "雅思英语",
-        "teacher": "王偲儿",
-        "time": "13:50-14:30",
-        "location": "LT3-206"
       },
       {
         "class": "十年级 G21",
