@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-02 11:35",
+  "updated_at": "2026-12-02 11:40",
   "school": {
-    "rate": 87.4,
-    "present": 284,
-    "total": 325,
+    "rate": 87.5,
+    "present": 293,
+    "total": 335,
     "late": 1,
-    "absent": 41,
-    "leave": 36
+    "absent": 42,
+    "leave": 37
   },
   "summary": {
     "pending_yesterday": 0,
-    "class_attention": 4,
+    "class_attention": 5,
     "dorm_attention": 0,
     "invalid_leave": 0
   },
@@ -232,6 +232,22 @@
       ]
     },
     {
+      "name": "英语口语AQ2(F26)",
+      "teacher": "Johannes van Baardewijk",
+      "rate": 90.0,
+      "present_text": "9/10人次",
+      "present": 9,
+      "total": 10,
+      "absent": 1,
+      "late": 0,
+      "early": 0,
+      "leave": 1,
+      "status": "关注",
+      "time_spans": [
+        "10:50-11:30"
+      ]
+    },
+    {
       "name": "雅思写作口语C0(F26)",
       "teacher": "曹德娟",
       "rate": 93.8,
@@ -282,6 +298,23 @@
     }
   ],
   "absent_students": [
+    {
+      "name": "宋玟萱",
+      "class": "G21",
+      "reason": "Personal Leave_【Approved】 2026/12/2 8:00:00 to 2026/12/2 17:00:00  有事",
+      "type": "请假",
+      "courses": [
+        {
+          "course": "音乐AA(F26)",
+          "time": "10:00-10:40"
+        },
+        {
+          "course": "英语口语AQ2(F26)",
+          "time": "10:50-11:30"
+        }
+      ],
+      "updated_at": "2026-12-02T11:38:08"
+    },
     {
       "name": "周原",
       "class": "AS1",
@@ -565,19 +598,6 @@
       "updated_at": "2026-12-02T10:31:22"
     },
     {
-      "name": "宋玟萱",
-      "class": "G21",
-      "reason": "事假_【已通过】 2026/12/2 8:00:00 至 2026/12/2 17:00:00  有事 ",
-      "type": "事假",
-      "courses": [
-        {
-          "course": "音乐AA(F26)",
-          "time": "10:00-10:40"
-        }
-      ],
-      "updated_at": "2026-12-02T10:27:34"
-    },
-    {
       "name": "段锦沐",
       "class": "A21",
       "reason": "当日缺课且无请假单",
@@ -859,26 +879,10 @@
     {
       "class": "十年级 G21",
       "class_id": 517698,
-      "subject": "英语第二语言口语",
-      "teacher": "Johannes van Baardewijk",
-      "time": "10:50-11:30",
-      "location": "LT3-111"
-    },
-    {
-      "class": "十年级 G21",
-      "class_id": 517698,
       "subject": "英语第二语言",
       "teacher": "王伊",
       "time": "10:50-11:30",
       "location": "LT3-122"
-    },
-    {
-      "class": "十年级 G22",
-      "class_id": 521637,
-      "subject": "英语第二语言口语",
-      "teacher": "Johannes van Baardewijk",
-      "time": "10:50-11:30",
-      "location": "LT3-111"
     },
     {
       "class": "十年级 G22",
@@ -1231,6 +1235,26 @@
       "delay_min": 2
     },
     {
+      "class": "十年级 G21",
+      "class_id": 517698,
+      "subject": "英语第二语言口语",
+      "teacher": "Johannes van Baardewijk",
+      "time": "10:50-11:30",
+      "location": "LT3-111",
+      "called_at": "2026-12-02T11:38:08",
+      "delay_min": 48
+    },
+    {
+      "class": "十年级 G22",
+      "class_id": 521637,
+      "subject": "英语第二语言口语",
+      "teacher": "Johannes van Baardewijk",
+      "time": "10:50-11:30",
+      "location": "LT3-111",
+      "called_at": "2026-12-02T11:38:08",
+      "delay_min": 48
+    },
+    {
       "class": "十二年级 A21",
       "class_id": 366030,
       "subject": "商科",
@@ -1352,6 +1376,7 @@
     }
   ],
   "teacher_last_call": {
+    "Johannes van Baardewijk": "2026-12-02T11:38:08",
     "王肇君": "2026-12-02T11:21:58",
     "杨燕霖": "2026-12-02T11:12:23",
     "郝畅": "2026-12-02T11:11:03",
@@ -1369,58 +1394,58 @@
   "trend": [
     {
       "date": "11-26",
-      "attendance": 91.9,
+      "attendance": 92.0,
       "submit": 90.0
     },
     {
       "date": "11-27",
-      "attendance": 90.4,
+      "attendance": 90.5,
       "submit": 90.5
     },
     {
       "date": "11-28",
-      "attendance": 88.9,
+      "attendance": 89.0,
       "submit": 91.0
     },
     {
       "date": "11-29",
-      "attendance": 87.4,
+      "attendance": 87.5,
       "submit": 91.5
     },
     {
       "date": "11-30",
-      "attendance": 85.9,
+      "attendance": 86.0,
       "submit": 92.0
     },
     {
       "date": "12-01",
-      "attendance": 84.4,
+      "attendance": 84.5,
       "submit": 92.5
     },
     {
       "date": "12-02",
-      "attendance": 87.4,
-      "submit": 88.7
+      "attendance": 87.5,
+      "submit": 88.8
     }
   ],
   "lesson": {
-    "completion_rate": 55.4,
-    "called": 46,
+    "completion_rate": 57.8,
+    "called": 48,
     "total": 83,
-    "class_coverage": "16/16",
+    "class_coverage": "17/17",
     "teacher_count": 21,
     "uncovered_classes": [
-      "十二年级 A22",
+      "十年级 G22",
+      "九年级 G12",
       "十一年级 AS1",
+      "高数CR2(F26)",
       "九年级 G11",
-      "十年级 G21",
+      "十一年级 AS3",
+      "十一年级 AS2",
       "十二年级 A21",
       "化学9A(F26)",
-      "十年级 G22",
-      "高数CR2(F26)",
-      "九年级 G12",
-      "十一年级 AS2",
-      "十一年级 AS3"
+      "十年级 G21",
+      "十二年级 A22"
     ],
     "uncovered_teachers": [
       {
@@ -1690,26 +1715,10 @@
       {
         "class": "十年级 G21",
         "class_id": 517698,
-        "subject": "英语第二语言口语",
-        "teacher": "Johannes van Baardewijk",
-        "time": "10:50-11:30",
-        "location": "LT3-111"
-      },
-      {
-        "class": "十年级 G21",
-        "class_id": 517698,
         "subject": "英语第二语言",
         "teacher": "王伊",
         "time": "10:50-11:30",
         "location": "LT3-122"
-      },
-      {
-        "class": "十年级 G22",
-        "class_id": 521637,
-        "subject": "英语第二语言口语",
-        "teacher": "Johannes van Baardewijk",
-        "time": "10:50-11:30",
-        "location": "LT3-111"
       },
       {
         "class": "十年级 G22",
