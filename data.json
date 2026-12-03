@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-03 09:31",
+  "updated_at": "2026-12-03 09:35",
   "school": {
-    "rate": 83.8,
-    "present": 114,
-    "total": 136,
+    "rate": 82.6,
+    "present": 119,
+    "total": 144,
     "late": 3,
-    "absent": 22,
+    "absent": 25,
     "leave": 13
   },
   "summary": {
@@ -19,16 +19,17 @@
       "name": "代数C0(F26)",
       "teacher": "张小翼",
       "rate": 62.5,
-      "present_text": "5/8人次",
-      "present": 5,
-      "total": 8,
-      "absent": 3,
+      "present_text": "10/16人次",
+      "present": 10,
+      "total": 16,
+      "absent": 6,
       "late": 0,
       "early": 0,
       "leave": 0,
       "status": "异常",
       "time_spans": [
-        "08:20-09:00"
+        "08:20-09:00",
+        "09:10-09:50"
       ]
     },
     {
@@ -133,6 +134,57 @@
     }
   ],
   "absent_students": [
+    {
+      "name": "茆睿恺",
+      "class": "A22",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "代数C0(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "代数C0(F26)",
+          "time": "09:10-09:50"
+        }
+      ],
+      "updated_at": "2026-12-03T09:33:35"
+    },
+    {
+      "name": "周沛东",
+      "class": "A21",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "代数C0(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "代数C0(F26)",
+          "time": "09:10-09:50"
+        }
+      ],
+      "updated_at": "2026-12-03T09:33:35"
+    },
+    {
+      "name": "段锦沐",
+      "class": "A21",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "代数C0(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "代数C0(F26)",
+          "time": "09:10-09:50"
+        }
+      ],
+      "updated_at": "2026-12-03T09:33:35"
+    },
     {
       "name": "王誉涵",
       "class": "AS3",
@@ -290,45 +342,6 @@
         }
       ],
       "updated_at": "2026-12-03T09:08:37"
-    },
-    {
-      "name": "茆睿恺",
-      "class": "A22",
-      "reason": "当日缺课且无请假单",
-      "type": "旷课",
-      "courses": [
-        {
-          "course": "代数C0(F26)",
-          "time": "08:20-09:00"
-        }
-      ],
-      "updated_at": "2026-12-03T08:58:22"
-    },
-    {
-      "name": "周沛东",
-      "class": "A21",
-      "reason": "当日缺课且无请假单",
-      "type": "旷课",
-      "courses": [
-        {
-          "course": "代数C0(F26)",
-          "time": "08:20-09:00"
-        }
-      ],
-      "updated_at": "2026-12-03T08:58:22"
-    },
-    {
-      "name": "段锦沐",
-      "class": "A21",
-      "reason": "当日缺课且无请假单",
-      "type": "旷课",
-      "courses": [
-        {
-          "course": "代数C0(F26)",
-          "time": "08:20-09:00"
-        }
-      ],
-      "updated_at": "2026-12-03T08:58:22"
     },
     {
       "name": "尹勋",
@@ -572,49 +585,49 @@
     }
   ],
   "teacher_last_call": {
+    "张小翼": "2026-12-03T09:33:35",
     "曹德娟": "2026-12-03T09:15:02",
     "贺珍谊": "2026-12-03T09:13:19",
     "沈译宇": "2026-12-03T09:15:19",
     "余震": "2026-12-03T09:08:37",
     "朱嘉怡": "2026-12-03T08:52:23",
-    "余越利": "2026-12-03T08:50:38",
-    "张小翼": "2026-12-03T08:58:22"
+    "余越利": "2026-12-03T08:50:38"
   },
   "trend": [
     {
       "date": "11-27",
-      "attendance": 88.3,
+      "attendance": 87.1,
       "submit": 90.0
     },
     {
       "date": "11-28",
-      "attendance": 86.8,
+      "attendance": 85.6,
       "submit": 90.5
     },
     {
       "date": "11-29",
-      "attendance": 85.3,
+      "attendance": 84.1,
       "submit": 91.0
     },
     {
       "date": "11-30",
-      "attendance": 83.8,
+      "attendance": 82.6,
       "submit": 91.5
     },
     {
       "date": "12-01",
-      "attendance": 82.3,
+      "attendance": 81.1,
       "submit": 92.0
     },
     {
       "date": "12-02",
-      "attendance": 80.8,
+      "attendance": 79.6,
       "submit": 92.5
     },
     {
       "date": "12-03",
-      "attendance": 83.8,
-      "submit": 86.9
+      "attendance": 82.6,
+      "submit": 86.3
     }
   ],
   "lesson": {
@@ -624,16 +637,16 @@
     "class_coverage": "7/7",
     "teacher_count": 10,
     "uncovered_classes": [
+      "十一年级 AS3",
+      "十年级 G23",
       "化学A0(F26)",
+      "九年级 G11",
+      "十二年级 A22",
+      "十一年级 AS1",
       "九年级 G12",
       "十二年级 A21",
-      "十年级 G22",
-      "十一年级 AS3",
-      "十一年级 AS1",
-      "十年级 G23",
-      "十二年级 A22",
-      "九年级 G11",
-      "十年级 G21"
+      "十年级 G21",
+      "十年级 G22"
     ],
     "uncovered_teachers": [
       {
