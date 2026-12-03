@@ -1,20 +1,52 @@
 {
-  "updated_at": "2026-12-03 08:45",
+  "updated_at": "2026-12-03 08:51",
   "school": {
-    "rate": 84.6,
-    "present": 22,
-    "total": 26,
+    "rate": 81.5,
+    "present": 44,
+    "total": 54,
     "late": 0,
-    "absent": 4,
-    "leave": 3
+    "absent": 10,
+    "leave": 4
   },
   "summary": {
     "pending_yesterday": 0,
-    "class_attention": 1,
+    "class_attention": 2,
     "dorm_attention": 0,
     "invalid_leave": 0
   },
   "classes": [
+    {
+      "name": "代数C0(F26)",
+      "teacher": "张小翼",
+      "rate": 50.0,
+      "present_text": "4/8人次",
+      "present": 4,
+      "total": 8,
+      "absent": 4,
+      "late": 0,
+      "early": 0,
+      "leave": 0,
+      "status": "异常",
+      "time_spans": [
+        "08:20-09:00"
+      ]
+    },
+    {
+      "name": "化学AA(F26)",
+      "teacher": "余越利",
+      "rate": 90.0,
+      "present_text": "18/20人次",
+      "present": 18,
+      "total": 20,
+      "absent": 2,
+      "late": 0,
+      "early": 0,
+      "leave": 1,
+      "status": "关注",
+      "time_spans": [
+        "08:20-09:00"
+      ]
+    },
     {
       "name": "商科AA(F26)",
       "teacher": "余震",
@@ -49,6 +81,84 @@
     }
   ],
   "absent_students": [
+    {
+      "name": "尹勋",
+      "class": "G21",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "化学AA(F26)",
+          "time": "08:20-09:00"
+        }
+      ],
+      "updated_at": "2026-12-03T08:50:38"
+    },
+    {
+      "name": "金懿帆",
+      "class": "G21",
+      "reason": "事假_【已通过】 2026/12/1 8:00:00 至 2027/1/1 17:00:00  不舒服 ",
+      "type": "事假",
+      "courses": [
+        {
+          "course": "化学AA(F26)",
+          "time": "08:20-09:00"
+        }
+      ],
+      "updated_at": "2026-12-03T08:50:38"
+    },
+    {
+      "name": "茆睿恺",
+      "class": "A22",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "代数C0(F26)",
+          "time": "08:20-09:00"
+        }
+      ],
+      "updated_at": "2026-12-03T08:47:04"
+    },
+    {
+      "name": "周沛东",
+      "class": "A21",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "代数C0(F26)",
+          "time": "08:20-09:00"
+        }
+      ],
+      "updated_at": "2026-12-03T08:47:04"
+    },
+    {
+      "name": "曾禹德",
+      "class": "A22",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "代数C0(F26)",
+          "time": "08:20-09:00"
+        }
+      ],
+      "updated_at": "2026-12-03T08:47:04"
+    },
+    {
+      "name": "段锦沐",
+      "class": "A21",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "代数C0(F26)",
+          "time": "08:20-09:00"
+        }
+      ],
+      "updated_at": "2026-12-03T08:47:04"
+    },
     {
       "name": "周原",
       "class": "AS1",
@@ -105,51 +215,53 @@
   "pending_roll_call": [],
   "called_roll_call": [],
   "teacher_last_call": {
+    "余越利": "2026-12-03T08:50:38",
+    "张小翼": "2026-12-03T08:47:04",
     "贺珍谊": "2026-12-03T08:33:43",
     "余震": "2026-12-03T08:21:42"
   },
   "trend": [
     {
       "date": "11-27",
-      "attendance": 89.1,
+      "attendance": 86.0,
       "submit": 90.0
     },
     {
       "date": "11-28",
-      "attendance": 87.6,
+      "attendance": 84.5,
       "submit": 90.5
     },
     {
       "date": "11-29",
-      "attendance": 86.1,
+      "attendance": 83.0,
       "submit": 91.0
     },
     {
       "date": "11-30",
-      "attendance": 84.6,
+      "attendance": 81.5,
       "submit": 91.5
     },
     {
       "date": "12-01",
-      "attendance": 83.1,
+      "attendance": 80.0,
       "submit": 92.0
     },
     {
       "date": "12-02",
-      "attendance": 81.6,
+      "attendance": 78.5,
       "submit": 92.5
     },
     {
       "date": "12-03",
-      "attendance": 84.6,
-      "submit": 87.3
+      "attendance": 81.5,
+      "submit": 85.8
     }
   ],
   "lesson": {
     "completion_rate": 0,
     "called": 0,
     "total": 0,
-    "class_coverage": "2/2",
+    "class_coverage": "4/4",
     "teacher_count": 0,
     "uncovered_classes": [],
     "uncovered_teachers": []
