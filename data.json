@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-03 14:15",
+  "updated_at": "2026-12-03 14:21",
   "school": {
-    "rate": 82.2,
-    "present": 470,
-    "total": 572,
+    "rate": 82.4,
+    "present": 478,
+    "total": 580,
     "late": 8,
     "absent": 102,
     "leave": 64
@@ -295,6 +295,22 @@
       "time_spans": [
         "08:20-09:00",
         "09:10-09:50"
+      ]
+    },
+    {
+      "name": "艺术BX(F26)",
+      "teacher": "朱嘉怡",
+      "rate": 100.0,
+      "present_text": "8/8人次",
+      "present": 8,
+      "total": 8,
+      "absent": 0,
+      "late": 0,
+      "early": 0,
+      "leave": 0,
+      "status": "正常",
+      "time_spans": [
+        "13:50-14:30"
       ]
     },
     {
@@ -2476,10 +2492,10 @@
     }
   ],
   "teacher_last_call": {
+    "朱嘉怡": "2026-12-03T14:16:32",
     "魏刘伟": "2026-12-03T13:49:48",
     "王偲儿": "2026-12-03T13:17:47",
     "贺珍谊": "2026-12-03T13:14:53",
-    "朱嘉怡": "2026-12-03T13:04:21",
     "刘知言": "2026-12-03T13:02:54",
     "曹德娟": "2026-12-03T13:01:14",
     "张璐菲": "2026-12-03T11:57:25",
@@ -2497,59 +2513,59 @@
   "trend": [
     {
       "date": "11-27",
-      "attendance": 86.7,
+      "attendance": 86.9,
       "submit": 90.0
     },
     {
       "date": "11-28",
-      "attendance": 85.2,
+      "attendance": 85.4,
       "submit": 90.5
     },
     {
       "date": "11-29",
-      "attendance": 83.7,
+      "attendance": 83.9,
       "submit": 91.0
     },
     {
       "date": "11-30",
-      "attendance": 82.2,
+      "attendance": 82.4,
       "submit": 91.5
     },
     {
       "date": "12-01",
-      "attendance": 80.7,
+      "attendance": 80.9,
       "submit": 92.0
     },
     {
       "date": "12-02",
-      "attendance": 79.2,
+      "attendance": 79.4,
       "submit": 92.5
     },
     {
       "date": "12-03",
-      "attendance": 82.2,
-      "submit": 86.1
+      "attendance": 82.4,
+      "submit": 86.2
     }
   ],
   "lesson": {
     "completion_rate": 65.3,
     "called": 77,
     "total": 118,
-    "class_coverage": "32/32",
+    "class_coverage": "33/33",
     "teacher_count": 22,
     "uncovered_classes": [
-      "十年级 G23",
       "十二年级 A22",
-      "十一年级 AS3",
+      "十年级 G23",
       "九年级 G11",
+      "十年级 G22",
       "化学BZ(F26)",
       "九年级 G12",
-      "十年级 G21",
-      "十年级 G22",
       "十二年级 A21",
+      "十一年级 AS1",
       "化学9A(F26)",
-      "十一年级 AS2",
-      "十一年级 AS1"
+      "十一年级 AS3",
+      "十年级 G21",
+      "十一年级 AS2"
     ],
     "uncovered_teachers": [
       {
