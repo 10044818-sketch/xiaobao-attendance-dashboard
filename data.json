@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-03 10:06",
+  "updated_at": "2026-12-03 10:21",
   "school": {
-    "rate": 86.7,
-    "present": 189,
-    "total": 218,
+    "rate": 86.8,
+    "present": 204,
+    "total": 235,
     "late": 3,
-    "absent": 29,
-    "leave": 18
+    "absent": 31,
+    "leave": 20
   },
   "summary": {
     "pending_yesterday": 0,
@@ -83,14 +83,14 @@
     {
       "name": "商科AA(F26)",
       "teacher": "余震",
-      "rate": 91.4,
-      "present_text": "32/35人次",
-      "present": 32,
-      "total": 35,
-      "absent": 3,
+      "rate": 91.7,
+      "present_text": "22/24人次",
+      "present": 22,
+      "total": 24,
+      "absent": 2,
       "late": 0,
       "early": 0,
-      "leave": 3,
+      "leave": 2,
       "status": "关注",
       "time_spans": [
         "08:20-09:00",
@@ -163,6 +163,23 @@
       ]
     },
     {
+      "name": "英语听读写9A(F26)",
+      "teacher": "瞿芬",
+      "rate": 88.2,
+      "present_text": "30/34人次",
+      "present": 30,
+      "total": 34,
+      "absent": 4,
+      "late": 0,
+      "early": 0,
+      "leave": 4,
+      "status": "异常",
+      "time_spans": [
+        "08:20-09:00",
+        "09:10-09:50"
+      ]
+    },
+    {
       "name": "语言艺术C0(F26)",
       "teacher": "王伊",
       "rate": 100.0,
@@ -181,14 +198,14 @@
     {
       "name": "雅思BR1(F26)",
       "teacher": "贺珍谊",
-      "rate": 79.4,
-      "present_text": "27/34人次",
-      "present": 27,
-      "total": 34,
-      "absent": 7,
+      "rate": 78.6,
+      "present_text": "22/28人次",
+      "present": 22,
+      "total": 28,
+      "absent": 6,
       "late": 0,
       "early": 0,
-      "leave": 5,
+      "leave": 4,
       "status": "异常",
       "time_spans": [
         "08:20-09:00",
@@ -221,11 +238,19 @@
       "type": "病假",
       "courses": [
         {
+          "course": "英语听读写9A(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "英语听读写9A(F26)",
+          "time": "09:10-09:50"
+        },
+        {
           "course": "体育9A(F26)",
           "time": "10:00-10:40"
         }
       ],
-      "updated_at": "2026-12-03T10:02:35"
+      "updated_at": "2026-12-03T10:06:05"
     },
     {
       "name": "翁瑾萱",
@@ -234,11 +259,19 @@
       "type": "事假",
       "courses": [
         {
+          "course": "英语听读写9A(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "英语听读写9A(F26)",
+          "time": "09:10-09:50"
+        },
+        {
           "course": "体育9A(F26)",
           "time": "10:00-10:40"
         }
       ],
-      "updated_at": "2026-12-03T10:02:35"
+      "updated_at": "2026-12-03T10:06:05"
     },
     {
       "name": "尹勋",
@@ -478,22 +511,6 @@
   ],
   "pending_roll_call": [
     {
-      "class": "九年级 G11",
-      "class_id": 487607,
-      "subject": "英语第二语言",
-      "teacher": "瞿芬",
-      "time": "08:20-09:00",
-      "location": "LT3-108"
-    },
-    {
-      "class": "九年级 G12",
-      "class_id": 521410,
-      "subject": "英语第二语言",
-      "teacher": "瞿芬",
-      "time": "08:20-09:00",
-      "location": "LT3-108"
-    },
-    {
       "class": "化学A0(F26)",
       "class_id": 524146,
       "subject": "化学",
@@ -556,22 +573,6 @@
       "teacher": "袁西援",
       "time": "08:20-09:00",
       "location": "LT3-107"
-    },
-    {
-      "class": "九年级 G11",
-      "class_id": 487607,
-      "subject": "英语第二语言",
-      "teacher": "瞿芬",
-      "time": "09:10-09:50",
-      "location": "LT3-108"
-    },
-    {
-      "class": "九年级 G12",
-      "class_id": 521410,
-      "subject": "英语第二语言",
-      "teacher": "瞿芬",
-      "time": "09:10-09:50",
-      "location": "LT3-108"
     },
     {
       "class": "化学A0(F26)",
@@ -758,6 +759,26 @@
       "delay_min": 32
     },
     {
+      "class": "九年级 G11",
+      "class_id": 487607,
+      "subject": "英语第二语言",
+      "teacher": "瞿芬",
+      "time": "08:20-09:00",
+      "location": "LT3-108",
+      "called_at": "2026-12-03T10:05:57",
+      "delay_min": 106
+    },
+    {
+      "class": "九年级 G12",
+      "class_id": 521410,
+      "subject": "英语第二语言",
+      "teacher": "瞿芬",
+      "time": "08:20-09:00",
+      "location": "LT3-108",
+      "called_at": "2026-12-03T10:05:57",
+      "delay_min": 106
+    },
+    {
       "class": "十一年级 AS1",
       "class_id": 442959,
       "subject": "雅思英语",
@@ -878,6 +899,26 @@
       "delay_min": -18
     },
     {
+      "class": "九年级 G11",
+      "class_id": 487607,
+      "subject": "英语第二语言",
+      "teacher": "瞿芬",
+      "time": "09:10-09:50",
+      "location": "LT3-108",
+      "called_at": "2026-12-03T10:06:05",
+      "delay_min": 56
+    },
+    {
+      "class": "九年级 G12",
+      "class_id": 521410,
+      "subject": "英语第二语言",
+      "teacher": "瞿芬",
+      "time": "09:10-09:50",
+      "location": "LT3-108",
+      "called_at": "2026-12-03T10:06:05",
+      "delay_min": 56
+    },
+    {
       "class": "十一年级 AS1",
       "class_id": 442959,
       "subject": "雅思英语",
@@ -899,6 +940,7 @@
     }
   ],
   "teacher_last_call": {
+    "瞿芬": "2026-12-03T10:06:05",
     "沈译宇": "2026-12-03T10:02:35",
     "杨燕霖": "2026-12-03T10:00:00",
     "王伊": "2026-12-03T09:36:38",
@@ -912,76 +954,58 @@
   "trend": [
     {
       "date": "11-27",
-      "attendance": 91.2,
+      "attendance": 91.3,
       "submit": 90.0
     },
     {
       "date": "11-28",
-      "attendance": 89.7,
+      "attendance": 89.8,
       "submit": 90.5
     },
     {
       "date": "11-29",
-      "attendance": 88.2,
+      "attendance": 88.3,
       "submit": 91.0
     },
     {
       "date": "11-30",
-      "attendance": 86.7,
+      "attendance": 86.8,
       "submit": 91.5
     },
     {
       "date": "12-01",
-      "attendance": 85.2,
+      "attendance": 85.3,
       "submit": 92.0
     },
     {
       "date": "12-02",
-      "attendance": 83.7,
+      "attendance": 83.8,
       "submit": 92.5
     },
     {
       "date": "12-03",
-      "attendance": 86.7,
-      "submit": 88.3
+      "attendance": 86.8,
+      "submit": 88.4
     }
   ],
   "lesson": {
-    "completion_rate": 50.0,
-    "called": 21,
+    "completion_rate": 59.5,
+    "called": 25,
     "total": 42,
-    "class_coverage": "12/12",
+    "class_coverage": "13/13",
     "teacher_count": 11,
     "uncovered_classes": [
-      "九年级 G12",
-      "化学AA(F26)",
-      "九年级 G11",
       "十年级 G21",
-      "十年级 G22",
       "十二年级 A21",
       "十二年级 A22",
-      "化学A0(F26)",
       "十一年级 AS3",
+      "化学AA(F26)",
+      "十年级 G22",
       "十年级 G23",
-      "十一年级 AS1"
+      "十一年级 AS1",
+      "化学A0(F26)"
     ],
     "uncovered_teachers": [
-      {
-        "class": "九年级 G11",
-        "class_id": 487607,
-        "subject": "英语第二语言",
-        "teacher": "瞿芬",
-        "time": "08:20-09:00",
-        "location": "LT3-108"
-      },
-      {
-        "class": "九年级 G12",
-        "class_id": 521410,
-        "subject": "英语第二语言",
-        "teacher": "瞿芬",
-        "time": "08:20-09:00",
-        "location": "LT3-108"
-      },
       {
         "class": "化学A0(F26)",
         "class_id": 524146,
@@ -1045,22 +1069,6 @@
         "teacher": "袁西援",
         "time": "08:20-09:00",
         "location": "LT3-107"
-      },
-      {
-        "class": "九年级 G11",
-        "class_id": 487607,
-        "subject": "英语第二语言",
-        "teacher": "瞿芬",
-        "time": "09:10-09:50",
-        "location": "LT3-108"
-      },
-      {
-        "class": "九年级 G12",
-        "class_id": 521410,
-        "subject": "英语第二语言",
-        "teacher": "瞿芬",
-        "time": "09:10-09:50",
-        "location": "LT3-108"
       },
       {
         "class": "化学A0(F26)",
