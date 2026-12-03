@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-03 15:01",
+  "updated_at": "2026-12-03 15:06",
   "school": {
-    "rate": 83.3,
-    "present": 618,
-    "total": 742,
+    "rate": 83.7,
+    "present": 635,
+    "total": 759,
     "late": 8,
     "absent": 124,
     "leave": 81
@@ -673,6 +673,22 @@
       "time_spans": [
         "13:00-13:40",
         "13:50-14:30"
+      ]
+    },
+    {
+      "name": "音乐AB(F26)",
+      "teacher": "刘知言",
+      "rate": 100.0,
+      "present_text": "17/17人次",
+      "present": 17,
+      "total": 17,
+      "absent": 0,
+      "late": 0,
+      "early": 0,
+      "leave": 0,
+      "status": "正常",
+      "time_spans": [
+        "14:40-15:20"
       ]
     },
     {
@@ -3013,6 +3029,7 @@
     }
   ],
   "teacher_last_call": {
+    "刘知言": "2026-12-03T15:04:52",
     "Johannes van Baardewijk": "2026-12-03T14:58:39",
     "瞿芬": "2026-12-03T14:48:51",
     "魏刘伟": "2026-12-03T14:48:21",
@@ -3023,7 +3040,6 @@
     "张璐菲": "2026-12-03T14:24:40",
     "王偲儿": "2026-12-03T13:17:47",
     "贺珍谊": "2026-12-03T13:14:53",
-    "刘知言": "2026-12-03T13:02:54",
     "曹德娟": "2026-12-03T13:01:14",
     "余越利": "2026-12-03T12:44:52",
     "袁西援": "2026-12-03T11:28:02",
@@ -3036,56 +3052,56 @@
   "trend": [
     {
       "date": "11-27",
-      "attendance": 87.8,
+      "attendance": 88.2,
       "submit": 90.0
     },
     {
       "date": "11-28",
-      "attendance": 86.3,
+      "attendance": 86.7,
       "submit": 90.5
     },
     {
       "date": "11-29",
-      "attendance": 84.8,
+      "attendance": 85.2,
       "submit": 91.0
     },
     {
       "date": "11-30",
-      "attendance": 83.3,
+      "attendance": 83.7,
       "submit": 91.5
     },
     {
       "date": "12-01",
-      "attendance": 81.8,
+      "attendance": 82.2,
       "submit": 92.0
     },
     {
       "date": "12-02",
-      "attendance": 80.3,
+      "attendance": 80.7,
       "submit": 92.5
     },
     {
       "date": "12-03",
-      "attendance": 83.3,
-      "submit": 86.7
+      "attendance": 83.7,
+      "submit": 86.8
     }
   ],
   "lesson": {
     "completion_rate": 72.5,
     "called": 103,
     "total": 142,
-    "class_coverage": "41/41",
+    "class_coverage": "42/42",
     "teacher_count": 23,
     "uncovered_classes": [
-      "十年级 G21",
-      "十二年级 A22",
-      "十一年级 AS3",
-      "十年级 G23",
-      "十一年级 AS1",
-      "十一年级 AS2",
       "化学BZ(F26)",
       "十年级 G22",
-      "十二年级 A21"
+      "十一年级 AS3",
+      "十二年级 A22",
+      "十年级 G21",
+      "十年级 G23",
+      "十二年级 A21",
+      "十一年级 AS1",
+      "十一年级 AS2"
     ],
     "uncovered_teachers": [
       {
