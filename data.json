@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 10:21",
+  "updated_at": "2026-12-03 10:26",
   "school": {
     "rate": 86.8,
     "present": 204,
@@ -995,15 +995,15 @@
     "class_coverage": "13/13",
     "teacher_count": 11,
     "uncovered_classes": [
-      "十年级 G21",
-      "十二年级 A21",
       "十二年级 A22",
-      "十一年级 AS3",
+      "十二年级 A21",
+      "化学A0(F26)",
       "化学AA(F26)",
       "十年级 G22",
-      "十年级 G23",
       "十一年级 AS1",
-      "化学A0(F26)"
+      "十一年级 AS3",
+      "十年级 G21",
+      "十年级 G23"
     ],
     "uncovered_teachers": [
       {
