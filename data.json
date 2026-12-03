@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-03 09:55",
+  "updated_at": "2026-12-03 10:01",
   "school": {
-    "rate": 86.6,
-    "present": 149,
-    "total": 172,
+    "rate": 86.4,
+    "present": 159,
+    "total": 184,
     "late": 3,
-    "absent": 23,
-    "leave": 13
+    "absent": 25,
+    "leave": 14
   },
   "summary": {
     "pending_yesterday": 0,
@@ -79,6 +79,22 @@
       "time_spans": [
         "08:20-09:00",
         "09:10-09:50"
+      ]
+    },
+    {
+      "name": "数学AR2(F26)",
+      "teacher": "杨燕霖",
+      "rate": 83.3,
+      "present_text": "10/12人次",
+      "present": 10,
+      "total": 12,
+      "absent": 2,
+      "late": 0,
+      "early": 0,
+      "leave": 1,
+      "status": "异常",
+      "time_spans": [
+        "10:00-10:40"
       ]
     },
     {
@@ -182,6 +198,44 @@
     }
   ],
   "absent_students": [
+    {
+      "name": "尹勋",
+      "class": "G21",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "化学AA(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "数学AR2(F26)",
+          "time": "10:00-10:40"
+        }
+      ],
+      "updated_at": "2026-12-03T10:00:00"
+    },
+    {
+      "name": "郭淑君",
+      "class": "G21",
+      "reason": "事假_【已通过】 2026/11/30 7:00:00 至 2026/12/4 15:00:00  不舒服 ",
+      "type": "事假",
+      "courses": [
+        {
+          "course": "商科AA(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "商科AA(F26)",
+          "time": "09:10-09:50"
+        },
+        {
+          "course": "数学AR2(F26)",
+          "time": "10:00-10:40"
+        }
+      ],
+      "updated_at": "2026-12-03T10:00:00"
+    },
     {
       "name": "段锦沐",
       "class": "A21",
@@ -341,23 +395,6 @@
       "updated_at": "2026-12-03T09:13:19"
     },
     {
-      "name": "郭淑君",
-      "class": "G21",
-      "reason": "事假_【已通过】 2026/11/30 7:00:00 至 2026/12/4 15:00:00  不舒服 ",
-      "type": "事假",
-      "courses": [
-        {
-          "course": "商科AA(F26)",
-          "time": "08:20-09:00"
-        },
-        {
-          "course": "商科AA(F26)",
-          "time": "09:10-09:50"
-        }
-      ],
-      "updated_at": "2026-12-03T09:08:37"
-    },
-    {
       "name": "茆睿恺",
       "class": "A22",
       "reason": "当日缺课且无请假单",
@@ -382,19 +419,6 @@
         }
       ],
       "updated_at": "2026-12-03T08:58:22"
-    },
-    {
-      "name": "尹勋",
-      "class": "G21",
-      "reason": "当日缺课且无请假单",
-      "type": "旷课",
-      "courses": [
-        {
-          "course": "化学AA(F26)",
-          "time": "08:20-09:00"
-        }
-      ],
-      "updated_at": "2026-12-03T08:50:38"
     },
     {
       "name": "金懿帆",
@@ -833,6 +857,7 @@
     }
   ],
   "teacher_last_call": {
+    "杨燕霖": "2026-12-03T10:00:00",
     "王伊": "2026-12-03T09:36:38",
     "张小翼": "2026-12-03T09:43:42",
     "曹德娟": "2026-12-03T09:15:02",
@@ -845,58 +870,58 @@
   "trend": [
     {
       "date": "11-27",
-      "attendance": 91.1,
+      "attendance": 90.9,
       "submit": 90.0
     },
     {
       "date": "11-28",
-      "attendance": 89.6,
+      "attendance": 89.4,
       "submit": 90.5
     },
     {
       "date": "11-29",
-      "attendance": 88.1,
+      "attendance": 87.9,
       "submit": 91.0
     },
     {
       "date": "11-30",
-      "attendance": 86.6,
+      "attendance": 86.4,
       "submit": 91.5
     },
     {
       "date": "12-01",
-      "attendance": 85.1,
+      "attendance": 84.9,
       "submit": 92.0
     },
     {
       "date": "12-02",
-      "attendance": 83.6,
+      "attendance": 83.4,
       "submit": 92.5
     },
     {
       "date": "12-03",
-      "attendance": 86.6,
-      "submit": 88.3
+      "attendance": 86.4,
+      "submit": 88.2
     }
   ],
   "lesson": {
     "completion_rate": 50.0,
     "called": 21,
     "total": 42,
-    "class_coverage": "10/10",
+    "class_coverage": "11/11",
     "teacher_count": 11,
     "uncovered_classes": [
-      "十二年级 A21",
+      "化学A0(F26)",
+      "十年级 G22",
       "十年级 G21",
+      "九年级 G11",
+      "十一年级 AS3",
+      "十一年级 AS1",
       "九年级 G12",
       "十二年级 A22",
-      "化学A0(F26)",
-      "化学AA(F26)",
-      "九年级 G11",
-      "十年级 G22",
+      "十二年级 A21",
       "十年级 G23",
-      "十一年级 AS1",
-      "十一年级 AS3"
+      "化学AA(F26)"
     ],
     "uncovered_teachers": [
       {
