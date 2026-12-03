@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-03 14:27",
+  "updated_at": "2026-12-03 14:31",
   "school": {
-    "rate": 82.8,
-    "present": 521,
-    "total": 629,
+    "rate": 83.0,
+    "present": 529,
+    "total": 637,
     "late": 8,
     "absent": 108,
     "leave": 69
@@ -334,16 +334,17 @@
       "name": "艺术BX(F26)",
       "teacher": "朱嘉怡",
       "rate": 100.0,
-      "present_text": "8/8人次",
-      "present": 8,
-      "total": 8,
+      "present_text": "16/16人次",
+      "present": 16,
+      "total": 16,
       "absent": 0,
       "late": 0,
       "early": 0,
       "leave": 0,
       "status": "正常",
       "time_spans": [
-        "13:50-14:30"
+        "13:50-14:30",
+        "14:40-15:20"
       ]
     },
     {
@@ -1709,6 +1710,110 @@
       "teacher": "王丽媛、朱嘉怡",
       "time": "13:00-13:40",
       "location": "LT3-104"
+    },
+    {
+      "class": "十一年级 AS1",
+      "class_id": 442959,
+      "subject": "艺术与设计",
+      "teacher": "王丽媛、朱嘉怡",
+      "time": "13:50-14:30",
+      "location": "LT3-212"
+    },
+    {
+      "class": "十一年级 AS2",
+      "class_id": 442960,
+      "subject": "经济学",
+      "teacher": "郝畅",
+      "time": "13:50-14:30",
+      "location": "LT3-114"
+    },
+    {
+      "class": "十一年级 AS2",
+      "class_id": 442960,
+      "subject": "艺术与设计",
+      "teacher": "王丽媛、朱嘉怡",
+      "time": "13:50-14:30",
+      "location": "LT3-212"
+    },
+    {
+      "class": "十一年级 AS3",
+      "class_id": 442961,
+      "subject": "经济学",
+      "teacher": "郝畅",
+      "time": "13:50-14:30",
+      "location": "LT3-114"
+    },
+    {
+      "class": "十一年级 AS3",
+      "class_id": 442961,
+      "subject": "艺术与设计",
+      "teacher": "王丽媛、朱嘉怡",
+      "time": "13:50-14:30",
+      "location": "LT3-212"
+    },
+    {
+      "class": "十二年级 A21",
+      "class_id": 366030,
+      "subject": "雅思听力阅读",
+      "teacher": "瞿芬",
+      "time": "13:50-14:30",
+      "location": "LT3-209"
+    },
+    {
+      "class": "十二年级 A21",
+      "class_id": 366030,
+      "subject": "物理",
+      "teacher": "曾靓",
+      "time": "13:50-14:30",
+      "location": "LT3-206"
+    },
+    {
+      "class": "十二年级 A21",
+      "class_id": 366030,
+      "subject": "经济学",
+      "teacher": "孙鹏",
+      "time": "13:50-14:30",
+      "location": "LT3-208"
+    },
+    {
+      "class": "十二年级 A22",
+      "class_id": 366031,
+      "subject": "雅思听力阅读",
+      "teacher": "瞿芬",
+      "time": "13:50-14:30",
+      "location": "LT3-209"
+    },
+    {
+      "class": "十二年级 A22",
+      "class_id": 366031,
+      "subject": "物理",
+      "teacher": "曾靓",
+      "time": "13:50-14:30",
+      "location": "LT3-206"
+    },
+    {
+      "class": "十二年级 A22",
+      "class_id": 366031,
+      "subject": "经济学",
+      "teacher": "孙鹏",
+      "time": "13:50-14:30",
+      "location": "LT3-208"
+    },
+    {
+      "class": "十年级 G21",
+      "class_id": 517698,
+      "subject": "英语第二语言口语",
+      "teacher": "Johannes van Baardewijk",
+      "time": "13:50-14:30",
+      "location": "LT3-109"
+    },
+    {
+      "class": "十年级 G22",
+      "class_id": 521637,
+      "subject": "英语第二语言口语",
+      "teacher": "Johannes van Baardewijk",
+      "time": "13:50-14:30",
+      "location": "LT3-109"
     }
   ],
   "called_roll_call": [
@@ -2561,12 +2666,152 @@
       "location": "LT3-109",
       "called_at": "2026-12-03T13:14:48",
       "delay_min": 15
+    },
+    {
+      "class": "十年级 G23",
+      "class_id": 521638,
+      "subject": "数学",
+      "teacher": "张小翼",
+      "time": "13:50-14:30",
+      "location": "LT3-107",
+      "called_at": "2026-12-03T14:25:42",
+      "delay_min": 36
+    },
+    {
+      "class": "九年级 G11",
+      "class_id": 487607,
+      "subject": "化学",
+      "teacher": "张璐菲",
+      "time": "13:50-14:30",
+      "location": "LT3-108",
+      "called_at": "2026-12-03T14:24:40",
+      "delay_min": 35
+    },
+    {
+      "class": "九年级 G12",
+      "class_id": 521410,
+      "subject": "化学",
+      "teacher": "张璐菲",
+      "time": "13:50-14:30",
+      "location": "LT3-108",
+      "called_at": "2026-12-03T14:24:40",
+      "delay_min": 35
+    },
+    {
+      "class": "化学9A(F26)",
+      "class_id": 526214,
+      "subject": "化学",
+      "teacher": "张璐菲",
+      "time": "13:50-14:30",
+      "location": "LT3-108",
+      "called_at": "2026-12-03T14:24:40",
+      "delay_min": 35
+    },
+    {
+      "class": "十一年级 AS1",
+      "class_id": 442959,
+      "subject": "艺术与设计",
+      "teacher": "王丽媛、朱嘉怡",
+      "time": "13:50-14:30",
+      "location": "LT3-212",
+      "called_at": "2026-12-03T14:16:32",
+      "delay_min": 27
+    },
+    {
+      "class": "十一年级 AS2",
+      "class_id": 442960,
+      "subject": "艺术与设计",
+      "teacher": "王丽媛、朱嘉怡",
+      "time": "13:50-14:30",
+      "location": "LT3-212",
+      "called_at": "2026-12-03T14:16:32",
+      "delay_min": 27
+    },
+    {
+      "class": "十一年级 AS3",
+      "class_id": 442961,
+      "subject": "艺术与设计",
+      "teacher": "王丽媛、朱嘉怡",
+      "time": "13:50-14:30",
+      "location": "LT3-212",
+      "called_at": "2026-12-03T14:16:32",
+      "delay_min": 27
+    },
+    {
+      "class": "十年级 G21",
+      "class_id": 517698,
+      "subject": "英语第二语言",
+      "teacher": "王伊",
+      "time": "13:50-14:30",
+      "location": "LT3-111",
+      "called_at": "2026-12-03T09:36:33",
+      "delay_min": -253
+    },
+    {
+      "class": "十年级 G22",
+      "class_id": 521637,
+      "subject": "英语第二语言",
+      "teacher": "王伊",
+      "time": "13:50-14:30",
+      "location": "LT3-111",
+      "called_at": "2026-12-03T09:36:33",
+      "delay_min": -253
+    },
+    {
+      "class": "十年级 G21",
+      "class_id": 517698,
+      "subject": "英语第二语言写作",
+      "teacher": "贺珍谊",
+      "time": "13:50-14:30",
+      "location": "LT3-122",
+      "called_at": "2026-12-03T13:14:53",
+      "delay_min": -35
+    },
+    {
+      "class": "十年级 G22",
+      "class_id": 521637,
+      "subject": "英语第二语言写作",
+      "teacher": "贺珍谊",
+      "time": "13:50-14:30",
+      "location": "LT3-122",
+      "called_at": "2026-12-03T13:14:53",
+      "delay_min": -35
+    },
+    {
+      "class": "十一年级 AS1",
+      "class_id": 442959,
+      "subject": "物理",
+      "teacher": "魏刘伟",
+      "time": "13:50-14:30",
+      "location": "LT3-121",
+      "called_at": "2026-12-03T13:49:48",
+      "delay_min": 0
+    },
+    {
+      "class": "十一年级 AS2",
+      "class_id": 442960,
+      "subject": "物理",
+      "teacher": "魏刘伟",
+      "time": "13:50-14:30",
+      "location": "LT3-121",
+      "called_at": "2026-12-03T13:49:48",
+      "delay_min": 0
+    },
+    {
+      "class": "十一年级 AS3",
+      "class_id": 442961,
+      "subject": "物理",
+      "teacher": "魏刘伟",
+      "time": "13:50-14:30",
+      "location": "LT3-121",
+      "called_at": "2026-12-03T13:49:48",
+      "delay_min": 0
     }
   ],
   "teacher_last_call": {
+    "朱嘉怡": "2026-12-03T14:29:58",
     "张小翼": "2026-12-03T14:25:42",
     "张璐菲": "2026-12-03T14:24:40",
-    "朱嘉怡": "2026-12-03T14:16:32",
     "魏刘伟": "2026-12-03T13:49:48",
     "王偲儿": "2026-12-03T13:17:47",
     "贺珍谊": "2026-12-03T13:14:53",
@@ -2585,58 +2830,58 @@
   "trend": [
     {
       "date": "11-27",
-      "attendance": 87.3,
+      "attendance": 87.5,
       "submit": 90.0
     },
     {
       "date": "11-28",
-      "attendance": 85.8,
+      "attendance": 86.0,
       "submit": 90.5
     },
     {
       "date": "11-29",
-      "attendance": 84.3,
+      "attendance": 84.5,
       "submit": 91.0
     },
     {
       "date": "11-30",
-      "attendance": 82.8,
+      "attendance": 83.0,
       "submit": 91.5
     },
     {
       "date": "12-01",
-      "attendance": 81.3,
+      "attendance": 81.5,
       "submit": 92.0
     },
     {
       "date": "12-02",
-      "attendance": 79.8,
+      "attendance": 80.0,
       "submit": 92.5
     },
     {
       "date": "12-03",
-      "attendance": 82.8,
-      "submit": 86.4
+      "attendance": 83.0,
+      "submit": 86.5
     }
   ],
   "lesson": {
-    "completion_rate": 67.8,
-    "called": 80,
-    "total": 118,
+    "completion_rate": 64.1,
+    "called": 91,
+    "total": 142,
     "class_coverage": "35/35",
-    "teacher_count": 22,
+    "teacher_count": 23,
     "uncovered_classes": [
-      "九年级 G12",
-      "十年级 G22",
-      "九年级 G11",
-      "十二年级 A21",
-      "十一年级 AS1",
-      "化学BZ(F26)",
       "十一年级 AS3",
-      "十一年级 AS2",
-      "十年级 G23",
+      "十二年级 A22",
+      "化学BZ(F26)",
+      "九年级 G11",
+      "九年级 G12",
+      "十二年级 A21",
       "十年级 G21",
-      "十二年级 A22"
+      "十一年级 AS1",
+      "十年级 G22",
+      "十一年级 AS2",
+      "十年级 G23"
     ],
     "uncovered_teachers": [
       {
@@ -2942,6 +3187,110 @@
         "teacher": "王丽媛、朱嘉怡",
         "time": "13:00-13:40",
         "location": "LT3-104"
+      },
+      {
+        "class": "十一年级 AS1",
+        "class_id": 442959,
+        "subject": "艺术与设计",
+        "teacher": "王丽媛、朱嘉怡",
+        "time": "13:50-14:30",
+        "location": "LT3-212"
+      },
+      {
+        "class": "十一年级 AS2",
+        "class_id": 442960,
+        "subject": "经济学",
+        "teacher": "郝畅",
+        "time": "13:50-14:30",
+        "location": "LT3-114"
+      },
+      {
+        "class": "十一年级 AS2",
+        "class_id": 442960,
+        "subject": "艺术与设计",
+        "teacher": "王丽媛、朱嘉怡",
+        "time": "13:50-14:30",
+        "location": "LT3-212"
+      },
+      {
+        "class": "十一年级 AS3",
+        "class_id": 442961,
+        "subject": "经济学",
+        "teacher": "郝畅",
+        "time": "13:50-14:30",
+        "location": "LT3-114"
+      },
+      {
+        "class": "十一年级 AS3",
+        "class_id": 442961,
+        "subject": "艺术与设计",
+        "teacher": "王丽媛、朱嘉怡",
+        "time": "13:50-14:30",
+        "location": "LT3-212"
+      },
+      {
+        "class": "十二年级 A21",
+        "class_id": 366030,
+        "subject": "雅思听力阅读",
+        "teacher": "瞿芬",
+        "time": "13:50-14:30",
+        "location": "LT3-209"
+      },
+      {
+        "class": "十二年级 A21",
+        "class_id": 366030,
+        "subject": "物理",
+        "teacher": "曾靓",
+        "time": "13:50-14:30",
+        "location": "LT3-206"
+      },
+      {
+        "class": "十二年级 A21",
+        "class_id": 366030,
+        "subject": "经济学",
+        "teacher": "孙鹏",
+        "time": "13:50-14:30",
+        "location": "LT3-208"
+      },
+      {
+        "class": "十二年级 A22",
+        "class_id": 366031,
+        "subject": "雅思听力阅读",
+        "teacher": "瞿芬",
+        "time": "13:50-14:30",
+        "location": "LT3-209"
+      },
+      {
+        "class": "十二年级 A22",
+        "class_id": 366031,
+        "subject": "物理",
+        "teacher": "曾靓",
+        "time": "13:50-14:30",
+        "location": "LT3-206"
+      },
+      {
+        "class": "十二年级 A22",
+        "class_id": 366031,
+        "subject": "经济学",
+        "teacher": "孙鹏",
+        "time": "13:50-14:30",
+        "location": "LT3-208"
+      },
+      {
+        "class": "十年级 G21",
+        "class_id": 517698,
+        "subject": "英语第二语言口语",
+        "teacher": "Johannes van Baardewijk",
+        "time": "13:50-14:30",
+        "location": "LT3-109"
+      },
+      {
+        "class": "十年级 G22",
+        "class_id": 521637,
+        "subject": "英语第二语言口语",
+        "teacher": "Johannes van Baardewijk",
+        "time": "13:50-14:30",
+        "location": "LT3-109"
       }
     ]
   }
