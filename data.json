@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-04 09:56",
+  "updated_at": "2026-12-04 10:02",
   "school": {
-    "rate": 75.8,
-    "present": 72,
-    "total": 95,
+    "rate": 76.3,
+    "present": 74,
+    "total": 97,
     "late": 2,
     "absent": 23,
     "leave": 7
@@ -29,6 +29,23 @@
       "status": "异常",
       "time_spans": [
         "08:20-09:00"
+      ]
+    },
+    {
+      "name": "商科CA(F26)",
+      "teacher": "余震",
+      "rate": 100.0,
+      "present_text": "2/2人次",
+      "present": 2,
+      "total": 2,
+      "absent": 0,
+      "late": 0,
+      "early": 0,
+      "leave": 0,
+      "status": "正常",
+      "time_spans": [
+        "10:00-10:40",
+        "10:50-11:30"
       ]
     },
     {
@@ -673,6 +690,7 @@
     }
   ],
   "teacher_last_call": {
+    "余震": "2026-12-04T09:59:25",
     "曾靓": "2026-12-04T09:44:37",
     "王肇君": "2026-12-04T09:10:02",
     "魏刘伟": "2026-12-04T09:09:57",
@@ -682,58 +700,58 @@
   "trend": [
     {
       "date": "11-28",
-      "attendance": 80.3,
+      "attendance": 80.8,
       "submit": 90.0
     },
     {
       "date": "11-29",
-      "attendance": 78.8,
+      "attendance": 79.3,
       "submit": 90.5
     },
     {
       "date": "11-30",
-      "attendance": 77.3,
+      "attendance": 77.8,
       "submit": 91.0
     },
     {
       "date": "12-01",
-      "attendance": 75.8,
+      "attendance": 76.3,
       "submit": 91.5
     },
     {
       "date": "12-02",
-      "attendance": 74.3,
+      "attendance": 74.8,
       "submit": 92.0
     },
     {
       "date": "12-03",
-      "attendance": 72.8,
+      "attendance": 73.3,
       "submit": 92.5
     },
     {
       "date": "12-04",
-      "attendance": 75.8,
-      "submit": 82.9
+      "attendance": 76.3,
+      "submit": 83.2
     }
   ],
   "lesson": {
     "completion_rate": 47.4,
     "called": 18,
     "total": 38,
-    "class_coverage": "5/5",
+    "class_coverage": "6/6",
     "teacher_count": 11,
     "uncovered_classes": [
-      "十二年级 A22",
-      "九年级 G11",
-      "九年级 G12",
-      "十二年级 A21",
-      "十一年级 AS3",
-      "十年级 G22",
       "化学BY(F26)",
-      "十一年级 AS1",
-      "十年级 G23",
+      "九年级 G11",
+      "十年级 G22",
       "十一年级 AS2",
-      "十年级 G21"
+      "十一年级 AS1",
+      "九年级 G12",
+      "十年级 G21",
+      "十二年级 A22",
+      "十二年级 A21",
+      "十年级 G23",
+      "十一年级 AS3"
     ],
     "uncovered_teachers": [
       {
