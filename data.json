@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-04 16:06",
+  "updated_at": "2026-12-04 16:10",
   "school": {
-    "rate": 82.8,
-    "present": 379,
-    "total": 458,
+    "rate": 83.3,
+    "present": 393,
+    "total": 472,
     "late": 13,
     "absent": 79,
     "leave": 45
@@ -347,32 +347,36 @@
       "name": "艺术BZ(F26)",
       "teacher": "朱嘉怡",
       "rate": 100.0,
-      "present_text": "4/4人次",
-      "present": 4,
-      "total": 4,
+      "present_text": "12/12人次",
+      "present": 12,
+      "total": 12,
       "absent": 0,
       "late": 0,
       "early": 0,
       "leave": 0,
       "status": "正常",
       "time_spans": [
-        "13:00-13:40"
+        "13:00-13:40",
+        "14:40-15:20",
+        "15:30-16:10"
       ]
     },
     {
       "name": "艺术CB(F26)",
       "teacher": "朱嘉怡",
       "rate": 100.0,
-      "present_text": "3/3人次",
-      "present": 3,
-      "total": 3,
+      "present_text": "9/9人次",
+      "present": 9,
+      "total": 9,
       "absent": 0,
       "late": 2,
       "early": 0,
       "leave": 0,
       "status": "正常",
       "time_spans": [
-        "13:00-13:40"
+        "13:00-13:40",
+        "14:40-15:20",
+        "15:30-16:10"
       ]
     },
     {
@@ -1542,6 +1546,22 @@
       "teacher": "",
       "time": "14:40-15:20",
       "location": ""
+    },
+    {
+      "class": "十一年级 AS1",
+      "class_id": 442959,
+      "subject": "艺术BC",
+      "teacher": "",
+      "time": "15:30-16:10",
+      "location": ""
+    },
+    {
+      "class": "十二年级 A22",
+      "class_id": 366031,
+      "subject": "艺术BC",
+      "teacher": "",
+      "time": "15:30-16:10",
+      "location": ""
     }
   ],
   "called_roll_call": [
@@ -2327,6 +2347,7 @@
     }
   ],
   "teacher_last_call": {
+    "朱嘉怡": "2026-12-04T16:07:36",
     "Johannes van Baardewijk": "2026-12-04T14:46:47",
     "米万宝": "2026-12-04T14:43:52",
     "张璐菲": "2026-12-04T14:31:02",
@@ -2334,7 +2355,6 @@
     "张小翼": "2026-12-04T14:05:22",
     "沈译宇": "2026-12-04T14:01:39",
     "余震": "2026-12-04T13:48:56",
-    "朱嘉怡": "2026-12-04T13:40:53",
     "刘知言": "2026-12-04T13:00:38",
     "王偲儿": "2026-12-04T12:20:28",
     "曾靓": "2026-12-04T13:20:23",
@@ -2347,59 +2367,59 @@
   "trend": [
     {
       "date": "11-28",
-      "attendance": 87.3,
+      "attendance": 87.8,
       "submit": 90.0
     },
     {
       "date": "11-29",
-      "attendance": 85.8,
+      "attendance": 86.3,
       "submit": 90.5
     },
     {
       "date": "11-30",
-      "attendance": 84.3,
+      "attendance": 84.8,
       "submit": 91.0
     },
     {
       "date": "12-01",
-      "attendance": 82.8,
+      "attendance": 83.3,
       "submit": 91.5
     },
     {
       "date": "12-02",
-      "attendance": 81.3,
+      "attendance": 81.8,
       "submit": 92.0
     },
     {
       "date": "12-03",
-      "attendance": 79.8,
+      "attendance": 80.3,
       "submit": 92.5
     },
     {
       "date": "12-04",
-      "attendance": 82.8,
-      "submit": 86.4
+      "attendance": 83.3,
+      "submit": 86.7
     }
   ],
   "lesson": {
-    "completion_rate": 60.5,
+    "completion_rate": 59.5,
     "called": 78,
-    "total": 129,
+    "total": 131,
     "class_coverage": "28/28",
     "teacher_count": 26,
     "uncovered_classes": [
-      "十年级 G21",
+      "十一年级 AS3",
+      "十二年级 A22",
+      "十一年级 AS1",
+      "十年级 G22",
       "十二年级 A21",
       "十一年级 AS2",
-      "九年级 G12",
-      "十二年级 A22",
-      "十年级 G22",
-      "十一年级 AS3",
+      "九年级 G11",
       "十年级 G23",
+      "九年级 G12",
       "高数CR2(F26)",
       "化学CB(F26)",
-      "十一年级 AS1",
-      "九年级 G11"
+      "十年级 G21"
     ],
     "uncovered_teachers": [
       {
@@ -2808,6 +2828,22 @@
         "subject": "艺术BC",
         "teacher": "",
         "time": "14:40-15:20",
+        "location": ""
+      },
+      {
+        "class": "十一年级 AS1",
+        "class_id": 442959,
+        "subject": "艺术BC",
+        "teacher": "",
+        "time": "15:30-16:10",
+        "location": ""
+      },
+      {
+        "class": "十二年级 A22",
+        "class_id": 366031,
+        "subject": "艺术BC",
+        "teacher": "",
+        "time": "15:30-16:10",
         "location": ""
       }
     ]
