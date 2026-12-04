@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 15:15",
+  "updated_at": "2026-12-04 15:22",
   "school": {
     "rate": 82.8,
     "present": 379,
@@ -1526,6 +1526,22 @@
       "teacher": "曹德娟",
       "time": "13:50-14:30",
       "location": "LT3-107"
+    },
+    {
+      "class": "十一年级 AS1",
+      "class_id": 442959,
+      "subject": "艺术BC",
+      "teacher": "",
+      "time": "14:40-15:20",
+      "location": ""
+    },
+    {
+      "class": "十二年级 A22",
+      "class_id": 366031,
+      "subject": "艺术BC",
+      "teacher": "",
+      "time": "14:40-15:20",
+      "location": ""
     }
   ],
   "called_roll_call": [
@@ -2366,24 +2382,24 @@
     }
   ],
   "lesson": {
-    "completion_rate": 61.4,
+    "completion_rate": 60.5,
     "called": 78,
-    "total": 127,
+    "total": 129,
     "class_coverage": "28/28",
     "teacher_count": 26,
     "uncovered_classes": [
-      "十一年级 AS3",
-      "十一年级 AS2",
-      "九年级 G12",
       "十年级 G21",
-      "十二年级 A21",
       "十年级 G22",
+      "十一年级 AS3",
       "十年级 G23",
-      "高数CR2(F26)",
-      "十一年级 AS1",
-      "化学CB(F26)",
+      "十二年级 A21",
+      "九年级 G11",
+      "九年级 G12",
       "十二年级 A22",
-      "九年级 G11"
+      "十一年级 AS1",
+      "十一年级 AS2",
+      "化学CB(F26)",
+      "高数CR2(F26)"
     ],
     "uncovered_teachers": [
       {
@@ -2777,6 +2793,22 @@
         "teacher": "曹德娟",
         "time": "13:50-14:30",
         "location": "LT3-107"
+      },
+      {
+        "class": "十一年级 AS1",
+        "class_id": 442959,
+        "subject": "艺术BC",
+        "teacher": "",
+        "time": "14:40-15:20",
+        "location": ""
+      },
+      {
+        "class": "十二年级 A22",
+        "class_id": 366031,
+        "subject": "艺术BC",
+        "teacher": "",
+        "time": "14:40-15:20",
+        "location": ""
       }
     ]
   }
