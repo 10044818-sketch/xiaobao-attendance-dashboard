@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-04 12:15",
+  "updated_at": "2026-12-04 12:21",
   "school": {
-    "rate": 78.3,
-    "present": 188,
-    "total": 240,
+    "rate": 80.0,
+    "present": 216,
+    "total": 270,
     "late": 9,
-    "absent": 52,
-    "leave": 22
+    "absent": 54,
+    "leave": 24
   },
   "summary": {
     "pending_yesterday": 0,
-    "class_attention": 2,
+    "class_attention": 3,
     "dorm_attention": 0,
     "invalid_leave": 0
   },
@@ -244,6 +244,23 @@
       ]
     },
     {
+      "name": "英语听力A0(F26)",
+      "teacher": "王偲儿",
+      "rate": 93.3,
+      "present_text": "28/30人次",
+      "present": 28,
+      "total": 30,
+      "absent": 2,
+      "late": 0,
+      "early": 0,
+      "leave": 2,
+      "status": "关注",
+      "time_spans": [
+        "08:20-09:00",
+        "09:10-09:50"
+      ]
+    },
+    {
       "name": "雅思BR2C(F26)",
       "teacher": "钱嘉音",
       "rate": 93.8,
@@ -293,6 +310,31 @@
     }
   ],
   "absent_students": [
+    {
+      "name": "耿子涵",
+      "class": "G23",
+      "reason": "事假_【已通过】 2026/12/1 8:00:00 至 2026/12/31 17:00:00  请假 ",
+      "type": "事假",
+      "courses": [
+        {
+          "course": "英语听力A0(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "英语听力A0(F26)",
+          "time": "09:10-09:50"
+        },
+        {
+          "course": "体育A0(F26)",
+          "time": "10:00-10:40"
+        },
+        {
+          "course": "音乐A0(F26)",
+          "time": "10:50-11:30"
+        }
+      ],
+      "updated_at": "2026-12-04T12:20:28"
+    },
     {
       "name": "张翰霆",
       "class": "A22",
@@ -496,23 +538,6 @@
       "reason": "当日缺课且无请假单",
       "type": "旷课",
       "courses": [
-        {
-          "course": "音乐A0(F26)",
-          "time": "10:50-11:30"
-        }
-      ],
-      "updated_at": "2026-12-04T10:50:26"
-    },
-    {
-      "name": "耿子涵",
-      "class": "G23",
-      "reason": "事假_【已通过】 2026/12/1 8:00:00 至 2026/12/31 17:00:00  请假 ",
-      "type": "事假",
-      "courses": [
-        {
-          "course": "体育A0(F26)",
-          "time": "10:00-10:40"
-        },
         {
           "course": "音乐A0(F26)",
           "time": "10:50-11:30"
@@ -849,14 +874,6 @@
       "location": "LT3-109"
     },
     {
-      "class": "十年级 G23",
-      "class_id": 521638,
-      "subject": "英语第二语言听力",
-      "teacher": "王偲儿",
-      "time": "08:20-09:00",
-      "location": "LT3-107"
-    },
-    {
       "class": "九年级 G11",
       "class_id": 487607,
       "subject": "数学",
@@ -951,14 +968,6 @@
       "teacher": "熊辉",
       "time": "09:10-09:50",
       "location": "LT3-109"
-    },
-    {
-      "class": "十年级 G23",
-      "class_id": 521638,
-      "subject": "英语第二语言听力",
-      "teacher": "王偲儿",
-      "time": "09:10-09:50",
-      "location": "LT3-107"
     },
     {
       "class": "十一年级 AS1",
@@ -1155,6 +1164,16 @@
       "delay_min": 84
     },
     {
+      "class": "十年级 G23",
+      "class_id": 521638,
+      "subject": "英语第二语言听力",
+      "teacher": "王偲儿",
+      "time": "08:20-09:00",
+      "location": "LT3-107",
+      "called_at": "2026-12-04T12:20:22",
+      "delay_min": 240
+    },
+    {
       "class": "十一年级 AS1",
       "class_id": 442959,
       "subject": "经济学",
@@ -1253,6 +1272,16 @@
       "location": "LT3-206",
       "called_at": "2026-12-04T09:44:37",
       "delay_min": 35
+    },
+    {
+      "class": "十年级 G23",
+      "class_id": 521638,
+      "subject": "英语第二语言听力",
+      "teacher": "王偲儿",
+      "time": "09:10-09:50",
+      "location": "LT3-107",
+      "called_at": "2026-12-04T12:20:28",
+      "delay_min": 190
     },
     {
       "class": "十一年级 AS1",
@@ -1486,6 +1515,7 @@
     }
   ],
   "teacher_last_call": {
+    "王偲儿": "2026-12-04T12:20:28",
     "张璐菲": "2026-12-04T12:12:36",
     "曾靓": "2026-12-04T11:54:06",
     "钱嘉音": "2026-12-04T11:13:09",
@@ -1501,59 +1531,59 @@
   "trend": [
     {
       "date": "11-28",
-      "attendance": 82.8,
+      "attendance": 84.5,
       "submit": 90.0
     },
     {
       "date": "11-29",
-      "attendance": 81.3,
+      "attendance": 83.0,
       "submit": 90.5
     },
     {
       "date": "11-30",
-      "attendance": 79.8,
+      "attendance": 81.5,
       "submit": 91.0
     },
     {
       "date": "12-01",
-      "attendance": 78.3,
+      "attendance": 80.0,
       "submit": 91.5
     },
     {
       "date": "12-02",
-      "attendance": 76.8,
+      "attendance": 78.5,
       "submit": 92.0
     },
     {
       "date": "12-03",
-      "attendance": 75.3,
+      "attendance": 77.0,
       "submit": 92.5
     },
     {
       "date": "12-04",
-      "attendance": 78.3,
-      "submit": 84.2
+      "attendance": 80.0,
+      "submit": 85.0
     }
   ],
   "lesson": {
-    "completion_rate": 48.7,
-    "called": 37,
+    "completion_rate": 51.3,
+    "called": 39,
     "total": 76,
-    "class_coverage": "17/17",
+    "class_coverage": "18/18",
     "teacher_count": 21,
     "uncovered_classes": [
-      "十二年级 A21",
-      "十年级 G22",
-      "九年级 G11",
-      "十一年级 AS2",
-      "十一年级 AS3",
-      "九年级 G12",
-      "十二年级 A22",
-      "高数CR2(F26)",
-      "十年级 G23",
-      "十年级 G21",
       "十一年级 AS1",
-      "化学BY(F26)"
+      "十年级 G22",
+      "十二年级 A21",
+      "十年级 G23",
+      "九年级 G12",
+      "化学BY(F26)",
+      "十年级 G21",
+      "十二年级 A22",
+      "九年级 G11",
+      "十一年级 AS3",
+      "十一年级 AS2",
+      "高数CR2(F26)"
     ],
     "uncovered_teachers": [
       {
@@ -1603,14 +1633,6 @@
         "teacher": "熊辉",
         "time": "08:20-09:00",
         "location": "LT3-109"
-      },
-      {
-        "class": "十年级 G23",
-        "class_id": 521638,
-        "subject": "英语第二语言听力",
-        "teacher": "王偲儿",
-        "time": "08:20-09:00",
-        "location": "LT3-107"
       },
       {
         "class": "九年级 G11",
@@ -1707,14 +1729,6 @@
         "teacher": "熊辉",
         "time": "09:10-09:50",
         "location": "LT3-109"
-      },
-      {
-        "class": "十年级 G23",
-        "class_id": 521638,
-        "subject": "英语第二语言听力",
-        "teacher": "王偲儿",
-        "time": "09:10-09:50",
-        "location": "LT3-107"
       },
       {
         "class": "十一年级 AS1",
