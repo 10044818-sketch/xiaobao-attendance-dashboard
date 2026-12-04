@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-04 14:02",
+  "updated_at": "2026-12-04 14:05",
   "school": {
-    "rate": 81.0,
-    "present": 290,
-    "total": 358,
+    "rate": 81.5,
+    "present": 304,
+    "total": 373,
     "late": 13,
-    "absent": 68,
-    "leave": 40
+    "absent": 69,
+    "leave": 41
   },
   "summary": {
     "pending_yesterday": 0,
-    "class_attention": 4,
+    "class_attention": 5,
     "dorm_attention": 0,
     "invalid_leave": 0
   },
@@ -144,6 +144,22 @@
       "time_spans": [
         "10:00-10:40",
         "10:50-11:30"
+      ]
+    },
+    {
+      "name": "数学A0(F26)",
+      "teacher": "张小翼",
+      "rate": 93.3,
+      "present_text": "14/15人次",
+      "present": 14,
+      "total": 15,
+      "absent": 1,
+      "late": 0,
+      "early": 0,
+      "leave": 1,
+      "status": "关注",
+      "time_spans": [
+        "13:00-13:40"
       ]
     },
     {
@@ -392,6 +408,35 @@
     }
   ],
   "absent_students": [
+    {
+      "name": "耿子涵",
+      "class": "G23",
+      "reason": "事假_【已通过】 2026/12/1 8:00:00 至 2026/12/31 17:00:00  请假 ",
+      "type": "事假",
+      "courses": [
+        {
+          "course": "英语听力A0(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "英语听力A0(F26)",
+          "time": "09:10-09:50"
+        },
+        {
+          "course": "体育A0(F26)",
+          "time": "10:00-10:40"
+        },
+        {
+          "course": "音乐A0(F26)",
+          "time": "10:50-11:30"
+        },
+        {
+          "course": "数学A0(F26)",
+          "time": "13:00-13:40"
+        }
+      ],
+      "updated_at": "2026-12-04T14:05:22"
+    },
     {
       "name": "周原",
       "class": "AS1",
@@ -657,31 +702,6 @@
         }
       ],
       "updated_at": "2026-12-04T12:36:47"
-    },
-    {
-      "name": "耿子涵",
-      "class": "G23",
-      "reason": "事假_【已通过】 2026/12/1 8:00:00 至 2026/12/31 17:00:00  请假 ",
-      "type": "事假",
-      "courses": [
-        {
-          "course": "英语听力A0(F26)",
-          "time": "08:20-09:00"
-        },
-        {
-          "course": "英语听力A0(F26)",
-          "time": "09:10-09:50"
-        },
-        {
-          "course": "体育A0(F26)",
-          "time": "10:00-10:40"
-        },
-        {
-          "course": "音乐A0(F26)",
-          "time": "10:50-11:30"
-        }
-      ],
-      "updated_at": "2026-12-04T12:20:28"
     },
     {
       "name": "张翰霆",
@@ -1412,14 +1432,6 @@
       "teacher": "贺珍谊",
       "time": "13:00-13:40",
       "location": "LT3-122"
-    },
-    {
-      "class": "十年级 G23",
-      "class_id": 521638,
-      "subject": "数学",
-      "teacher": "张小翼",
-      "time": "13:00-13:40",
-      "location": "LT3-107"
     }
   ],
   "called_roll_call": [
@@ -1902,9 +1914,20 @@
       "location": "LT3-108",
       "called_at": "2026-12-04T13:00:38",
       "delay_min": 1
+    },
+    {
+      "class": "十年级 G23",
+      "class_id": 521638,
+      "subject": "数学",
+      "teacher": "张小翼",
+      "time": "13:00-13:40",
+      "location": "LT3-107",
+      "called_at": "2026-12-04T14:05:22",
+      "delay_min": 65
     }
   ],
   "teacher_last_call": {
+    "张小翼": "2026-12-04T14:05:22",
     "沈译宇": "2026-12-04T14:01:39",
     "余震": "2026-12-04T13:48:56",
     "朱嘉怡": "2026-12-04T13:40:53",
@@ -1922,60 +1945,60 @@
   "trend": [
     {
       "date": "11-28",
-      "attendance": 85.5,
+      "attendance": 86.0,
       "submit": 90.0
     },
     {
       "date": "11-29",
-      "attendance": 84.0,
+      "attendance": 84.5,
       "submit": 90.5
     },
     {
       "date": "11-30",
-      "attendance": 82.5,
+      "attendance": 83.0,
       "submit": 91.0
     },
     {
       "date": "12-01",
-      "attendance": 81.0,
+      "attendance": 81.5,
       "submit": 91.5
     },
     {
       "date": "12-02",
-      "attendance": 79.5,
+      "attendance": 80.0,
       "submit": 92.0
     },
     {
       "date": "12-03",
-      "attendance": 78.0,
+      "attendance": 78.5,
       "submit": 92.5
     },
     {
       "date": "12-04",
-      "attendance": 81.0,
-      "submit": 85.5
+      "attendance": 81.5,
+      "submit": 85.8
     }
   ],
   "lesson": {
-    "completion_rate": 46.6,
-    "called": 48,
+    "completion_rate": 47.6,
+    "called": 49,
     "total": 103,
-    "class_coverage": "23/23",
+    "class_coverage": "24/24",
     "teacher_count": 26,
     "uncovered_classes": [
-      "高数CR2(F26)",
-      "十一年级 AS2",
-      "十年级 G22",
-      "化学CB(F26)",
-      "九年级 G12",
-      "十二年级 A21",
-      "十一年级 AS1",
-      "十年级 G23",
-      "化学BZ(F26)",
-      "九年级 G11",
-      "十年级 G21",
       "十二年级 A22",
-      "十一年级 AS3"
+      "九年级 G12",
+      "十一年级 AS3",
+      "九年级 G11",
+      "高数CR2(F26)",
+      "十年级 G21",
+      "化学CB(F26)",
+      "十年级 G22",
+      "化学BZ(F26)",
+      "十年级 G23",
+      "十一年级 AS1",
+      "十一年级 AS2",
+      "十二年级 A21"
     ],
     "uncovered_teachers": [
       {
@@ -2409,14 +2432,6 @@
         "teacher": "贺珍谊",
         "time": "13:00-13:40",
         "location": "LT3-122"
-      },
-      {
-        "class": "十年级 G23",
-        "class_id": 521638,
-        "subject": "数学",
-        "teacher": "张小翼",
-        "time": "13:00-13:40",
-        "location": "LT3-107"
       }
     ]
   }
