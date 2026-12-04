@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-04 09:41",
+  "updated_at": "2026-12-04 09:46",
   "school": {
-    "rate": 86.3,
-    "present": 63,
-    "total": 73,
+    "rate": 76.8,
+    "present": 73,
+    "total": 95,
     "late": 2,
-    "absent": 10,
+    "absent": 22,
     "leave": 6
   },
   "summary": {
@@ -49,6 +49,23 @@
       ]
     },
     {
+      "name": "物理CC(F26)",
+      "teacher": "曾靓",
+      "rate": 45.5,
+      "present_text": "10/22人次",
+      "present": 10,
+      "total": 22,
+      "absent": 12,
+      "late": 0,
+      "early": 0,
+      "leave": 0,
+      "status": "异常",
+      "time_spans": [
+        "08:20-09:00",
+        "09:10-09:50"
+      ]
+    },
+    {
       "name": "经济BY(F26)",
       "teacher": "王肇君",
       "rate": 85.0,
@@ -83,6 +100,108 @@
     }
   ],
   "absent_students": [
+    {
+      "name": "徐悦栋",
+      "class": "A22",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "物理CC(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "物理CC(F26)",
+          "time": "09:10-09:50"
+        }
+      ],
+      "updated_at": "2026-12-04T09:44:37"
+    },
+    {
+      "name": "吴迪",
+      "class": "A21",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "物理CC(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "物理CC(F26)",
+          "time": "09:10-09:50"
+        }
+      ],
+      "updated_at": "2026-12-04T09:44:37"
+    },
+    {
+      "name": "毛汝鑫",
+      "class": "A22",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "物理CC(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "物理CC(F26)",
+          "time": "09:10-09:50"
+        }
+      ],
+      "updated_at": "2026-12-04T09:44:37"
+    },
+    {
+      "name": "华晟皓",
+      "class": "A21",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "物理CC(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "物理CC(F26)",
+          "time": "09:10-09:50"
+        }
+      ],
+      "updated_at": "2026-12-04T09:44:37"
+    },
+    {
+      "name": "董轶尘",
+      "class": "A22",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "物理CC(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "物理CC(F26)",
+          "time": "09:10-09:50"
+        }
+      ],
+      "updated_at": "2026-12-04T09:44:37"
+    },
+    {
+      "name": "陈乐涵",
+      "class": "A21",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "物理CC(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "物理CC(F26)",
+          "time": "09:10-09:50"
+        }
+      ],
+      "updated_at": "2026-12-04T09:44:37"
+    },
     {
       "name": "周原",
       "class": "AS1",
@@ -216,26 +335,10 @@
     {
       "class": "十二年级 A21",
       "class_id": 366030,
-      "subject": "物理",
-      "teacher": "曾靓",
-      "time": "08:20-09:00",
-      "location": "LT3-206"
-    },
-    {
-      "class": "十二年级 A21",
-      "class_id": 366030,
       "subject": "经济学",
       "teacher": "孙鹏",
       "time": "08:20-09:00",
       "location": "LT3-208"
-    },
-    {
-      "class": "十二年级 A22",
-      "class_id": 366031,
-      "subject": "物理",
-      "teacher": "曾靓",
-      "time": "08:20-09:00",
-      "location": "LT3-206"
     },
     {
       "class": "十二年级 A22",
@@ -290,6 +393,26 @@
       "location": "LT3-209",
       "called_at": "2026-12-04T08:23:53",
       "delay_min": 4
+    },
+    {
+      "class": "十二年级 A21",
+      "class_id": 366030,
+      "subject": "物理",
+      "teacher": "曾靓",
+      "time": "08:20-09:00",
+      "location": "LT3-206",
+      "called_at": "2026-12-04T09:44:16",
+      "delay_min": 84
+    },
+    {
+      "class": "十二年级 A22",
+      "class_id": 366031,
+      "subject": "物理",
+      "teacher": "曾靓",
+      "time": "08:20-09:00",
+      "location": "LT3-206",
+      "called_at": "2026-12-04T09:44:16",
+      "delay_min": 84
     },
     {
       "class": "十一年级 AS1",
@@ -373,6 +496,7 @@
     }
   ],
   "teacher_last_call": {
+    "曾靓": "2026-12-04T09:44:37",
     "王肇君": "2026-12-04T09:10:02",
     "魏刘伟": "2026-12-04T09:09:57",
     "刘知言": "2026-12-04T08:23:53",
@@ -381,54 +505,54 @@
   "trend": [
     {
       "date": "11-28",
-      "attendance": 90.8,
+      "attendance": 81.3,
       "submit": 90.0
     },
     {
       "date": "11-29",
-      "attendance": 89.3,
+      "attendance": 79.8,
       "submit": 90.5
     },
     {
       "date": "11-30",
-      "attendance": 87.8,
+      "attendance": 78.3,
       "submit": 91.0
     },
     {
       "date": "12-01",
-      "attendance": 86.3,
+      "attendance": 76.8,
       "submit": 91.5
     },
     {
       "date": "12-02",
-      "attendance": 84.8,
+      "attendance": 75.3,
       "submit": 92.0
     },
     {
       "date": "12-03",
-      "attendance": 83.3,
+      "attendance": 73.8,
       "submit": 92.5
     },
     {
       "date": "12-04",
-      "attendance": 86.3,
-      "submit": 88.2
+      "attendance": 76.8,
+      "submit": 83.4
     }
   ],
   "lesson": {
-    "completion_rate": 52.6,
-    "called": 10,
+    "completion_rate": 63.2,
+    "called": 12,
     "total": 19,
-    "class_coverage": "4/4",
+    "class_coverage": "5/5",
     "teacher_count": 10,
     "uncovered_classes": [
-      "九年级 G11",
       "十年级 G21",
+      "十二年级 A22",
       "十二年级 A21",
-      "十年级 G23",
+      "九年级 G11",
       "九年级 G12",
       "十年级 G22",
-      "十二年级 A22"
+      "十年级 G23"
     ],
     "uncovered_teachers": [
       {
@@ -450,26 +574,10 @@
       {
         "class": "十二年级 A21",
         "class_id": 366030,
-        "subject": "物理",
-        "teacher": "曾靓",
-        "time": "08:20-09:00",
-        "location": "LT3-206"
-      },
-      {
-        "class": "十二年级 A21",
-        "class_id": 366030,
         "subject": "经济学",
         "teacher": "孙鹏",
         "time": "08:20-09:00",
         "location": "LT3-208"
-      },
-      {
-        "class": "十二年级 A22",
-        "class_id": 366031,
-        "subject": "物理",
-        "teacher": "曾靓",
-        "time": "08:20-09:00",
-        "location": "LT3-206"
       },
       {
         "class": "十二年级 A22",
