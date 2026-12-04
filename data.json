@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-04 12:11",
+  "updated_at": "2026-12-04 12:15",
   "school": {
-    "rate": 78.1,
-    "present": 185,
-    "total": 237,
+    "rate": 78.3,
+    "present": 188,
+    "total": 240,
     "late": 9,
     "absent": 52,
     "leave": 22
@@ -176,6 +176,22 @@
       "time_spans": [
         "08:20-09:00",
         "09:10-09:50"
+      ]
+    },
+    {
+      "name": "生物CA(F26)",
+      "teacher": "张璐菲",
+      "rate": 100.0,
+      "present_text": "3/3人次",
+      "present": 3,
+      "total": 3,
+      "absent": 0,
+      "late": 0,
+      "early": 0,
+      "leave": 0,
+      "status": "正常",
+      "time_spans": [
+        "10:50-11:30"
       ]
     },
     {
@@ -1073,28 +1089,12 @@
       "location": "LT3-209"
     },
     {
-      "class": "十二年级 A21",
-      "class_id": 366030,
-      "subject": "生物",
-      "teacher": "张璐菲",
-      "time": "10:50-11:30",
-      "location": "LT3-208"
-    },
-    {
       "class": "十二年级 A22",
       "class_id": 366031,
       "subject": "雅思词汇",
       "teacher": "贺珍谊",
       "time": "10:50-11:30",
       "location": "LT3-209"
-    },
-    {
-      "class": "十二年级 A22",
-      "class_id": 366031,
-      "subject": "生物",
-      "teacher": "张璐菲",
-      "time": "10:50-11:30",
-      "location": "LT3-208"
     },
     {
       "class": "十年级 G21",
@@ -1397,6 +1397,26 @@
     {
       "class": "十二年级 A21",
       "class_id": 366030,
+      "subject": "生物",
+      "teacher": "张璐菲",
+      "time": "10:50-11:30",
+      "location": "LT3-208",
+      "called_at": "2026-12-04T12:12:36",
+      "delay_min": 83
+    },
+    {
+      "class": "十二年级 A22",
+      "class_id": 366031,
+      "subject": "生物",
+      "teacher": "张璐菲",
+      "time": "10:50-11:30",
+      "location": "LT3-208",
+      "called_at": "2026-12-04T12:12:36",
+      "delay_min": 83
+    },
+    {
+      "class": "十二年级 A21",
+      "class_id": 366030,
       "subject": "物理",
       "teacher": "曾靓",
       "time": "10:50-11:30",
@@ -1466,12 +1486,12 @@
     }
   ],
   "teacher_last_call": {
+    "张璐菲": "2026-12-04T12:12:36",
     "曾靓": "2026-12-04T11:54:06",
     "钱嘉音": "2026-12-04T11:13:09",
     "郝畅": "2026-12-04T10:54:17",
     "沈译宇": "2026-12-04T10:53:11",
     "王肇君": "2026-12-04T10:51:25",
-    "张璐菲": "2026-12-04T10:50:40",
     "刘知言": "2026-12-04T10:50:26",
     "杨燕霖": "2026-12-04T10:30:11",
     "余震": "2026-12-04T09:59:25",
@@ -1481,58 +1501,58 @@
   "trend": [
     {
       "date": "11-28",
-      "attendance": 82.6,
+      "attendance": 82.8,
       "submit": 90.0
     },
     {
       "date": "11-29",
-      "attendance": 81.1,
+      "attendance": 81.3,
       "submit": 90.5
     },
     {
       "date": "11-30",
-      "attendance": 79.6,
+      "attendance": 79.8,
       "submit": 91.0
     },
     {
       "date": "12-01",
-      "attendance": 78.1,
+      "attendance": 78.3,
       "submit": 91.5
     },
     {
       "date": "12-02",
-      "attendance": 76.6,
+      "attendance": 76.8,
       "submit": 92.0
     },
     {
       "date": "12-03",
-      "attendance": 75.1,
+      "attendance": 75.3,
       "submit": 92.5
     },
     {
       "date": "12-04",
-      "attendance": 78.1,
-      "submit": 84.0
+      "attendance": 78.3,
+      "submit": 84.2
     }
   ],
   "lesson": {
-    "completion_rate": 46.1,
-    "called": 35,
+    "completion_rate": 48.7,
+    "called": 37,
     "total": 76,
-    "class_coverage": "16/16",
+    "class_coverage": "17/17",
     "teacher_count": 21,
     "uncovered_classes": [
-      "十一年级 AS3",
-      "高数CR2(F26)",
-      "十一年级 AS2",
-      "九年级 G12",
-      "十一年级 AS1",
-      "十年级 G22",
-      "十二年级 A22",
-      "九年级 G11",
       "十二年级 A21",
-      "十年级 G21",
+      "十年级 G22",
+      "九年级 G11",
+      "十一年级 AS2",
+      "十一年级 AS3",
+      "九年级 G12",
+      "十二年级 A22",
+      "高数CR2(F26)",
       "十年级 G23",
+      "十年级 G21",
+      "十一年级 AS1",
       "化学BY(F26)"
     ],
     "uncovered_teachers": [
@@ -1825,28 +1845,12 @@
         "location": "LT3-209"
       },
       {
-        "class": "十二年级 A21",
-        "class_id": 366030,
-        "subject": "生物",
-        "teacher": "张璐菲",
-        "time": "10:50-11:30",
-        "location": "LT3-208"
-      },
-      {
         "class": "十二年级 A22",
         "class_id": 366031,
         "subject": "雅思词汇",
         "teacher": "贺珍谊",
         "time": "10:50-11:30",
         "location": "LT3-209"
-      },
-      {
-        "class": "十二年级 A22",
-        "class_id": 366031,
-        "subject": "生物",
-        "teacher": "张璐菲",
-        "time": "10:50-11:30",
-        "location": "LT3-208"
       },
       {
         "class": "十年级 G21",
