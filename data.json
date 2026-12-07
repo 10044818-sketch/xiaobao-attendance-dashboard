@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-07 14:37",
+  "updated_at": "2026-12-07 14:41",
   "school": {
-    "rate": 79.3,
-    "present": 322,
-    "total": 406,
+    "rate": 79.8,
+    "present": 348,
+    "total": 436,
     "late": 13,
-    "absent": 84,
-    "leave": 69
+    "absent": 88,
+    "leave": 73
   },
   "summary": {
     "pending_yesterday": 0,
@@ -266,6 +266,38 @@
       ]
     },
     {
+      "name": "雅思BR1S(F26)",
+      "teacher": "曹德娟",
+      "rate": 85.7,
+      "present_text": "12/14人次",
+      "present": 12,
+      "total": 14,
+      "absent": 2,
+      "late": 0,
+      "early": 0,
+      "leave": 2,
+      "status": "异常",
+      "time_spans": [
+        "09:10-09:50"
+      ]
+    },
+    {
+      "name": "雅思BR2(F26)",
+      "teacher": "曹德娟",
+      "rate": 87.5,
+      "present_text": "14/16人次",
+      "present": 14,
+      "total": 16,
+      "absent": 2,
+      "late": 0,
+      "early": 0,
+      "leave": 2,
+      "status": "异常",
+      "time_spans": [
+        "08:20-09:00"
+      ]
+    },
+    {
       "name": "雅思CR2(F26)",
       "teacher": "王偲儿",
       "rate": 42.5,
@@ -317,6 +349,106 @@
   ],
   "absent_students": [
     {
+      "name": "周原",
+      "class": "AS1",
+      "reason": "病假_【已通过】 2026/12/7 8:00:00 至 2026/12/11 15:30:00  孩子身体不舒服 ",
+      "type": "病假",
+      "courses": [
+        {
+          "course": "雅思BR1S(F26)",
+          "time": "09:10-09:50"
+        },
+        {
+          "course": "数学BQ1(F26)",
+          "time": "10:00-10:40"
+        },
+        {
+          "course": "数学BQ1(F26)",
+          "time": "10:50-11:30"
+        },
+        {
+          "course": "经济BY(F26)",
+          "time": "13:00-13:40"
+        },
+        {
+          "course": "经济BY(F26)",
+          "time": "13:50-14:30"
+        }
+      ],
+      "updated_at": "2026-12-07T14:41:01"
+    },
+    {
+      "name": "赵浩雯",
+      "class": "AS1",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "雅思BR1S(F26)",
+          "time": "09:10-09:50"
+        },
+        {
+          "course": "数学BQ1(F26)",
+          "time": "10:00-10:40"
+        },
+        {
+          "course": "数学BQ1(F26)",
+          "time": "10:50-11:30"
+        }
+      ],
+      "updated_at": "2026-12-07T14:41:01"
+    },
+    {
+      "name": "吴昊",
+      "class": "AS2",
+      "reason": "事假_【已通过】 2026/11/20 12:00:00 至 2027/1/5 17:00:00  有事 ",
+      "type": "事假",
+      "courses": [
+        {
+          "course": "雅思BR2(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "体育BR2(F26)",
+          "time": "09:10-09:50"
+        },
+        {
+          "course": "数学BQ1(F26)",
+          "time": "10:00-10:40"
+        },
+        {
+          "course": "数学BQ1(F26)",
+          "time": "10:50-11:30"
+        }
+      ],
+      "updated_at": "2026-12-07T14:40:34"
+    },
+    {
+      "name": "王锴杰",
+      "class": "AS2",
+      "reason": "事假_【已通过】 2026/12/7 8:00:00 至 2026/12/7 15:00:00  不舒服 ",
+      "type": "事假",
+      "courses": [
+        {
+          "course": "雅思BR2(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "体育BR2(F26)",
+          "time": "09:10-09:50"
+        },
+        {
+          "course": "物理BY(F26)",
+          "time": "13:00-13:40"
+        },
+        {
+          "course": "物理BY(F26)",
+          "time": "13:50-14:30"
+        }
+      ],
+      "updated_at": "2026-12-07T14:40:34"
+    },
+    {
       "name": "丁怡霏",
       "class": "AS3",
       "reason": "事假_【已通过】 2026-12-07 10:00:00 至 2026-12-07 17:00:00  请假",
@@ -336,31 +468,6 @@
         }
       ],
       "updated_at": "2026-12-07T14:04:55"
-    },
-    {
-      "name": "周原",
-      "class": "AS1",
-      "reason": "病假_【已通过】 2026/12/7 8:00:00 至 2026/12/11 15:30:00  孩子身体不舒服 ",
-      "type": "病假",
-      "courses": [
-        {
-          "course": "数学BQ1(F26)",
-          "time": "10:00-10:40"
-        },
-        {
-          "course": "数学BQ1(F26)",
-          "time": "10:50-11:30"
-        },
-        {
-          "course": "经济BY(F26)",
-          "time": "13:00-13:40"
-        },
-        {
-          "course": "经济BY(F26)",
-          "time": "13:50-14:30"
-        }
-      ],
-      "updated_at": "2026-12-07T13:56:34"
     },
     {
       "name": "杨阳",
@@ -522,44 +629,6 @@
       "updated_at": "2026-12-07T13:23:57"
     },
     {
-      "name": "赵浩雯",
-      "class": "AS1",
-      "reason": "当日缺课且无请假单",
-      "type": "旷课",
-      "courses": [
-        {
-          "course": "数学BQ1(F26)",
-          "time": "10:00-10:40"
-        },
-        {
-          "course": "数学BQ1(F26)",
-          "time": "10:50-11:30"
-        }
-      ],
-      "updated_at": "2026-12-07T13:13:37"
-    },
-    {
-      "name": "吴昊",
-      "class": "AS2",
-      "reason": "事假_【已通过】 2026/11/20 12:00:00 至 2027/1/5 17:00:00  有事 ",
-      "type": "事假",
-      "courses": [
-        {
-          "course": "体育BR2(F26)",
-          "time": "09:10-09:50"
-        },
-        {
-          "course": "数学BQ1(F26)",
-          "time": "10:00-10:40"
-        },
-        {
-          "course": "数学BQ1(F26)",
-          "time": "10:50-11:30"
-        }
-      ],
-      "updated_at": "2026-12-07T13:13:37"
-    },
-    {
       "name": "黄子怿",
       "class": "AS3",
       "reason": "病假_【已通过】 2026/12/1 8:00:00 至 2026/12/31 17:00:00  请假 ",
@@ -583,27 +652,6 @@
         }
       ],
       "updated_at": "2026-12-07T13:13:37"
-    },
-    {
-      "name": "王锴杰",
-      "class": "AS2",
-      "reason": "事假_【已通过】 2026/12/7 8:00:00 至 2026/12/7 15:00:00  不舒服 ",
-      "type": "事假",
-      "courses": [
-        {
-          "course": "体育BR2(F26)",
-          "time": "09:10-09:50"
-        },
-        {
-          "course": "物理BY(F26)",
-          "time": "13:00-13:40"
-        },
-        {
-          "course": "物理BY(F26)",
-          "time": "13:50-14:30"
-        }
-      ],
-      "updated_at": "2026-12-07T13:06:35"
     },
     {
       "name": "吴臻",
@@ -994,14 +1042,6 @@
       "location": "LT3-123"
     },
     {
-      "class": "十一年级 AS2",
-      "class_id": 442960,
-      "subject": "雅思英语",
-      "teacher": "曹德娟",
-      "time": "08:20-09:00",
-      "location": "LT3-121"
-    },
-    {
       "class": "十一年级 AS3",
       "class_id": 442961,
       "subject": "雅思英语",
@@ -1024,22 +1064,6 @@
       "teacher": "钱嘉音",
       "time": "09:10-09:50",
       "location": "LT3-114"
-    },
-    {
-      "class": "十一年级 AS1",
-      "class_id": 442959,
-      "subject": "雅思英语",
-      "teacher": "曹德娟",
-      "time": "09:10-09:50",
-      "location": "LT3-123"
-    },
-    {
-      "class": "十一年级 AS2",
-      "class_id": 442960,
-      "subject": "雅思英语",
-      "teacher": "曹德娟",
-      "time": "09:10-09:50",
-      "location": "LT3-123"
     },
     {
       "class": "十一年级 AS3",
@@ -1454,6 +1478,16 @@
       "delay_min": 281
     },
     {
+      "class": "十一年级 AS2",
+      "class_id": 442960,
+      "subject": "雅思英语",
+      "teacher": "曹德娟",
+      "time": "08:20-09:00",
+      "location": "LT3-121",
+      "called_at": "2026-12-07T14:40:34",
+      "delay_min": 381
+    },
+    {
       "class": "十二年级 A21",
       "class_id": 366030,
       "subject": "雅思英语",
@@ -1512,6 +1546,26 @@
       "location": "LT3-107",
       "called_at": "2026-12-07T13:01:17",
       "delay_min": 231
+    },
+    {
+      "class": "十一年级 AS1",
+      "class_id": 442959,
+      "subject": "雅思英语",
+      "teacher": "曹德娟",
+      "time": "09:10-09:50",
+      "location": "LT3-123",
+      "called_at": "2026-12-07T14:41:01",
+      "delay_min": 331
+    },
+    {
+      "class": "十一年级 AS2",
+      "class_id": 442960,
+      "subject": "雅思英语",
+      "teacher": "曹德娟",
+      "time": "09:10-09:50",
+      "location": "LT3-123",
+      "called_at": "2026-12-07T14:41:01",
+      "delay_min": 331
     },
     {
       "class": "十一年级 AS2",
@@ -2005,6 +2059,7 @@
     }
   ],
   "teacher_last_call": {
+    "曹德娟": "2026-12-07T14:41:01",
     "王肇君": "2026-12-07T13:56:34",
     "职梦凡": "2026-12-07T13:44:00",
     "张小翼": "2026-12-07T13:23:57",
@@ -2022,59 +2077,59 @@
   "trend": [
     {
       "date": "12-01",
-      "attendance": 83.8,
+      "attendance": 84.3,
       "submit": 90.0
     },
     {
       "date": "12-02",
-      "attendance": 82.3,
+      "attendance": 82.8,
       "submit": 90.5
     },
     {
       "date": "12-03",
-      "attendance": 80.8,
+      "attendance": 81.3,
       "submit": 91.0
     },
     {
       "date": "12-04",
-      "attendance": 79.3,
+      "attendance": 79.8,
       "submit": 91.5
     },
     {
       "date": "12-05",
-      "attendance": 77.8,
+      "attendance": 78.3,
       "submit": 92.0
     },
     {
       "date": "12-06",
-      "attendance": 76.3,
+      "attendance": 76.8,
       "submit": 92.5
     },
     {
       "date": "12-07",
-      "attendance": 79.3,
-      "submit": 84.7
+      "attendance": 79.8,
+      "submit": 84.9
     }
   ],
   "lesson": {
-    "completion_rate": 46.8,
-    "called": 52,
+    "completion_rate": 49.5,
+    "called": 55,
     "total": 111,
-    "class_coverage": "18/18",
+    "class_coverage": "20/20",
     "teacher_count": 24,
     "uncovered_classes": [
-      "十一年级 AS1",
-      "十年级 G22",
-      "十二年级 A22",
-      "十一年级 AS3",
-      "化学BY(F26)",
-      "九年级 G12",
-      "十年级 G21",
-      "九年级 G11",
       "十年级 G23",
       "高数CR2(F26)",
+      "九年级 G12",
+      "十一年级 AS3",
+      "九年级 G11",
+      "十年级 G22",
+      "化学BY(F26)",
+      "十一年级 AS2",
       "十二年级 A21",
-      "十一年级 AS2"
+      "十年级 G21",
+      "十二年级 A22",
+      "十一年级 AS1"
     ],
     "uncovered_teachers": [
       {
@@ -2102,14 +2157,6 @@
         "location": "LT3-123"
       },
       {
-        "class": "十一年级 AS2",
-        "class_id": 442960,
-        "subject": "雅思英语",
-        "teacher": "曹德娟",
-        "time": "08:20-09:00",
-        "location": "LT3-121"
-      },
-      {
         "class": "十一年级 AS3",
         "class_id": 442961,
         "subject": "雅思英语",
@@ -2132,22 +2179,6 @@
         "teacher": "钱嘉音",
         "time": "09:10-09:50",
         "location": "LT3-114"
-      },
-      {
-        "class": "十一年级 AS1",
-        "class_id": 442959,
-        "subject": "雅思英语",
-        "teacher": "曹德娟",
-        "time": "09:10-09:50",
-        "location": "LT3-123"
-      },
-      {
-        "class": "十一年级 AS2",
-        "class_id": 442960,
-        "subject": "雅思英语",
-        "teacher": "曹德娟",
-        "time": "09:10-09:50",
-        "location": "LT3-123"
       },
       {
         "class": "十一年级 AS3",
