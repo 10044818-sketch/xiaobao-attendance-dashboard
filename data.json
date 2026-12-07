@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-07 16:11",
+  "updated_at": "2026-12-07 16:16",
   "school": {
-    "rate": 80.9,
-    "present": 516,
-    "total": 638,
+    "rate": 81.2,
+    "present": 534,
+    "total": 658,
     "late": 15,
-    "absent": 122,
-    "leave": 90
+    "absent": 124,
+    "leave": 91
   },
   "summary": {
     "pending_yesterday": 0,
@@ -45,6 +45,22 @@
       "status": "异常",
       "time_spans": [
         "09:10-09:50"
+      ]
+    },
+    {
+      "name": "化学9A(F26)",
+      "teacher": "张璐菲",
+      "rate": 88.2,
+      "present_text": "15/17人次",
+      "present": 15,
+      "total": 17,
+      "absent": 2,
+      "late": 0,
+      "early": 0,
+      "leave": 1,
+      "status": "异常",
+      "time_spans": [
+        "14:40-15:20"
       ]
     },
     {
@@ -246,6 +262,22 @@
       "time_spans": [
         "13:00-13:40",
         "13:50-14:30"
+      ]
+    },
+    {
+      "name": "生物CA(F26)",
+      "teacher": "张璐菲",
+      "rate": 100.0,
+      "present_text": "3/3人次",
+      "present": 3,
+      "total": 3,
+      "absent": 0,
+      "late": 0,
+      "early": 0,
+      "leave": 0,
+      "status": "正常",
+      "time_spans": [
+        "15:30-16:10"
       ]
     },
     {
@@ -531,6 +563,76 @@
     }
   ],
   "absent_students": [
+    {
+      "name": "余天泽",
+      "class": "G12",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "物理9A(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "物理9A(F26)",
+          "time": "09:10-09:50"
+        },
+        {
+          "course": "音乐9A(F26)",
+          "time": "10:00-10:40"
+        },
+        {
+          "course": "经济9A(F26)",
+          "time": "10:50-11:30"
+        },
+        {
+          "course": "艺术9A(F26)",
+          "time": "13:00-13:40"
+        },
+        {
+          "course": "艺术9A(F26)",
+          "time": "13:50-14:30"
+        },
+        {
+          "course": "化学9A(F26)",
+          "time": "14:40-15:20"
+        }
+      ],
+      "updated_at": "2026-12-07T16:12:10"
+    },
+    {
+      "name": "翁瑾萱",
+      "class": "G12",
+      "reason": "事假_【已通过】 2026/12/7 8:00:00 至 2026/12/11 17:00:00  身体不适，请假 ",
+      "type": "事假",
+      "courses": [
+        {
+          "course": "物理9A(F26)",
+          "time": "09:10-09:50"
+        },
+        {
+          "course": "音乐9A(F26)",
+          "time": "10:00-10:40"
+        },
+        {
+          "course": "经济9A(F26)",
+          "time": "10:50-11:30"
+        },
+        {
+          "course": "艺术9A(F26)",
+          "time": "13:00-13:40"
+        },
+        {
+          "course": "艺术9A(F26)",
+          "time": "13:50-14:30"
+        },
+        {
+          "course": "化学9A(F26)",
+          "time": "14:40-15:20"
+        }
+      ],
+      "updated_at": "2026-12-07T16:12:10"
+    },
     {
       "name": "吴昊",
       "class": "AS2",
@@ -1070,68 +1172,6 @@
         }
       ],
       "updated_at": "2026-12-07T13:56:34"
-    },
-    {
-      "name": "余天泽",
-      "class": "G12",
-      "reason": "当日缺课且无请假单",
-      "type": "旷课",
-      "courses": [
-        {
-          "course": "物理9A(F26)",
-          "time": "08:20-09:00"
-        },
-        {
-          "course": "物理9A(F26)",
-          "time": "09:10-09:50"
-        },
-        {
-          "course": "音乐9A(F26)",
-          "time": "10:00-10:40"
-        },
-        {
-          "course": "经济9A(F26)",
-          "time": "10:50-11:30"
-        },
-        {
-          "course": "艺术9A(F26)",
-          "time": "13:00-13:40"
-        },
-        {
-          "course": "艺术9A(F26)",
-          "time": "13:50-14:30"
-        }
-      ],
-      "updated_at": "2026-12-07T13:50:29"
-    },
-    {
-      "name": "翁瑾萱",
-      "class": "G12",
-      "reason": "事假_【已通过】 2026/12/7 8:00:00 至 2026/12/11 17:00:00  身体不适，请假 ",
-      "type": "事假",
-      "courses": [
-        {
-          "course": "物理9A(F26)",
-          "time": "09:10-09:50"
-        },
-        {
-          "course": "音乐9A(F26)",
-          "time": "10:00-10:40"
-        },
-        {
-          "course": "经济9A(F26)",
-          "time": "10:50-11:30"
-        },
-        {
-          "course": "艺术9A(F26)",
-          "time": "13:00-13:40"
-        },
-        {
-          "course": "艺术9A(F26)",
-          "time": "13:50-14:30"
-        }
-      ],
-      "updated_at": "2026-12-07T13:50:29"
     },
     {
       "name": "金懿帆",
@@ -1799,30 +1839,6 @@
       "location": "LT3-109"
     },
     {
-      "class": "九年级 G11",
-      "class_id": 487607,
-      "subject": "化学",
-      "teacher": "张璐菲",
-      "time": "14:40-15:20",
-      "location": "LT3-108"
-    },
-    {
-      "class": "九年级 G12",
-      "class_id": 521410,
-      "subject": "化学",
-      "teacher": "张璐菲",
-      "time": "14:40-15:20",
-      "location": "LT3-108"
-    },
-    {
-      "class": "化学9A(F26)",
-      "class_id": 526214,
-      "subject": "化学",
-      "teacher": "张璐菲",
-      "time": "14:40-15:20",
-      "location": "LT3-108"
-    },
-    {
       "class": "十一年级 AS1",
       "class_id": 442959,
       "subject": "艺术与设计",
@@ -1917,22 +1933,6 @@
       "teacher": "王丽媛、朱嘉怡",
       "time": "15:30-16:10",
       "location": "LT3-212"
-    },
-    {
-      "class": "十二年级 A21",
-      "class_id": 366030,
-      "subject": "生物",
-      "teacher": "张璐菲",
-      "time": "15:30-16:10",
-      "location": "LT3-208"
-    },
-    {
-      "class": "十二年级 A22",
-      "class_id": 366031,
-      "subject": "生物",
-      "teacher": "张璐菲",
-      "time": "15:30-16:10",
-      "location": "LT3-208"
     },
     {
       "class": "十年级 G21",
@@ -2611,6 +2611,36 @@
       "delay_min": 8
     },
     {
+      "class": "九年级 G11",
+      "class_id": 487607,
+      "subject": "化学",
+      "teacher": "张璐菲",
+      "time": "14:40-15:20",
+      "location": "LT3-108",
+      "called_at": "2026-12-07T16:12:10",
+      "delay_min": 92
+    },
+    {
+      "class": "九年级 G12",
+      "class_id": 521410,
+      "subject": "化学",
+      "teacher": "张璐菲",
+      "time": "14:40-15:20",
+      "location": "LT3-108",
+      "called_at": "2026-12-07T16:12:10",
+      "delay_min": 92
+    },
+    {
+      "class": "化学9A(F26)",
+      "class_id": 526214,
+      "subject": "化学",
+      "teacher": "张璐菲",
+      "time": "14:40-15:20",
+      "location": "LT3-108",
+      "called_at": "2026-12-07T16:12:10",
+      "delay_min": 92
+    },
+    {
       "class": "十二年级 A21",
       "class_id": 366030,
       "subject": "雅思写作口语",
@@ -2759,6 +2789,26 @@
       "location": "LT3-219",
       "called_at": "2026-12-07T15:30:13",
       "delay_min": 0
+    },
+    {
+      "class": "十二年级 A21",
+      "class_id": 366030,
+      "subject": "生物",
+      "teacher": "张璐菲",
+      "time": "15:30-16:10",
+      "location": "LT3-208",
+      "called_at": "2026-12-07T16:12:13",
+      "delay_min": 42
+    },
+    {
+      "class": "十二年级 A22",
+      "class_id": 366031,
+      "subject": "生物",
+      "teacher": "张璐菲",
+      "time": "15:30-16:10",
+      "location": "LT3-208",
+      "called_at": "2026-12-07T16:12:13",
+      "delay_min": 42
     },
     {
       "class": "十二年级 A21",
@@ -2922,6 +2972,7 @@
     }
   ],
   "teacher_last_call": {
+    "张璐菲": "2026-12-07T16:12:13",
     "郝畅": "2026-12-07T16:04:02",
     "曹德娟": "2026-12-07T16:03:10",
     "曾靓": "2026-12-07T15:46:35",
@@ -2943,60 +2994,59 @@
   "trend": [
     {
       "date": "12-01",
-      "attendance": 85.4,
+      "attendance": 85.7,
       "submit": 90.0
     },
     {
       "date": "12-02",
-      "attendance": 83.9,
+      "attendance": 84.2,
       "submit": 90.5
     },
     {
       "date": "12-03",
-      "attendance": 82.4,
+      "attendance": 82.7,
       "submit": 91.0
     },
     {
       "date": "12-04",
-      "attendance": 80.9,
+      "attendance": 81.2,
       "submit": 91.5
     },
     {
       "date": "12-05",
-      "attendance": 79.4,
+      "attendance": 79.7,
       "submit": 92.0
     },
     {
       "date": "12-06",
-      "attendance": 77.9,
+      "attendance": 78.2,
       "submit": 92.5
     },
     {
       "date": "12-07",
-      "attendance": 80.9,
-      "submit": 85.5
+      "attendance": 81.2,
+      "submit": 85.6
     }
   ],
   "lesson": {
-    "completion_rate": 54.8,
-    "called": 86,
+    "completion_rate": 58.0,
+    "called": 91,
     "total": 157,
-    "class_coverage": "31/31",
+    "class_coverage": "33/33",
     "teacher_count": 28,
     "uncovered_classes": [
-      "十二年级 A22",
-      "十二年级 A21",
-      "十年级 G23",
-      "九年级 G11",
-      "九年级 G12",
-      "十一年级 AS1",
       "高数CR2(F26)",
-      "十一年级 AS3",
-      "十一年级 AS2",
+      "九年级 G12",
+      "十年级 G21",
+      "九年级 G11",
+      "十二年级 A21",
+      "十二年级 A22",
       "十年级 G22",
-      "化学9A(F26)",
       "化学BY(F26)",
-      "十年级 G21"
+      "十一年级 AS1",
+      "十年级 G23",
+      "十一年级 AS2",
+      "十一年级 AS3"
     ],
     "uncovered_teachers": [
       {
@@ -3408,30 +3458,6 @@
         "location": "LT3-109"
       },
       {
-        "class": "九年级 G11",
-        "class_id": 487607,
-        "subject": "化学",
-        "teacher": "张璐菲",
-        "time": "14:40-15:20",
-        "location": "LT3-108"
-      },
-      {
-        "class": "九年级 G12",
-        "class_id": 521410,
-        "subject": "化学",
-        "teacher": "张璐菲",
-        "time": "14:40-15:20",
-        "location": "LT3-108"
-      },
-      {
-        "class": "化学9A(F26)",
-        "class_id": 526214,
-        "subject": "化学",
-        "teacher": "张璐菲",
-        "time": "14:40-15:20",
-        "location": "LT3-108"
-      },
-      {
         "class": "十一年级 AS1",
         "class_id": 442959,
         "subject": "艺术与设计",
@@ -3526,22 +3552,6 @@
         "teacher": "王丽媛、朱嘉怡",
         "time": "15:30-16:10",
         "location": "LT3-212"
-      },
-      {
-        "class": "十二年级 A21",
-        "class_id": 366030,
-        "subject": "生物",
-        "teacher": "张璐菲",
-        "time": "15:30-16:10",
-        "location": "LT3-208"
-      },
-      {
-        "class": "十二年级 A22",
-        "class_id": 366031,
-        "subject": "生物",
-        "teacher": "张璐菲",
-        "time": "15:30-16:10",
-        "location": "LT3-208"
       },
       {
         "class": "十年级 G21",
