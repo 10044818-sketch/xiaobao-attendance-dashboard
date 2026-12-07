@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-07 13:50",
+  "updated_at": "2026-12-07 13:56",
   "school": {
-    "rate": 79.8,
-    "present": 324,
+    "rate": 79.3,
+    "present": 322,
     "total": 406,
-    "late": 15,
-    "absent": 82,
+    "late": 13,
+    "absent": 84,
     "leave": 66
   },
   "summary": {
     "pending_yesterday": 0,
-    "class_attention": 3,
+    "class_attention": 2,
     "dorm_attention": 0,
     "invalid_leave": 0
   },
@@ -184,15 +184,15 @@
     {
       "name": "经济BY(F26)",
       "teacher": "王肇君",
-      "rate": 90.0,
-      "present_text": "18/20人次",
-      "present": 18,
+      "rate": 80.0,
+      "present_text": "16/20人次",
+      "present": 16,
       "total": 20,
-      "absent": 2,
-      "late": 6,
+      "absent": 4,
+      "late": 4,
       "early": 0,
       "leave": 2,
-      "status": "关注",
+      "status": "异常",
       "time_spans": [
         "13:00-13:40",
         "13:50-14:30"
@@ -317,6 +317,57 @@
   ],
   "absent_students": [
     {
+      "name": "周原",
+      "class": "AS1",
+      "reason": "病假_【已通过】 2026/12/7 8:00:00 至 2026/12/11 15:30:00  孩子身体不舒服 ",
+      "type": "病假",
+      "courses": [
+        {
+          "course": "数学BQ1(F26)",
+          "time": "10:00-10:40"
+        },
+        {
+          "course": "数学BQ1(F26)",
+          "time": "10:50-11:30"
+        },
+        {
+          "course": "经济BY(F26)",
+          "time": "13:00-13:40"
+        },
+        {
+          "course": "经济BY(F26)",
+          "time": "13:50-14:30"
+        }
+      ],
+      "updated_at": "2026-12-07T13:56:34"
+    },
+    {
+      "name": "杨阳",
+      "class": "AS1",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "经济BY(F26)",
+          "time": "13:50-14:30"
+        }
+      ],
+      "updated_at": "2026-12-07T13:56:34"
+    },
+    {
+      "name": "沈奕乐",
+      "class": "AS1",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "经济BY(F26)",
+          "time": "13:50-14:30"
+        }
+      ],
+      "updated_at": "2026-12-07T13:56:34"
+    },
+    {
       "name": "余天泽",
       "class": "G12",
       "reason": "当日缺课且无请假单",
@@ -377,31 +428,6 @@
         }
       ],
       "updated_at": "2026-12-07T13:50:29"
-    },
-    {
-      "name": "周原",
-      "class": "AS1",
-      "reason": "病假_【已通过】 2026/12/7 8:00:00 至 2026/12/11 15:30:00  孩子身体不舒服 ",
-      "type": "病假",
-      "courses": [
-        {
-          "course": "数学BQ1(F26)",
-          "time": "10:00-10:40"
-        },
-        {
-          "course": "数学BQ1(F26)",
-          "time": "10:50-11:30"
-        },
-        {
-          "course": "经济BY(F26)",
-          "time": "13:00-13:40"
-        },
-        {
-          "course": "经济BY(F26)",
-          "time": "13:50-14:30"
-        }
-      ],
-      "updated_at": "2026-12-07T13:50:02"
     },
     {
       "name": "金懿帆",
@@ -1793,7 +1819,7 @@
     }
   ],
   "teacher_last_call": {
-    "王肇君": "2026-12-07T13:50:02",
+    "王肇君": "2026-12-07T13:56:34",
     "职梦凡": "2026-12-07T13:44:00",
     "张小翼": "2026-12-07T13:23:57",
     "杨燕霖": "2026-12-07T13:13:37",
@@ -1810,38 +1836,38 @@
   "trend": [
     {
       "date": "12-01",
-      "attendance": 84.3,
+      "attendance": 83.8,
       "submit": 90.0
     },
     {
       "date": "12-02",
-      "attendance": 82.8,
+      "attendance": 82.3,
       "submit": 90.5
     },
     {
       "date": "12-03",
-      "attendance": 81.3,
+      "attendance": 80.8,
       "submit": 91.0
     },
     {
       "date": "12-04",
-      "attendance": 79.8,
+      "attendance": 79.3,
       "submit": 91.5
     },
     {
       "date": "12-05",
-      "attendance": 78.3,
+      "attendance": 77.8,
       "submit": 92.0
     },
     {
       "date": "12-06",
-      "attendance": 76.8,
+      "attendance": 76.3,
       "submit": 92.5
     },
     {
       "date": "12-07",
-      "attendance": 79.8,
-      "submit": 84.9
+      "attendance": 79.3,
+      "submit": 84.7
     }
   ],
   "lesson": {
@@ -1851,17 +1877,17 @@
     "class_coverage": "18/18",
     "teacher_count": 24,
     "uncovered_classes": [
+      "十二年级 A22",
+      "十年级 G21",
+      "九年级 G11",
       "十一年级 AS3",
       "十年级 G22",
       "九年级 G12",
-      "十二年级 A22",
-      "十一年级 AS2",
-      "高数CR2(F26)",
-      "十二年级 A21",
-      "九年级 G11",
-      "十年级 G21",
       "十一年级 AS1",
-      "十年级 G23"
+      "高数CR2(F26)",
+      "十年级 G23",
+      "十一年级 AS2",
+      "十二年级 A21"
     ],
     "uncovered_teachers": [
       {
