@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-07 12:35",
+  "updated_at": "2026-12-07 12:42",
   "school": {
-    "rate": 74.3,
-    "present": 153,
-    "total": 206,
+    "rate": 75.8,
+    "present": 169,
+    "total": 223,
     "late": 7,
-    "absent": 53,
+    "absent": 54,
     "leave": 43
   },
   "summary": {
     "pending_yesterday": 0,
-    "class_attention": 1,
+    "class_attention": 2,
     "dorm_attention": 0,
     "invalid_leave": 0
   },
@@ -50,11 +50,11 @@
     {
       "name": "物理9A(F26)",
       "teacher": "职梦凡",
-      "rate": 79.4,
-      "present_text": "27/34人次",
-      "present": 27,
-      "total": 34,
-      "absent": 7,
+      "rate": 83.7,
+      "present_text": "41/49人次",
+      "present": 41,
+      "total": 49,
+      "absent": 8,
       "late": 0,
       "early": 0,
       "leave": 3,
@@ -151,15 +151,15 @@
     {
       "name": "雅思听力阅读C0(F26)",
       "teacher": "瞿芬",
-      "rate": 87.5,
-      "present_text": "7/8人次",
-      "present": 7,
-      "total": 8,
+      "rate": 90.0,
+      "present_text": "9/10人次",
+      "present": 9,
+      "total": 10,
       "absent": 1,
       "late": 0,
       "early": 0,
       "leave": 1,
-      "status": "异常",
+      "status": "关注",
       "time_spans": [
         "10:50-11:30"
       ]
@@ -1311,38 +1311,38 @@
   "trend": [
     {
       "date": "12-01",
-      "attendance": 78.8,
+      "attendance": 80.3,
       "submit": 90.0
     },
     {
       "date": "12-02",
-      "attendance": 77.3,
+      "attendance": 78.8,
       "submit": 90.5
     },
     {
       "date": "12-03",
-      "attendance": 75.8,
+      "attendance": 77.3,
       "submit": 91.0
     },
     {
       "date": "12-04",
-      "attendance": 74.3,
+      "attendance": 75.8,
       "submit": 91.5
     },
     {
       "date": "12-05",
-      "attendance": 72.8,
+      "attendance": 74.3,
       "submit": 92.0
     },
     {
       "date": "12-06",
-      "attendance": 71.3,
+      "attendance": 72.8,
       "submit": 92.5
     },
     {
       "date": "12-07",
-      "attendance": 74.3,
-      "submit": 82.2
+      "attendance": 75.8,
+      "submit": 82.9
     }
   ],
   "lesson": {
@@ -1352,17 +1352,17 @@
     "class_coverage": "10/10",
     "teacher_count": 18,
     "uncovered_classes": [
-      "十年级 G21",
       "十一年级 AS3",
-      "十一年级 AS1",
-      "九年级 G11",
-      "九年级 G12",
-      "十二年级 A21",
-      "十一年级 AS2",
       "十年级 G22",
       "高数CR2(F26)",
-      "十年级 G23",
-      "十二年级 A22"
+      "十年级 G21",
+      "九年级 G11",
+      "十二年级 A21",
+      "九年级 G12",
+      "十一年级 AS1",
+      "十二年级 A22",
+      "十一年级 AS2",
+      "十年级 G23"
     ],
     "uncovered_teachers": [
       {
