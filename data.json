@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 16:56",
+  "updated_at": "2026-12-07 17:01",
   "school": {
     "rate": 81.2,
     "present": 534,
@@ -1957,6 +1957,54 @@
       "teacher": "李昊骏",
       "time": "15:30-16:10",
       "location": "LT3-107"
+    },
+    {
+      "class": "化学BY(F26)",
+      "class_id": 520900,
+      "subject": "化学B",
+      "teacher": "",
+      "time": "16:20-17:00",
+      "location": ""
+    },
+    {
+      "class": "化学BZ(F26)",
+      "class_id": 520906,
+      "subject": "化学B",
+      "teacher": "",
+      "time": "16:20-17:00",
+      "location": ""
+    },
+    {
+      "class": "十一年级 AS1",
+      "class_id": 442959,
+      "subject": "化学B",
+      "teacher": "",
+      "time": "16:20-17:00",
+      "location": ""
+    },
+    {
+      "class": "十一年级 AS2",
+      "class_id": 442960,
+      "subject": "化学B",
+      "teacher": "",
+      "time": "16:20-17:00",
+      "location": ""
+    },
+    {
+      "class": "十一年级 AS3",
+      "class_id": 442961,
+      "subject": "化学B",
+      "teacher": "",
+      "time": "16:20-17:00",
+      "location": ""
+    },
+    {
+      "class": "十二年级 A22",
+      "class_id": 366031,
+      "subject": "化学B",
+      "teacher": "",
+      "time": "16:20-17:00",
+      "location": ""
     }
   ],
   "called_roll_call": [
@@ -3029,24 +3077,25 @@
     }
   ],
   "lesson": {
-    "completion_rate": 58.0,
+    "completion_rate": 55.8,
     "called": 91,
-    "total": 157,
+    "total": 163,
     "class_coverage": "33/33",
     "teacher_count": 28,
     "uncovered_classes": [
-      "高数CR2(F26)",
-      "十一年级 AS1",
-      "化学BY(F26)",
-      "十二年级 A22",
-      "十年级 G23",
-      "九年级 G12",
-      "十年级 G21",
       "十二年级 A21",
-      "九年级 G11",
-      "十一年级 AS3",
+      "十一年级 AS1",
+      "十年级 G23",
       "十年级 G22",
-      "十一年级 AS2"
+      "十二年级 A22",
+      "十一年级 AS3",
+      "高数CR2(F26)",
+      "九年级 G12",
+      "化学BY(F26)",
+      "十一年级 AS2",
+      "十年级 G21",
+      "九年级 G11",
+      "化学BZ(F26)"
     ],
     "uncovered_teachers": [
       {
@@ -3576,6 +3625,54 @@
         "teacher": "李昊骏",
         "time": "15:30-16:10",
         "location": "LT3-107"
+      },
+      {
+        "class": "化学BY(F26)",
+        "class_id": 520900,
+        "subject": "化学B",
+        "teacher": "",
+        "time": "16:20-17:00",
+        "location": ""
+      },
+      {
+        "class": "化学BZ(F26)",
+        "class_id": 520906,
+        "subject": "化学B",
+        "teacher": "",
+        "time": "16:20-17:00",
+        "location": ""
+      },
+      {
+        "class": "十一年级 AS1",
+        "class_id": 442959,
+        "subject": "化学B",
+        "teacher": "",
+        "time": "16:20-17:00",
+        "location": ""
+      },
+      {
+        "class": "十一年级 AS2",
+        "class_id": 442960,
+        "subject": "化学B",
+        "teacher": "",
+        "time": "16:20-17:00",
+        "location": ""
+      },
+      {
+        "class": "十一年级 AS3",
+        "class_id": 442961,
+        "subject": "化学B",
+        "teacher": "",
+        "time": "16:20-17:00",
+        "location": ""
+      },
+      {
+        "class": "十二年级 A22",
+        "class_id": 366031,
+        "subject": "化学B",
+        "teacher": "",
+        "time": "16:20-17:00",
+        "location": ""
       }
     ]
   }
