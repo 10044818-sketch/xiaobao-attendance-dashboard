@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-07 09:05",
+  "updated_at": "2026-12-07 09:10",
   "school": {
-    "rate": 62.2,
-    "present": 28,
-    "total": 45,
+    "rate": 74.6,
+    "present": 50,
+    "total": 67,
     "late": 1,
     "absent": 17,
     "leave": 15
@@ -29,6 +29,23 @@
       "status": "异常",
       "time_spans": [
         "08:20-09:00"
+      ]
+    },
+    {
+      "name": "经济AX(F26)",
+      "teacher": "王肇君",
+      "rate": 100.0,
+      "present_text": "22/22人次",
+      "present": 22,
+      "total": 22,
+      "absent": 0,
+      "late": 0,
+      "early": 0,
+      "leave": 0,
+      "status": "正常",
+      "time_spans": [
+        "08:20-09:00",
+        "09:10-09:50"
       ]
     },
     {
@@ -337,14 +354,6 @@
       "location": "LT3-111"
     },
     {
-      "class": "十年级 G22",
-      "class_id": 521637,
-      "subject": "经济学",
-      "teacher": "王肇君",
-      "time": "08:20-09:00",
-      "location": "LT3-109"
-    },
-    {
       "class": "十年级 G23",
       "class_id": 521638,
       "subject": "数学",
@@ -375,6 +384,16 @@
       "delay_min": 41
     },
     {
+      "class": "十年级 G22",
+      "class_id": 521637,
+      "subject": "经济学",
+      "teacher": "王肇君",
+      "time": "08:20-09:00",
+      "location": "LT3-109",
+      "called_at": "2026-12-07T09:08:50",
+      "delay_min": 49
+    },
+    {
       "class": "九年级 G11",
       "class_id": 487607,
       "subject": "物理",
@@ -396,6 +415,7 @@
     }
   ],
   "teacher_last_call": {
+    "王肇君": "2026-12-07T09:09:05",
     "王偲儿": "2026-12-07T09:00:43",
     "职梦凡": "2026-12-07T08:59:17",
     "瞿芬": "2026-12-07T08:05:32"
@@ -403,53 +423,52 @@
   "trend": [
     {
       "date": "12-01",
-      "attendance": 66.7,
+      "attendance": 79.1,
       "submit": 90.0
     },
     {
       "date": "12-02",
-      "attendance": 65.2,
+      "attendance": 77.6,
       "submit": 90.5
     },
     {
       "date": "12-03",
-      "attendance": 63.7,
+      "attendance": 76.1,
       "submit": 91.0
     },
     {
       "date": "12-04",
-      "attendance": 62.2,
+      "attendance": 74.6,
       "submit": 91.5
     },
     {
       "date": "12-05",
-      "attendance": 60.7,
+      "attendance": 73.1,
       "submit": 92.0
     },
     {
       "date": "12-06",
-      "attendance": 59.2,
+      "attendance": 71.6,
       "submit": 92.5
     },
     {
       "date": "12-07",
-      "attendance": 62.2,
-      "submit": 76.1
+      "attendance": 74.6,
+      "submit": 82.3
     }
   ],
   "lesson": {
-    "completion_rate": 33.3,
-    "called": 4,
+    "completion_rate": 41.7,
+    "called": 5,
     "total": 12,
-    "class_coverage": "3/3",
+    "class_coverage": "4/4",
     "teacher_count": 8,
     "uncovered_classes": [
       "十年级 G23",
+      "十一年级 AS3",
       "十一年级 AS1",
-      "十一年级 AS2",
       "十年级 G21",
-      "十年级 G22",
-      "十一年级 AS3"
+      "十一年级 AS2"
     ],
     "uncovered_teachers": [
       {
@@ -499,14 +518,6 @@
         "teacher": "孙鹏",
         "time": "08:20-09:00",
         "location": "LT3-111"
-      },
-      {
-        "class": "十年级 G22",
-        "class_id": 521637,
-        "subject": "经济学",
-        "teacher": "王肇君",
-        "time": "08:20-09:00",
-        "location": "LT3-109"
       },
       {
         "class": "十年级 G23",
