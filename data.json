@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-08 09:20",
+  "updated_at": "2026-12-08 09:25",
   "school": {
-    "rate": 79.0,
-    "present": 83,
-    "total": 105,
+    "rate": 82.1,
+    "present": 101,
+    "total": 123,
     "late": 6,
     "absent": 22,
     "leave": 8
@@ -159,6 +159,38 @@
       "status": "异常",
       "time_spans": [
         "09:10-09:50"
+      ]
+    },
+    {
+      "name": "英语听力阅读AQ3(F26)",
+      "teacher": "王伊",
+      "rate": 100.0,
+      "present_text": "10/10人次",
+      "present": 10,
+      "total": 10,
+      "absent": 0,
+      "late": 0,
+      "early": 0,
+      "leave": 0,
+      "status": "正常",
+      "time_spans": [
+        "10:00-10:40"
+      ]
+    },
+    {
+      "name": "语言艺术C0(F26)",
+      "teacher": "王伊",
+      "rate": 100.0,
+      "present_text": "8/8人次",
+      "present": 8,
+      "total": 8,
+      "absent": 0,
+      "late": 0,
+      "early": 0,
+      "leave": 0,
+      "status": "正常",
+      "time_spans": [
+        "14:40-15:20"
       ]
     }
   ],
@@ -685,6 +717,7 @@
     }
   ],
   "teacher_last_call": {
+    "王伊": "2026-12-08T09:25:21",
     "杨燕霖": "2026-12-08T09:18:19",
     "朱嘉怡": "2026-12-08T09:16:14",
     "余震": "2026-12-08T09:11:44",
@@ -697,52 +730,52 @@
   "trend": [
     {
       "date": "12-02",
-      "attendance": 83.5,
+      "attendance": 86.6,
       "submit": 90.0
     },
     {
       "date": "12-03",
-      "attendance": 82.0,
+      "attendance": 85.1,
       "submit": 90.5
     },
     {
       "date": "12-04",
-      "attendance": 80.5,
+      "attendance": 83.6,
       "submit": 91.0
     },
     {
       "date": "12-05",
-      "attendance": 79.0,
+      "attendance": 82.1,
       "submit": 91.5
     },
     {
       "date": "12-06",
-      "attendance": 77.5,
+      "attendance": 80.6,
       "submit": 92.0
     },
     {
       "date": "12-07",
-      "attendance": 76.0,
+      "attendance": 79.1,
       "submit": 92.5
     },
     {
       "date": "12-08",
-      "attendance": 79.0,
-      "submit": 84.5
+      "attendance": 82.1,
+      "submit": 86.0
     }
   ],
   "lesson": {
     "completion_rate": 74.1,
     "called": 20,
     "total": 27,
-    "class_coverage": "9/9",
+    "class_coverage": "11/11",
     "teacher_count": 11,
     "uncovered_classes": [
+      "化学CB(F26)",
       "十二年级 A22",
       "十年级 G21",
-      "十年级 G23",
-      "化学CB(F26)",
       "十年级 G22",
+      "十年级 G23",
       "十二年级 A21",
       "十一年级 AS1"
     ],
