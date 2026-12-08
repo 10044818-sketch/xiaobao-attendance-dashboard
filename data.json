@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-08 10:01",
+  "updated_at": "2026-12-08 10:06",
   "school": {
-    "rate": 84.5,
-    "present": 153,
-    "total": 181,
-    "late": 6,
-    "absent": 28,
-    "leave": 12
+    "rate": 83.3,
+    "present": 165,
+    "total": 198,
+    "late": 7,
+    "absent": 33,
+    "leave": 16
   },
   "summary": {
     "pending_yesterday": 0,
@@ -15,6 +15,22 @@
     "invalid_leave": 0
   },
   "classes": [
+    {
+      "name": "体育9A(F26)",
+      "teacher": "沈译宇",
+      "rate": 70.6,
+      "present_text": "12/17人次",
+      "present": 12,
+      "total": 17,
+      "absent": 5,
+      "late": 1,
+      "early": 0,
+      "leave": 4,
+      "status": "异常",
+      "time_spans": [
+        "10:00-10:40"
+      ]
+    },
     {
       "name": "化学BZ(F26)",
       "teacher": "米万宝",
@@ -260,6 +276,95 @@
   ],
   "absent_students": [
     {
+      "name": "余天泽",
+      "class": "G12",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "经济9A(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "体育9A(F26)",
+          "time": "10:00-10:40"
+        }
+      ],
+      "updated_at": "2026-12-08T10:03:49"
+    },
+    {
+      "name": "翁瑾萱",
+      "class": "G12",
+      "reason": "事假_【已通过】 2026/12/7 8:00:00 至 2026/12/11 17:00:00  身体不适，请假 ",
+      "type": "事假",
+      "courses": [
+        {
+          "course": "经济9A(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "英语听读写9A(F26)",
+          "time": "09:10-09:50"
+        },
+        {
+          "course": "体育9A(F26)",
+          "time": "10:00-10:40"
+        }
+      ],
+      "updated_at": "2026-12-08T10:03:49"
+    },
+    {
+      "name": "陆铭源",
+      "class": "G11",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "经济9A(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "体育9A(F26)",
+          "time": "10:00-10:40"
+        }
+      ],
+      "updated_at": "2026-12-08T10:03:49"
+    },
+    {
+      "name": "李知颖",
+      "class": "G11",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "经济9A(F26)",
+          "time": "08:20-09:00"
+        },
+        {
+          "course": "体育9A(F26)",
+          "time": "10:00-10:40"
+        }
+      ],
+      "updated_at": "2026-12-08T10:03:49"
+    },
+    {
+      "name": "黄子瑄",
+      "class": "G12",
+      "reason": "病假_【已通过】 2026/12/8 8:30:00 至 2026/12/8 17:00:00  生病 ",
+      "type": "病假",
+      "courses": [
+        {
+          "course": "英语听读写9A(F26)",
+          "time": "09:10-09:50"
+        },
+        {
+          "course": "体育9A(F26)",
+          "time": "10:00-10:40"
+        }
+      ],
+      "updated_at": "2026-12-08T10:03:49"
+    },
+    {
       "name": "赵浩雯",
       "class": "AS1",
       "reason": "当日缺课且无请假单",
@@ -292,36 +397,6 @@
         }
       ],
       "updated_at": "2026-12-08T10:00:01"
-    },
-    {
-      "name": "翁瑾萱",
-      "class": "G12",
-      "reason": "事假_【已通过】 2026/12/7 8:00:00 至 2026/12/11 17:00:00  身体不适，请假 ",
-      "type": "事假",
-      "courses": [
-        {
-          "course": "经济9A(F26)",
-          "time": "08:20-09:00"
-        },
-        {
-          "course": "英语听读写9A(F26)",
-          "time": "09:10-09:50"
-        }
-      ],
-      "updated_at": "2026-12-08T09:59:51"
-    },
-    {
-      "name": "黄子瑄",
-      "class": "G12",
-      "reason": "病假_【已通过】 2026/12/8 8:30:00 至 2026/12/8 17:00:00  生病 ",
-      "type": "病假",
-      "courses": [
-        {
-          "course": "英语听读写9A(F26)",
-          "time": "09:10-09:50"
-        }
-      ],
-      "updated_at": "2026-12-08T09:59:51"
     },
     {
       "name": "金懿帆",
@@ -498,45 +573,6 @@
         }
       ],
       "updated_at": "2026-12-08T08:23:22"
-    },
-    {
-      "name": "余天泽",
-      "class": "G12",
-      "reason": "当日缺课且无请假单",
-      "type": "旷课",
-      "courses": [
-        {
-          "course": "经济9A(F26)",
-          "time": "08:20-09:00"
-        }
-      ],
-      "updated_at": "2026-12-08T08:23:06"
-    },
-    {
-      "name": "陆铭源",
-      "class": "G11",
-      "reason": "当日缺课且无请假单",
-      "type": "旷课",
-      "courses": [
-        {
-          "course": "经济9A(F26)",
-          "time": "08:20-09:00"
-        }
-      ],
-      "updated_at": "2026-12-08T08:23:06"
-    },
-    {
-      "name": "李知颖",
-      "class": "G11",
-      "reason": "当日缺课且无请假单",
-      "type": "旷课",
-      "courses": [
-        {
-          "course": "经济9A(F26)",
-          "time": "08:20-09:00"
-        }
-      ],
-      "updated_at": "2026-12-08T08:23:06"
     },
     {
       "name": "顾澳",
@@ -1063,6 +1099,7 @@
     }
   ],
   "teacher_last_call": {
+    "沈译宇": "2026-12-08T10:03:49",
     "魏刘伟": "2026-12-08T10:00:01",
     "瞿芬": "2026-12-08T09:59:51",
     "李昊骏": "2026-12-08T09:58:59",
@@ -1080,58 +1117,58 @@
   "trend": [
     {
       "date": "12-02",
-      "attendance": 89.0,
+      "attendance": 87.8,
       "submit": 90.0
     },
     {
       "date": "12-03",
-      "attendance": 87.5,
+      "attendance": 86.3,
       "submit": 90.5
     },
     {
       "date": "12-04",
-      "attendance": 86.0,
+      "attendance": 84.8,
       "submit": 91.0
     },
     {
       "date": "12-05",
-      "attendance": 84.5,
+      "attendance": 83.3,
       "submit": 91.5
     },
     {
       "date": "12-06",
-      "attendance": 83.0,
+      "attendance": 81.8,
       "submit": 92.0
     },
     {
       "date": "12-07",
-      "attendance": 81.5,
+      "attendance": 80.3,
       "submit": 92.5
     },
     {
       "date": "12-08",
-      "attendance": 84.5,
-      "submit": 87.2
+      "attendance": 83.3,
+      "submit": 86.7
     }
   ],
   "lesson": {
     "completion_rate": 50.0,
     "called": 27,
     "total": 54,
-    "class_coverage": "15/15",
+    "class_coverage": "16/16",
     "teacher_count": 13,
     "uncovered_classes": [
       "化学CB(F26)",
-      "十年级 G22",
-      "十二年级 A22",
-      "化学C0(F26)",
       "十一年级 AS3",
-      "十二年级 A21",
-      "十年级 G21",
-      "化学BZ(F26)",
       "十年级 G23",
+      "化学C0(F26)",
+      "十一年级 AS2",
+      "十二年级 A21",
       "十一年级 AS1",
-      "十一年级 AS2"
+      "化学BZ(F26)",
+      "十年级 G21",
+      "十二年级 A22",
+      "十年级 G22"
     ],
     "uncovered_teachers": [
       {
