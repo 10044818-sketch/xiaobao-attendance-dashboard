@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-08 08:45",
+  "updated_at": "2026-12-08 08:52",
   "school": {
-    "rate": 81.5,
-    "present": 53,
-    "total": 65,
-    "late": 3,
-    "absent": 12,
+    "rate": 79.5,
+    "present": 58,
+    "total": 73,
+    "late": 4,
+    "absent": 15,
     "leave": 5
   },
   "summary": {
@@ -27,6 +27,22 @@
       "early": 0,
       "leave": 0,
       "status": "关注",
+      "time_spans": [
+        "08:20-09:00"
+      ]
+    },
+    {
+      "name": "化学C0(F26)",
+      "teacher": "袁西援",
+      "rate": 62.5,
+      "present_text": "5/8人次",
+      "present": 5,
+      "total": 8,
+      "absent": 3,
+      "late": 1,
+      "early": 0,
+      "leave": 0,
+      "status": "异常",
       "time_spans": [
         "08:20-09:00"
       ]
@@ -113,6 +129,45 @@
     }
   ],
   "absent_students": [
+    {
+      "name": "曾禹德",
+      "class": "A22",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "化学C0(F26)",
+          "time": "08:20-09:00"
+        }
+      ],
+      "updated_at": "2026-12-08T08:49:04"
+    },
+    {
+      "name": "江雨霏",
+      "class": "A22",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "化学C0(F26)",
+          "time": "08:20-09:00"
+        }
+      ],
+      "updated_at": "2026-12-08T08:49:04"
+    },
+    {
+      "name": "段锦沐",
+      "class": "A21",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "化学C0(F26)",
+          "time": "08:20-09:00"
+        }
+      ],
+      "updated_at": "2026-12-08T08:49:04"
+    },
     {
       "name": "郭淑君",
       "class": "G21",
@@ -273,6 +328,7 @@
   "pending_roll_call": [],
   "called_roll_call": [],
   "teacher_last_call": {
+    "袁西援": "2026-12-08T08:49:04",
     "杨燕霖": "2026-12-08T08:28:53",
     "朱嘉怡": "2026-12-08T08:28:45",
     "潘丽": "2026-12-08T08:27:22",
@@ -283,45 +339,45 @@
   "trend": [
     {
       "date": "12-02",
-      "attendance": 86.0,
+      "attendance": 84.0,
       "submit": 90.0
     },
     {
       "date": "12-03",
-      "attendance": 84.5,
+      "attendance": 82.5,
       "submit": 90.5
     },
     {
       "date": "12-04",
-      "attendance": 83.0,
+      "attendance": 81.0,
       "submit": 91.0
     },
     {
       "date": "12-05",
-      "attendance": 81.5,
+      "attendance": 79.5,
       "submit": 91.5
     },
     {
       "date": "12-06",
-      "attendance": 80.0,
+      "attendance": 78.0,
       "submit": 92.0
     },
     {
       "date": "12-07",
-      "attendance": 78.5,
+      "attendance": 76.5,
       "submit": 92.5
     },
     {
       "date": "12-08",
-      "attendance": 81.5,
-      "submit": 85.8
+      "attendance": 79.5,
+      "submit": 84.8
     }
   ],
   "lesson": {
     "completion_rate": 0,
     "called": 0,
     "total": 0,
-    "class_coverage": "6/6",
+    "class_coverage": "7/7",
     "teacher_count": 0,
     "uncovered_classes": [],
     "uncovered_teachers": []
