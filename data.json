@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-08 09:02",
+  "updated_at": "2026-12-08 09:07",
   "school": {
-    "rate": 79.5,
-    "present": 58,
-    "total": 73,
-    "late": 4,
-    "absent": 15,
+    "rate": 80.0,
+    "present": 64,
+    "total": 80,
+    "late": 6,
+    "absent": 16,
     "leave": 5
   },
   "summary": {
@@ -96,6 +96,22 @@
       ]
     },
     {
+      "name": "生物BZ(F26)",
+      "teacher": "张璐菲",
+      "rate": 85.7,
+      "present_text": "6/7人次",
+      "present": 6,
+      "total": 7,
+      "absent": 1,
+      "late": 2,
+      "early": 0,
+      "leave": 0,
+      "status": "异常",
+      "time_spans": [
+        "08:20-09:00"
+      ]
+    },
+    {
       "name": "经济9A(F26)",
       "teacher": "郝畅",
       "rate": 70.6,
@@ -129,6 +145,19 @@
     }
   ],
   "absent_students": [
+    {
+      "name": "王誉涵",
+      "class": "AS3",
+      "reason": "当日缺课且无请假单",
+      "type": "旷课",
+      "courses": [
+        {
+          "course": "生物BZ(F26)",
+          "time": "08:20-09:00"
+        }
+      ],
+      "updated_at": "2026-12-08T09:04:36"
+    },
     {
       "name": "曾禹德",
       "class": "A22",
@@ -337,34 +366,10 @@
     {
       "class": "十一年级 AS1",
       "class_id": 442959,
-      "subject": "生物",
-      "teacher": "张璐菲",
-      "time": "08:20-09:00",
-      "location": "LT3-123"
-    },
-    {
-      "class": "十一年级 AS1",
-      "class_id": 442959,
       "subject": "艺术与设计A",
       "teacher": "王丽媛、朱嘉怡",
       "time": "08:20-09:00",
       "location": "LT3-212"
-    },
-    {
-      "class": "十一年级 AS2",
-      "class_id": 442960,
-      "subject": "生物",
-      "teacher": "张璐菲",
-      "time": "08:20-09:00",
-      "location": "LT3-123"
-    },
-    {
-      "class": "十一年级 AS3",
-      "class_id": 442961,
-      "subject": "生物",
-      "teacher": "张璐菲",
-      "time": "08:20-09:00",
-      "location": "LT3-123"
     },
     {
       "class": "十二年级 A21",
@@ -437,6 +442,36 @@
       "location": "LT3-121",
       "called_at": "2026-12-08T08:23:22",
       "delay_min": 3
+    },
+    {
+      "class": "十一年级 AS1",
+      "class_id": 442959,
+      "subject": "生物",
+      "teacher": "张璐菲",
+      "time": "08:20-09:00",
+      "location": "LT3-123",
+      "called_at": "2026-12-08T09:04:36",
+      "delay_min": 45
+    },
+    {
+      "class": "十一年级 AS2",
+      "class_id": 442960,
+      "subject": "生物",
+      "teacher": "张璐菲",
+      "time": "08:20-09:00",
+      "location": "LT3-123",
+      "called_at": "2026-12-08T09:04:36",
+      "delay_min": 45
+    },
+    {
+      "class": "十一年级 AS3",
+      "class_id": 442961,
+      "subject": "生物",
+      "teacher": "张璐菲",
+      "time": "08:20-09:00",
+      "location": "LT3-123",
+      "called_at": "2026-12-08T09:04:36",
+      "delay_min": 45
     },
     {
       "class": "十年级 G21",
@@ -590,6 +625,7 @@
     }
   ],
   "teacher_last_call": {
+    "张璐菲": "2026-12-08T09:04:36",
     "袁西援": "2026-12-08T08:49:04",
     "杨燕霖": "2026-12-08T08:28:53",
     "朱嘉怡": "2026-12-08T08:28:45",
@@ -601,55 +637,53 @@
   "trend": [
     {
       "date": "12-02",
-      "attendance": 84.0,
+      "attendance": 84.5,
       "submit": 90.0
     },
     {
       "date": "12-03",
-      "attendance": 82.5,
+      "attendance": 83.0,
       "submit": 90.5
     },
     {
       "date": "12-04",
-      "attendance": 81.0,
+      "attendance": 81.5,
       "submit": 91.0
     },
     {
       "date": "12-05",
-      "attendance": 79.5,
+      "attendance": 80.0,
       "submit": 91.5
     },
     {
       "date": "12-06",
-      "attendance": 78.0,
+      "attendance": 78.5,
       "submit": 92.0
     },
     {
       "date": "12-07",
-      "attendance": 76.5,
+      "attendance": 77.0,
       "submit": 92.5
     },
     {
       "date": "12-08",
-      "attendance": 79.5,
-      "submit": 84.8
+      "attendance": 80.0,
+      "submit": 85.0
     }
   ],
   "lesson": {
-    "completion_rate": 63.0,
-    "called": 17,
+    "completion_rate": 74.1,
+    "called": 20,
     "total": 27,
-    "class_coverage": "7/7",
+    "class_coverage": "8/8",
     "teacher_count": 11,
     "uncovered_classes": [
+      "十二年级 A22",
       "化学CB(F26)",
-      "十一年级 AS2",
-      "十年级 G21",
       "十二年级 A21",
-      "十一年级 AS3",
       "十年级 G23",
       "十年级 G22",
-      "十二年级 A22",
+      "十年级 G21",
       "十一年级 AS1"
     ],
     "uncovered_teachers": [
@@ -664,34 +698,10 @@
       {
         "class": "十一年级 AS1",
         "class_id": 442959,
-        "subject": "生物",
-        "teacher": "张璐菲",
-        "time": "08:20-09:00",
-        "location": "LT3-123"
-      },
-      {
-        "class": "十一年级 AS1",
-        "class_id": 442959,
         "subject": "艺术与设计A",
         "teacher": "王丽媛、朱嘉怡",
         "time": "08:20-09:00",
         "location": "LT3-212"
-      },
-      {
-        "class": "十一年级 AS2",
-        "class_id": 442960,
-        "subject": "生物",
-        "teacher": "张璐菲",
-        "time": "08:20-09:00",
-        "location": "LT3-123"
-      },
-      {
-        "class": "十一年级 AS3",
-        "class_id": 442961,
-        "subject": "生物",
-        "teacher": "张璐菲",
-        "time": "08:20-09:00",
-        "location": "LT3-123"
       },
       {
         "class": "十二年级 A21",
